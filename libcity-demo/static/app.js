@@ -184,7 +184,29 @@ function renderDatasets() {
     if (dataset.id === "metr-la-week") {
       left.append(link(t("完整数据来源"), "https://github.com/LibCity/Bigscity-LibCity-Datasets#traffic-state-datasets-point-based-flow-or-speed-or-occupancy", "text-link", "external"));
     }
-    row.append(left);
+    const action = el("div", "dataset-action");
+    const download = link(t("下载 ZIP"), "./static/downloads/", "button secondary", "download");
+    download.setAttribute("aria-label", t("下载 ZIP：{dataset}", { dataset: dataset.label }));
+    function selectArchive(model) {
+      const file = dataset.id === "metr-la-week" ? "METR-LA-one-week.zip" : dataset.id + "-" + model + ".zip";
+      download.href = "./static/downloads/" + encodeURIComponent(file);
+      download.download = file;
+    }
+    selectArchive(task.models[0]);
+    if (!dataset.models && task.models.length > 1) {
+      const field = el("div", "field");
+      const label = el("label", "sr-only", t("{dataset}的模型", { dataset: dataset.label }));
+      const select = el("select", "ui-dim");
+      select.id = "model-" + dataset.id;
+      select.translate = false;
+      label.htmlFor = select.id;
+      options(select, task.models.map(model => [model, model]), task.models[0]);
+      select.addEventListener("change", () => selectArchive(select.value));
+      field.append(label, select);
+      action.append(field);
+    }
+    action.append(download);
+    row.append(left, action);
     return row;
   });
   byId("dataset-list").replaceChildren(...rows);
