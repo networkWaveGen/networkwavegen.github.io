@@ -119,6 +119,8 @@ function show(focus = false) {
   }
   if (currentPage === "leaderboard" || currentPage === "results") showBenchmark();
   if (currentPage === "datasets") renderDatasets();
+  if (currentPage === "pipeline") showPublishedHistory();
+  else byId("published-history-dialog").close();
   if (focus) {
     byId(currentPage + "-title").focus({ preventScroll: true });
     if (currentPage !== oldPage) window.scrollTo(0, 0);

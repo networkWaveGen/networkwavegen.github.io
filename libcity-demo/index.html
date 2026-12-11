@@ -12,6 +12,7 @@
   <link rel="stylesheet" href="./static/styles.css">
   <script src="./static/interaction-kit.js" defer></script>
   <script src="./static/i18n.js" defer></script>
+  <script src="./static/history.js" defer></script>
   <script src="./static/leaderboard.js" defer></script>
   <script src="./static/app.js" defer></script>
 </head>
@@ -139,17 +140,17 @@
     <section id="pipeline" class="view inner-page batch-page" aria-labelledby="pipeline-title" hidden>
       <header class="section-heading inner-heading batch-heading">
         <h1 id="pipeline-title" tabindex="-1" data-copy="科研流程">科研流程</h1>
-        <p class="muted" data-copy="此公开页面仅供展示，不运行论文检索、模型训练或评估任务。">此公开页面仅供展示，不运行论文检索、模型训练或评估任务。</p>
+        <button type="button" class="button secondary ui-press" id="published-history-button" disabled><span data-icon="clock"></span><span data-copy="历史批次">历史批次</span></button>
       </header>
-      <ol class="home-pipeline" aria-label="AgentCity 研究流程" data-copy-aria="AgentCity 研究流程">
-        <li><h2 data-copy="文献检索">文献检索</h2><p data-copy="自动检索、筛选并分析公开论文。">自动检索、筛选并分析公开论文。</p></li>
-        <li><h2 data-copy="模型与数据集成">模型与数据集成</h2><p data-copy="识别公开源码，生成 LibCity 候选补丁。">识别公开源码，生成 LibCity 候选补丁。</p></li>
-        <li><h2 data-copy="标准化评估">标准化评估</h2><p data-copy="在统一设置下评估，保存指标和配置。">在统一设置下评估，保存指标和配置。</p></li>
-      </ol>
-      <div class="batch-actions">
-        <a class="button primary ui-press ui-press--on-dark" href="?view=results" data-page="results" data-copy="评测结果">评测结果</a>
-        <a class="button secondary ui-press" href="?view=leaderboard" data-page="leaderboard" data-copy="评测榜单">评测榜单</a>
-      </div>
+      <p class="research-status" data-copy="暂不支持在线评测，仅可在本地运行评测。以下为已完成的本地评测记录。">暂不支持在线评测，仅可在本地运行评测。以下为已完成的本地评测记录。</p>
+      <div class="batch-phase" id="published-history"></div>
+      <dialog id="published-history-dialog" class="pipeline-dialog" aria-labelledby="published-history-title">
+        <header class="pipeline-dialog-header">
+          <h2 id="published-history-title" tabindex="-1"></h2>
+          <form method="dialog"><button type="submit" class="button secondary ui-press" data-copy="关闭">关闭</button></form>
+        </header>
+        <div id="published-history-body" class="pipeline-dialog-scroll"></div>
+      </dialog>
     </section>
   </main>
 
