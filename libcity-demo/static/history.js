@@ -77,6 +77,111 @@ function historyDisclosure(label, content, open = false) {
   return details;
 }
 
+function historyTable(label, headers, rows) {
+  const area = el("div", "batch-table-area");
+  const table = el("table", "batch-table");
+  table.createCaption().className = "sr-only";
+  table.caption.textContent = t(label);
+  const header = table.createTHead().insertRow();
+  for (const name of headers) {
+    const cell = el("th", "", t(name));
+    cell.scope = "col";
+    header.append(cell);
+  }
+  const body = table.createTBody();
+  for (const values of rows) {
+    const row = body.insertRow();
+    for (const value of values) row.insertCell().textContent = value ?? "—";
+  }
+  area.append(table);
+  return area;
+}
+
+function historyCsv(rows) {
+  return "\uFEFF" + rows.map(row => row.map(value => {
+    const text = String(value ?? "");
+    return /[",\r\n]/.test(text) ? '"' + text.replaceAll('"', '""') + '"' : text;
+  }).join(",")).join("\r\n") + "\r\n";
+}
+
+function historyDownload(label, name, content, type) {
+  return historyButton(label, () => {
+    const url = URL.createObjectURL(new Blob([content], {type}));
+    const file = document.createElement("a");
+    file.href = url;
+    file.download = name;
+    file.click();
+    setTimeout(() => URL.revokeObjectURL(url), 0);
+  });
+}
+
+function historyBenchmarkPanel(paper) {
+  const evaluation = paper.evaluation;
+  const panel = el("div", "batch-detail");
+  const split = [evaluation.train, evaluation.validation, 1 - evaluation.train - evaluation.validation]
+    .map(ratio => new Intl.NumberFormat(document.documentElement.lang, {style: "percent"}).format(ratio));
+  const windows = evaluation.windows;
+  const hasWindows = [windows.train, windows.val, windows.test].every(Number.isInteger);
+  const precision = new Intl.NumberFormat(document.documentElement.lang, {maximumFractionDigits: 10});
+  const precise = value => value == null ? null : precision.format(value);
+  const tested = Object.entries(evaluation.metrics);
+  const parameters = evaluation.parameters;
+  const rateKey = "training.optimizer.lr";
+  const decayKey = "training.optimizer.weight_decay";
+  const names = {[rateKey]: "学习率", [decayKey]: "权重衰减"};
+  const resultRows = evaluation.validation_trials.map(row => [
+    row.trial, row.parameters[rateKey], row.parameters[decayKey], precise(row.validation),
+    precise(row.duration_seconds), row.selected ? t("最优") : "—",
+  ]);
+  const sensitivityRows = evaluation.parameter_sensitivity.map(row => [
+    t(names[row.parameter]), row.value, row.trials, precise(row.mean_validation),
+  ]);
+  const tuning = el("div", "batch-detail");
+  tuning.append(historyFacts([
+    ["选参指标", evaluation.selection_metric],
+    ["验证集最优分数", precise(evaluation.validation_score)],
+    ["最优学习率", parameters[rateKey]], ["最优权重衰减", parameters[decayKey]],
+  ]), historyTable("逐轮验证试验", ["试验", "学习率", "权重衰减", "验证分数", "耗时（秒）", "选择结果"], resultRows));
+
+  const files = el("div", "batch-actions");
+  const basename = paper.model + "-" + paper.id.slice(0, 8);
+  const trialCsv = historyCsv([
+    ["trial", "learning_rate", "weight_decay", "validation_score", "duration_seconds", "selected"],
+    ...evaluation.validation_trials.map(row => [
+      row.trial, row.parameters[rateKey], row.parameters[decayKey], row.validation, row.duration_seconds, row.selected,
+    ]),
+  ]);
+  const metricCsv = historyCsv([["model", "dataset", "metric", "value"],
+    ...tested.map(([metric, value]) => [paper.model, evaluation.dataset, metric, value]),
+  ]);
+  files.append(
+    historyDownload("下载详细报告 JSON", basename + "-report.json", JSON.stringify(paper, null, 2) + "\n", "application/json"),
+    historyDownload("下载试验记录 CSV", basename + "-trials.csv", trialCsv, "text/csv;charset=utf-8"),
+    historyDownload("下载测试指标 CSV", basename + "-metrics.csv", metricCsv, "text/csv;charset=utf-8"),
+  );
+
+  panel.append(
+    historyDisclosure(t("测试集指标"), metricGrid(tested), true),
+    historyDisclosure(t("调参记录"), tuning, true),
+    historyDisclosure(t("参数影响"), historyTable("参数影响", ["参数", "取值", "试验次数", "平均验证分数"], sensitivityRows)),
+    historyDisclosure(t("评测设置"), historyFacts([
+      ["评测数据集", evaluation.dataset], ["数据版本", evaluation.data_version], ["随机种子", evaluation.seed],
+      ["输入步长", evaluation.input_steps], ["预测步长", evaluation.forecast_steps],
+      ["训练 / 验证 / 测试", split.join(" / ")],
+      ["训练 / 验证 / 测试窗口数", hasWindows ? [windows.train, windows.val, windows.test].join(" / ") : null],
+      ["本轮实验训练轮数", evaluation.training.epochs], ["训练批大小", evaluation.training.batch_size],
+      ["评测批大小", evaluation.evaluation.batch_size], ["优化器", evaluation.optimizer], ["归一化方法", evaluation.scaler],
+      ["指标忽略的目标值", evaluation.mask_value], ["计算设备", evaluation.device],
+      ["测试集评估次数", evaluation.test_evaluations], ["总耗时（秒）", precise(evaluation.elapsed_seconds)],
+      ["LibCity 版本", evaluation.libcity_commit],
+    ])),
+    historyDisclosure(t("模型参数"), historyFacts(Object.entries(evaluation.model_parameters))),
+    el("p", "muted", t("论文使用的评测口径未经确认，不计算复现差距。")),
+    files
+  );
+  return panel;
+}
+
 function paperHistoryPanel(paper, stage) {
   const panel = el("div", "batch-detail");
   const done = " · " + t("已完成");
@@ -102,24 +207,7 @@ function paperHistoryPanel(paper, stage) {
     ]), true));
     return panel;
   }
-  const evaluation = paper.evaluation;
-  const split = [evaluation.train, evaluation.validation, 1 - evaluation.train - evaluation.validation]
-    .map(ratio => new Intl.NumberFormat(document.documentElement.lang, {style: "percent"}).format(ratio));
-  panel.append(
-    historyDisclosure(t("测试集指标"), metricGrid(Object.entries(evaluation.metrics)), true),
-    historyDisclosure(t("评测设置"), historyFacts([
-      ["评测数据集", evaluation.dataset], ["数据版本", evaluation.data_version], ["随机种子", evaluation.seed],
-      ["输入步长", evaluation.input_steps], ["预测步长", evaluation.forecast_steps],
-      ["训练 / 验证 / 测试", split.join(" / ")],
-    ])),
-    historyDisclosure(t("调参记录"), historyFacts([
-      ["验证试验次数", evaluation.trials],
-      ["验证集最优分数", evaluation.validation_score == null ? null : formatNumber.format(evaluation.validation_score)],
-      ["学习率", evaluation.parameters["training.optimizer.lr"]],
-      ["权重衰减", evaluation.parameters["training.optimizer.weight_decay"]],
-    ]))
-  );
-  return panel;
+  return historyBenchmarkPanel(paper);
 }
 
 function openPublishedPaper(paper, initialStage) {
@@ -159,7 +247,11 @@ function renderPublishedBatch(batch, phase) {
   const title = el("div", "batch-record-title");
   title.append(el("h2", "", batch.title), el("p", "muted",
     formatDate.format(new Date(batch.created_at)) + " · " + historyCount(batch)));
-  header.append(title, el("span", "batch-state complete", t("已完成")));
+  const actions = el("div", "batch-actions");
+  actions.append(el("span", "batch-state complete", t("已完成")),
+    historyDownload("下载本批次详细报告 JSON", "libcity-" + batch.id.slice(0, 8) + "-report.json",
+      JSON.stringify(batch, null, 2) + "\n", "application/json"));
+  header.append(title, actions);
 
   const stages = el("ol", "batch-progress-stages");
   for (const [stage, label] of Object.entries(publishedStages)) {
@@ -208,7 +300,7 @@ async function showPublishedHistory() {
   if (!publishedBatches) {
     region.replaceChildren(skeleton(t("正在读取历史批次…")));
     try {
-      historyRequest ||= json("./static/completed-batches.json").finally(() => { historyRequest = undefined; });
+      historyRequest ||= json("./static/completed-batches.json?v=details").finally(() => { historyRequest = undefined; });
       publishedBatches = await historyRequest;
     } catch {
       region.replaceChildren(failure(t("无法读取历史批次，请重试。"), showPublishedHistory));
