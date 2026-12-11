@@ -1,0 +1,56 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 256 245" fill="none">
+  <defs>
+    <clipPath id="frame">
+      <path clip-rule="evenodd" fill-rule="evenodd" d="M80.44 2.22C85.59 -0.87 92.01 -0.87 97.16 2.21L249.45 93.40C253.50 95.83 255.97 100.20 255.96 104.91L255.82 184.17C255.81 189.53 253.00 194.49 248.42 197.25L172.28 243.08C167.24 246.11 160.95 246.18 155.84 243.26L7.71 158.65C2.94 155.93 0.00 150.86 0.00 145.37L0.00 59.19C0.00 53.82 2.82 48.84 7.42 46.07Z M83.16 91.10C84.05 91.59 85.14 91.56 86.01 91.03L153.15 50.41C154.69 49.48 154.68 47.24 153.14 46.32L92.74 10.15C90.32 8.70 87.29 8.70 84.87 10.16L18.42 50.07C16.20 51.40 16.27 54.63 18.54 55.87Z M9.08 145.09C9.08 147.49 10.37 149.71 12.46 150.90L76.34 187.39C77.93 188.30 79.91 187.16 79.92 185.34L80.50 100.62C80.51 99.74 80.03 98.92 79.26 98.50L13.32 62.56C11.41 61.52 9.08 62.90 9.08 65.08Z M88.25 190.60C88.24 192.46 90.26 193.62 91.86 192.67L163.89 149.86C164.61 149.43 165.05 148.65 165.06 147.81L165.20 57.14C165.20 55.28 163.17 54.13 161.57 55.09L90.02 98.39C89.31 98.82 88.88 99.59 88.87 100.42Z M173.42 147.39C173.42 148.32 173.95 149.16 174.78 149.56L241.96 181.57C244.18 182.63 246.75 181.01 246.75 178.55L246.88 105.98C246.88 103.79 245.73 101.76 243.86 100.64L177.18 60.71C175.58 59.76 173.56 60.90 173.56 62.76Z M160.10 235.24C162.51 236.61 165.47 236.58 167.84 235.15L236.35 193.91C238.63 192.54 238.47 189.17 236.06 188.02L170.60 156.83C169.88 156.49 169.04 156.53 168.35 156.93L100.66 197.17C99.09 198.11 99.11 200.40 100.70 201.30Z"/>
+    </clipPath>
+    <linearGradient id="warm" x1="25" y1="185" x2="155" y2="28" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#ffd229"/>
+      <stop offset="32%" stop-color="#ffec66"/>
+      <stop offset="68%" stop-color="#ff9936"/>
+      <stop offset="100%" stop-color="#ff783a"/>
+    </linearGradient>
+    <linearGradient id="cool" x1="125" y1="225" x2="235" y2="85" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#19d4e2"/>
+      <stop offset="38%" stop-color="#3bc5f8"/>
+      <stop offset="72%" stop-color="#0d97ef"/>
+      <stop offset="100%" stop-color="#0076cb"/>
+    </linearGradient>
+    <radialGradient id="top-sky" cx="187.4" cy="55.5" r="58" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#6ed3ff" stop-opacity="0.95"/>
+      <stop offset="65%" stop-color="#35baff" stop-opacity="0.35"/>
+      <stop offset="100%" stop-color="#35baff" stop-opacity="0"/>
+    </radialGradient>
+    <radialGradient id="junc-top" cx="169.4" cy="45.5" r="22" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#ffc3a1" stop-opacity="0.92"/>
+      <stop offset="55%" stop-color="#ff9d78" stop-opacity="0.45"/>
+      <stop offset="100%" stop-color="#ff9d78" stop-opacity="0"/>
+    </radialGradient>
+    <radialGradient id="junc-bot" cx="84.0" cy="202.2" r="22" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#ffe57a" stop-opacity="0.88"/>
+      <stop offset="60%" stop-color="#8ae5b5" stop-opacity="0.32"/>
+      <stop offset="100%" stop-color="#8ae5b5" stop-opacity="0"/>
+    </radialGradient>
+    <linearGradient id="letter-b" x1="20" y1="80" x2="75" y2="170" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#fffdfb"/>
+      <stop offset="100%" stop-color="#fff5ea"/>
+    </linearGradient>
+    <linearGradient id="letter-i" x1="125" y1="85" x2="125" y2="165" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#fffdfb"/>
+      <stop offset="100%" stop-color="#ffefd9"/>
+    </linearGradient>
+    <linearGradient id="letter-g" x1="175" y1="85" x2="235" y2="175" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#ffffff"/>
+      <stop offset="100%" stop-color="#dde8f4"/>
+    </linearGradient>
+  </defs>
+  <g clip-path="url(#frame)">
+    <path fill="url(#cool)" d="M265.1 -130.2L320.0 -50.0L320.0 300.0L-11.7 377.8Z"/>
+    <rect width="256" height="245" fill="url(#top-sky)"/>
+    <path fill="url(#warm)" d="M265.1 -130.2L-11.7 377.8L-50.0 300.0L-50.0 -50.0Z"/>
+    <rect width="256" height="245" fill="url(#junc-top)"/>
+    <rect width="256" height="245" fill="url(#junc-bot)"/>
+  </g>
+  <path fill="url(#letter-b)" fill-rule="evenodd" d="M16.95 76.37C20.04 77.50 22.82 79.24 25.73 80.85L42.02 90.01C49.80 94.47 58.58 98.47 64.36 105.58C68.89 111.13 72.47 120.69 67.61 127.17C66.03 129.27 63.61 130.16 61.42 131.23C69.53 137.37 75.34 146.26 74.47 156.81C73.92 163.43 70.36 169.67 63.18 170.37C55.75 171.10 48.80 166.98 42.63 163.41L27.10 154.25C23.67 152.21 20.15 150.26 16.94 147.92L16.95 76.37Z M29.88 122.39C29.29 128.98 29.63 135.76 29.65 142.39C34.02 145.69 39.08 148.30 43.86 151.04C46.95 152.80 50.57 155.32 54.31 155.11C55.54 155.04 56.33 154.52 57.43 154.10C58.11 153.14 58.79 152.47 59.20 151.32C60.81 146.78 58.22 141.83 55.22 138.53C52.03 135.02 47.79 132.85 43.74 130.51L29.88 122.39Z M29.88 93.96C29.42 99.20 29.58 104.60 29.72 109.87L43.01 117.49C45.76 119.07 49.47 121.69 52.82 121.12L55.22 120.06L56.51 117.79C57.68 113.81 55.03 109.77 52.18 107.27C49.52 104.92 46.27 103.29 43.21 101.53L29.88 93.96Z"/>
+  <path fill="url(#letter-i)" d="M122.38 94.05L138.16 84.76L138.16 155.41L122.38 164.70Z"/>
+  <path fill="url(#letter-g)" d="M239.33 104.35C239.78 108.51 239.63 112.76 239.56 116.97C236.27 115.41 233.36 113.00 230.33 110.88C225.60 107.56 220.73 104.35 215.52 101.83C211.25 99.76 206.19 97.96 201.38 98.79C191.13 100.56 189.00 112.82 189.74 121.44L190.47 126.03C192.91 136.99 199.83 146.56 209.25 152.58C214.92 156.21 221.14 158.56 227.62 160.25C228.30 154.70 228.09 148.71 227.76 143.10L208.61 132.20L208.40 119.54C208.76 119.65 209.16 119.53 209.51 119.63L219.43 125.12C226.58 129.04 234.12 132.75 240.82 137.38L240.94 162.11C240.92 167.14 241.35 172.41 240.52 177.32C218.19 171.86 195.07 160.63 183.73 139.64C177.91 128.85 175.22 115.48 178.38 103.45C180.93 93.72 188.06 85.65 198.55 85.05C202.94 84.79 207.45 85.88 211.57 87.33C221.80 90.92 230.92 97.65 239.33 104.35Z"/>
+</svg>

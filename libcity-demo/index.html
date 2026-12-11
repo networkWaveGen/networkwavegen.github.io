@@ -1,0 +1,158 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+  <meta name="theme-color" content="#f6f5f1">
+  <meta name="description" content="LibCity2.0 城市时空计算实验平台。选择任务和模型，运行实验、查看评估结果与下载数据。">
+  <title>LibCity2.0 | 城市时空计算实验平台</title>
+  <script src="./static/preferences.js"></script>
+  <link rel="icon" href="./static/assets/mark.svg" type="image/svg+xml">
+  <link rel="stylesheet" href="./static/interaction-kit.css">
+  <link rel="stylesheet" href="./static/styles.css">
+  <script src="./static/interaction-kit.js" defer></script>
+  <script src="./static/i18n.js" defer></script>
+  <script src="./static/leaderboard.js" defer></script>
+  <script src="./static/app.js" defer></script>
+</head>
+<body>
+  <a class="skip ui-press" href="#main"><span data-copy="跳转到主要内容">跳转到主要内容</span></a>
+  <header class="site-header">
+    <div class="shell header-inner">
+      <a id="home-wordmark" class="wordmark home-wordmark ui-press" href="https://bigscity.ai/" aria-label="A Project by BIGSCITY · BIGSCITY 官网" data-copy-aria="A Project by BIGSCITY · BIGSCITY 官网" hidden>
+        <img class="brand-icon-light" src="./static/assets/bigscity-brand-icon-light.svg" width="32" height="31" alt="">
+        <img class="brand-icon-dark" src="./static/assets/bigscity-brand-icon-dark.svg" width="32" height="31" alt="">
+        <span class="home-wordmark-copy" lang="en" translate="no">
+          <span class="home-wordmark-credit">A Project by</span>
+          <span>BIGSCITY</span>
+        </span>
+      </a>
+      <a id="libcity-wordmark" class="wordmark ui-press" href="./" data-page="home" aria-label="LibCity2.0 首页" data-copy-aria="LibCity2.0 首页">
+        <img src="./static/assets/mark.svg" width="31" height="31" alt="">
+        <span translate="no">LibCity<span class="version">2.0</span></span>
+      </a>
+      <nav aria-label="主导航" data-copy-aria="主导航" class="nav">
+        <a class="ui-press" href="?view=results" data-page="results"><span data-copy="评测结果">评测结果</span></a>
+        <a class="ui-press" href="?view=leaderboard" data-page="leaderboard"><span data-copy="评测榜单">评测榜单</span></a>
+        <a class="ui-press" href="?view=datasets" data-page="datasets"><span data-copy="数据集">数据集</span></a>
+        <a class="ui-press" href="?view=pipeline" data-page="pipeline"><span data-copy="科研流程">科研流程</span></a>
+      </nav>
+      <div class="header-tools">
+        <button type="button" id="theme-toggle" class="preference ui-press" aria-label="切换到夜间界面" data-copy-aria="切换到夜间界面"><span data-icon="moon"></span></button>
+        <button type="button" id="language-toggle" class="preference ui-press" aria-label="Switch to English" lang="en" translate="no">EN</button>
+        <a class="preference github-link ui-press" href="https://github.com/LibCity/Bigscity-LibCity" aria-label="GitHub" translate="no"><span data-icon="github"></span></a>
+      </div>
+    </div>
+  </header>
+
+  <main id="main" class="shell" tabindex="-1">
+    <div id="boot" role="status">
+      <div class="skeleton skeleton-cover" aria-hidden="true"></div>
+      <p><span data-copy="正在加载实验目录…">正在加载实验目录…</span></p>
+    </div>
+    <section id="home" class="view home" aria-labelledby="home-title" hidden>
+      <div class="home-cover">
+        <img src="./static/assets/libcity-cover.webp" width="1147" height="937" alt="" fetchpriority="high">
+      </div>
+      <div class="home-intro">
+        <h1 id="home-title" tabindex="-1" translate="no">LibCity<span>2.0</span></h1>
+        <div class="home-copy">
+          <p class="home-description" data-copy="城市时空预测研究平台">城市时空预测研究平台</p>
+          <p class="home-summary" data-copy="从发现论文到验证模型，在统一实验协议下比较结果。">从发现论文到验证模型，在统一实验协议下比较结果。</p>
+          <nav class="home-actions" aria-label="开始探索" data-copy-aria="开始探索">
+            <a class="home-link ui-press" href="?view=pipeline" data-page="pipeline"><span data-copy="查看科研流程">查看科研流程</span><span data-icon="arrow-right"></span></a>
+          </nav>
+        </div>
+      </div>
+      <ol class="home-pipeline" aria-label="AgentCity 研究流程" data-copy-aria="AgentCity 研究流程">
+        <li><h2 data-copy="文献检索">文献检索</h2><p data-copy="自动检索、筛选并分析公开论文。">自动检索、筛选并分析公开论文。</p></li>
+        <li><h2 data-copy="模型与数据集成">模型与数据集成</h2><p data-copy="识别公开源码，生成 LibCity 候选补丁。">识别公开源码，生成 LibCity 候选补丁。</p></li>
+        <li><h2 data-copy="标准化评估">标准化评估</h2><p data-copy="在统一设置下评估，保存指标和配置。">在统一设置下评估，保存指标和配置。</p></li>
+      </ol>
+    </section>
+    <section id="results" class="view inner-page leaderboard" aria-labelledby="results-title" hidden>
+      <header class="section-heading inner-heading leaderboard-heading">
+        <h1 id="results-title" tabindex="-1" data-copy="评测结果">评测结果</h1>
+        <p id="benchmark-date" class="muted"></p>
+      </header>
+      <div class="sheet benchmark-sheet">
+        <fieldset id="benchmark-filters" class="benchmark-filters">
+          <legend class="sr-only" data-copy="筛选评测数据">筛选评测数据</legend>
+          <div class="field">
+            <label for="benchmark-task" data-copy="任务">任务</label>
+            <select class="ui-dim" id="benchmark-task" name="task" disabled></select>
+          </div>
+          <div class="field">
+            <label for="benchmark-dataset" data-copy="选择数据集">选择数据集</label>
+            <select class="ui-dim" id="benchmark-dataset" name="dataset" translate="no" disabled></select>
+          </div>
+          <div class="field">
+            <label for="benchmark-model" data-copy="模型">模型</label>
+            <select class="ui-dim" id="benchmark-model" name="model" translate="no" disabled></select>
+          </div>
+        </fieldset>
+        <div id="benchmark-content"></div>
+      </div>
+    </section>
+
+    <section id="leaderboard" class="view inner-page leaderboard" aria-labelledby="leaderboard-title" hidden>
+      <header class="section-heading inner-heading leaderboard-heading">
+        <h1 id="leaderboard-title" tabindex="-1" data-copy="评测榜单">评测榜单</h1>
+        <p id="ranking-date" class="muted"></p>
+      </header>
+      <div class="sheet benchmark-sheet">
+        <fieldset id="ranking-filters" class="benchmark-filters">
+          <legend class="sr-only" data-copy="筛选评测数据">筛选评测数据</legend>
+          <div class="field">
+            <label for="ranking-task" data-copy="任务">任务</label>
+            <select class="ui-dim" id="ranking-task" name="task" disabled></select>
+          </div>
+          <div class="field">
+            <label for="ranking-dataset" data-copy="选择数据集">选择数据集</label>
+            <select class="ui-dim" id="ranking-dataset" name="dataset" translate="no" disabled></select>
+          </div>
+          <div class="field" id="ranking-horizons" hidden>
+            <label for="ranking-horizon" data-copy="预测步长">预测步长</label>
+            <select class="ui-dim" id="ranking-horizon" name="horizon" disabled></select>
+          </div>
+          <div class="field">
+            <label for="ranking-metric" data-copy="排序指标">排序指标</label>
+            <select class="ui-dim" id="ranking-metric" name="metric" disabled></select>
+          </div>
+        </fieldset>
+        <div id="ranking-content"></div>
+      </div>
+    </section>
+
+    <section id="datasets" class="view inner-page" aria-labelledby="datasets-title" hidden>
+      <header class="section-heading inner-heading">
+        <div>
+          <h1 id="datasets-title" tabindex="-1"><span data-copy="数据集">数据集</span></h1>
+          <p class="muted"><span data-copy="可下载的 LibCity 原子格式数据。合成示例不用于衡量模型在真实城市中的表现。">可下载的 LibCity 原子格式数据。合成示例不用于衡量模型在真实城市中的表现。</span></p>
+        </div>
+        <a class="button secondary ui-press" href="https://github.com/LibCity/Bigscity-LibCity-Datasets"><span data-copy="官方数据目录">官方数据目录</span><span data-icon="external"></span></a>
+      </header>
+      <div id="dataset-list" class="dataset-list"></div>
+    </section>
+
+
+    <section id="pipeline" class="view inner-page batch-page" aria-labelledby="pipeline-title" hidden>
+      <header class="section-heading inner-heading batch-heading">
+        <h1 id="pipeline-title" tabindex="-1" data-copy="科研流程">科研流程</h1>
+        <p class="muted" data-copy="此公开页面仅供展示，不运行论文检索、模型训练或评估任务。">此公开页面仅供展示，不运行论文检索、模型训练或评估任务。</p>
+      </header>
+      <ol class="home-pipeline" aria-label="AgentCity 研究流程" data-copy-aria="AgentCity 研究流程">
+        <li><h2 data-copy="文献检索">文献检索</h2><p data-copy="自动检索、筛选并分析公开论文。">自动检索、筛选并分析公开论文。</p></li>
+        <li><h2 data-copy="模型与数据集成">模型与数据集成</h2><p data-copy="识别公开源码，生成 LibCity 候选补丁。">识别公开源码，生成 LibCity 候选补丁。</p></li>
+        <li><h2 data-copy="标准化评估">标准化评估</h2><p data-copy="在统一设置下评估，保存指标和配置。">在统一设置下评估，保存指标和配置。</p></li>
+      </ol>
+      <div class="batch-actions">
+        <a class="button primary ui-press ui-press--on-dark" href="?view=results" data-page="results" data-copy="评测结果">评测结果</a>
+        <a class="button secondary ui-press" href="?view=leaderboard" data-page="leaderboard" data-copy="评测榜单">评测榜单</a>
+      </div>
+    </section>
+  </main>
+
+  <div class="sr-only" id="announcer" role="status"></div>
+</body>
+</html>

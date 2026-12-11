@@ -1,0 +1,166 @@
+{
+  "tasks": [
+    {
+      "id": "traffic_state_pred",
+      "label": "交通状态预测",
+      "description": "预测未来的车速或流量",
+      "icon": "activity",
+      "models": [
+        "GRU",
+        "TimeMixer",
+        "SimST"
+      ],
+      "en": {
+        "label": "Traffic forecasting",
+        "description": "Forecast speed or traffic flow"
+      }
+    },
+    {
+      "id": "traj_loc_pred",
+      "label": "轨迹位置预测",
+      "description": "预测下一处访问地点",
+      "icon": "route",
+      "models": [
+        "RNN",
+        "DeepMove",
+        "STRNN"
+      ],
+      "en": {
+        "label": "Next-location prediction",
+        "description": "Predict the next place visited"
+      }
+    },
+    {
+      "id": "eta",
+      "label": "到达时间估计",
+      "description": "估计完成行程需要的时间",
+      "icon": "clock",
+      "models": [
+        "DeepTTE",
+        "TTPNet"
+      ],
+      "en": {
+        "label": "Arrival time estimation",
+        "description": "Estimate the time needed to finish a trip"
+      }
+    },
+    {
+      "id": "map_matching",
+      "label": "地图匹配",
+      "description": "将 GPS 轨迹匹配到道路",
+      "icon": "map",
+      "models": [
+        "HMMM"
+      ],
+      "en": {
+        "label": "Map matching",
+        "description": "Match GPS traces to roads"
+      }
+    },
+    {
+      "id": "road_representation",
+      "label": "路网表征学习",
+      "description": "学习道路之间的结构关系",
+      "icon": "network",
+      "models": [
+        "LINE",
+        "GAT"
+      ],
+      "en": {
+        "label": "Road representation",
+        "description": "Learn relationships between roads"
+      }
+    }
+  ],
+  "datasets": [
+    {
+      "id": "traffic-demo",
+      "task": "traffic_state_pred",
+      "label": "交通传感器示例",
+      "kind": "合成示例",
+      "description": "小规模传感器网络与时间序列，用于快速比较预测模型。",
+      "files": "位置、连接、时间序列",
+      "en": {
+        "label": "Traffic sensor example",
+        "kind": "Synthetic example",
+        "description": "A small sensor network and time series for quick model comparisons.",
+        "files": "Locations, links and time series"
+      }
+    },
+    {
+      "id": "metr-la-week",
+      "task": "traffic_state_pred",
+      "label": "METR-LA · 一周样本",
+      "kind": "真实观测",
+      "description": "207 个传感器，5 分钟采样；2012 年 3 月 1–7 日。不是完整 METR-LA。",
+      "files": "位置、连接、车速序列",
+      "models": [
+        "GRU",
+        "TimeMixer",
+        "SimST"
+      ],
+      "en": {
+        "label": "METR-LA · One week",
+        "kind": "Real observations",
+        "description": "207 sensors sampled every 5 minutes, March 1–7, 2012. Not the full METR-LA dataset.",
+        "files": "Locations, links and speed readings"
+      }
+    },
+    {
+      "id": "trajectory-demo",
+      "task": "traj_loc_pred",
+      "label": "访问轨迹示例",
+      "kind": "合成示例",
+      "description": "小规模访问记录，用于运行下一位置预测。下载时按所选模型附带兼容配置。",
+      "files": "地点、访问轨迹",
+      "en": {
+        "label": "Visit trajectory example",
+        "kind": "Synthetic example",
+        "description": "Short visit sequences for next-location prediction. ZIP includes settings for the selected model.",
+        "files": "Places and visit trajectories"
+      }
+    },
+    {
+      "id": "eta-demo",
+      "task": "eta",
+      "label": "行程时间示例",
+      "kind": "合成示例",
+      "description": "包含时间戳的短行程，用于运行到达时间估计。下载时按所选模型附带兼容配置。",
+      "files": "地点、时间戳、行程",
+      "en": {
+        "label": "Travel time example",
+        "kind": "Synthetic example",
+        "description": "Short timestamped trips for travel time estimation. ZIP includes settings for the selected model.",
+        "files": "Places, timestamps and trips"
+      }
+    },
+    {
+      "id": "matching-demo",
+      "task": "map_matching",
+      "label": "GPS 地图匹配示例",
+      "kind": "合成示例",
+      "description": "包含带噪 GPS 点和参考路段的示例，用于直接评估地图匹配。",
+      "files": "道路、GPS 点、参考路段",
+      "en": {
+        "label": "GPS map-matching example",
+        "kind": "Synthetic example",
+        "description": "GPS points with noise and reference road segments for direct evaluation.",
+        "files": "Roads, GPS points and reference segments"
+      }
+    },
+    {
+      "id": "road-demo",
+      "task": "road_representation",
+      "label": "路网结构示例",
+      "kind": "合成示例",
+      "description": "小规模道路图。LINE 评估连边预测，GAT 评估道路属性重建；两者指标不可直接比较。",
+      "files": "节点、道路连接",
+      "en": {
+        "label": "Road network example",
+        "kind": "Synthetic example",
+        "description": "LINE predicts links; GAT reconstructs road attributes. Their metrics are not directly comparable.",
+        "files": "Nodes and road links"
+      }
+    }
+  ]
+}
