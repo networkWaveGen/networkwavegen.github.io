@@ -9,12 +9,13 @@
   <script src="./static/preferences.js"></script>
   <link rel="icon" href="./static/assets/mark.svg" type="image/svg+xml">
   <link rel="stylesheet" href="./static/interaction-kit.css">
-  <link rel="stylesheet" href="./static/styles.css">
+  <link rel="stylesheet" href="./static/styles.css?v=atlas1214">
   <script src="./static/interaction-kit.js" defer></script>
-  <script src="./static/i18n.js?v=details" defer></script>
+  <script src="./static/i18n.js?v=atlas1214" defer></script>
   <script src="./static/history.js?v=details" defer></script>
   <script src="./static/leaderboard.js" defer></script>
-  <script src="./static/app.js?v=downloads" defer></script>
+  <script src="./static/models.js?v=atlas1214" defer></script>
+  <script src="./static/app.js?v=atlas1214" defer></script>
 </head>
 <body>
   <a class="skip ui-press" href="#main"><span data-copy="跳转到主要内容">跳转到主要内容</span></a>
@@ -35,6 +36,7 @@
       <nav aria-label="主导航" data-copy-aria="主导航" class="nav">
         <a class="ui-press" href="?view=results" data-page="results"><span data-copy="评测结果">评测结果</span></a>
         <a class="ui-press" href="?view=leaderboard" data-page="leaderboard"><span data-copy="评测榜单">评测榜单</span></a>
+        <a class="ui-press" href="?view=models" data-page="models"><span data-copy="所有模型">所有模型</span></a>
         <a class="ui-press" href="?view=datasets" data-page="datasets"><span data-copy="数据集">数据集</span></a>
         <a class="ui-press" href="?view=pipeline" data-page="pipeline"><span data-copy="科研流程">科研流程</span></a>
       </nav>
@@ -52,24 +54,101 @@
       <p><span data-copy="正在加载实验目录…">正在加载实验目录…</span></p>
     </div>
     <section id="home" class="view home" aria-labelledby="home-title" hidden>
-      <div class="home-cover">
-        <img src="./static/assets/libcity-cover.webp" width="1147" height="937" alt="" fetchpriority="high">
-      </div>
+      <svg class="home-cover" viewBox="0 0 560 320" aria-hidden="true" focusable="false">
+        <defs>
+          <!-- A single die line keeps the printed face and the polished rim concentric. -->
+          <path id="magnet-die" d="M14 105 Q14 68 51 68 H80 C118 68 128 14 280 14 S442 68 480 68 H509 Q546 68 546 105 V239 Q546 272 513 278 Q280 327 47 278 Q14 272 14 239 Z"/>
+          <clipPath id="magnet-face"><use href="#magnet-die"/></clipPath>
+          <linearGradient id="magnet-edge" x2="0" y2="1">
+            <stop stop-color="#fff"/><stop offset=".32" stop-color="#b3bfbe"/>
+            <stop offset=".62" stop-color="#fff"/><stop offset="1" stop-color="#889796"/>
+          </linearGradient>
+          <linearGradient id="magnet-rim" x2="1" y2=".32">
+            <stop stop-color="#c4cecc"/><stop offset=".08" stop-color="#fff"/>
+            <stop offset=".34" stop-color="#e6e8e2"/><stop offset=".57" stop-color="#fff"/>
+            <stop offset=".88" stop-color="#cbd5d5"/><stop offset=".97" stop-color="#fff"/>
+            <stop offset="1" stop-color="#b5bcb9"/>
+          </linearGradient>
+          <linearGradient id="magnet-gloss" x2="1" y2=".35">
+            <stop stop-color="white" stop-opacity=".28"/><stop offset=".25" stop-color="white" stop-opacity=".04"/>
+            <stop offset=".26" stop-color="white" stop-opacity=".14"/><stop offset=".4" stop-color="white" stop-opacity="0"/>
+            <stop offset=".86" stop-color="white" stop-opacity="0"/><stop offset="1" stop-color="white" stop-opacity=".15"/>
+          </linearGradient>
+        </defs>
+        <g fill="none">
+          <use href="#magnet-die" y="4" stroke="url(#magnet-edge)" stroke-opacity=".58" stroke-width="23"/>
+          <use href="#magnet-die" y="3" stroke="url(#magnet-rim)" stroke-opacity=".55" stroke-width="22"/>
+          <use href="#magnet-die" stroke="#85908e" stroke-opacity=".46" stroke-width="24"/>
+          <use href="#magnet-die" stroke="url(#magnet-edge)" stroke-opacity=".72" stroke-width="22"/>
+          <use href="#magnet-die" stroke="white" stroke-width="18" stroke-opacity=".8"/>
+          <use href="#magnet-die" stroke="url(#magnet-rim)" stroke-width="14"/>
+          <use href="#magnet-die" stroke="#677474" stroke-opacity=".65" stroke-width="2"/>
+        </g>
+        <g clip-path="url(#magnet-face)">
+          <image href="./static/assets/libcity-cover.webp" x="13" y="-79" width="534" height="437" preserveAspectRatio="xMidYMid slice"/>
+          <rect x="-80" width="640" height="320" fill="url(#magnet-gloss)" class="magnet-gloss"/>
+          <use href="#magnet-die" fill="none" stroke="white" stroke-opacity=".62" stroke-width="3"/>
+        </g>
+      </svg>
       <div class="home-intro">
         <h1 id="home-title" tabindex="-1" translate="no">LibCity<span>2.0</span></h1>
-        <div class="home-copy">
-          <p class="home-description" data-copy="城市时空预测研究平台">城市时空预测研究平台</p>
-          <p class="home-summary" data-copy="从发现论文到验证模型，在统一实验协议下比较结果。">从发现论文到验证模型，在统一实验协议下比较结果。</p>
-          <nav class="home-actions" aria-label="开始探索" data-copy-aria="开始探索">
-            <a class="home-link ui-press" href="?view=pipeline" data-page="pipeline"><span data-copy="查看科研流程">查看科研流程</span><span data-icon="arrow-right"></span></a>
-          </nav>
-        </div>
+        <p class="home-description" data-copy="城市时空预测研究平台">城市时空预测研究平台</p>
       </div>
-      <ol class="home-pipeline" aria-label="AgentCity 研究流程" data-copy-aria="AgentCity 研究流程">
-        <li><h2 data-copy="文献检索">文献检索</h2><p data-copy="自动检索、筛选并分析公开论文。">自动检索、筛选并分析公开论文。</p></li>
-        <li><h2 data-copy="模型与数据集成">模型与数据集成</h2><p data-copy="识别公开源码，生成 LibCity 候选补丁。">识别公开源码，生成 LibCity 候选补丁。</p></li>
-        <li><h2 data-copy="标准化评估">标准化评估</h2><p data-copy="在统一设置下评估，保存指标和配置。">在统一设置下评估，保存指标和配置。</p></li>
-      </ol>
+    </section>
+    <section id="models" class="view inner-page" aria-labelledby="models-title" hidden>
+      <header class="section-heading inner-heading leaderboard-heading">
+        <h1 id="models-title" tabindex="-1" data-copy="所有模型">所有模型</h1>
+        <p class="muted" id="model-count" role="status"></p>
+      </header>
+      <div id="model-overview" hidden>
+        <div class="model-dimensions">
+          <div role="group" aria-label="分类方式" data-copy-aria="分类方式" id="model-dimensions">
+            <button type="button" class="ui-press" data-dimension="architectures" aria-pressed="true" data-copy="模型架构">模型架构</button>
+            <button type="button" class="ui-press" data-dimension="venue" aria-pressed="false" data-copy="会议 / 期刊">会议 / 期刊</button>
+            <button type="button" class="ui-press" data-dimension="year" aria-pressed="false" data-copy="提出时间">提出时间</button>
+            <button type="button" class="ui-press" data-dimension="keywords" aria-pressed="false" data-copy="特点关键词">特点关键词</button>
+          </div>
+          <button type="button" class="text-link ui-press" id="model-expand" aria-controls="model-groups" hidden></button>
+        </div>
+        <div id="model-group-search" class="field" hidden>
+          <label class="sr-only" for="model-group-query" data-copy="查找分类">查找分类</label>
+          <input id="model-group-query" type="search" class="ui-dim" autocomplete="off" aria-controls="model-groups">
+        </div>
+        <div id="model-groups" role="group"></div>
+      </div>
+      <div class="sheet model-sheet">
+        <fieldset id="model-filters" disabled>
+          <legend class="sr-only" data-copy="筛选模型">筛选模型</legend>
+          <div class="field model-query">
+            <label class="sr-only" for="model-search" data-copy="搜索模型、论文或关键词">搜索模型、论文或关键词</label>
+            <span data-icon="search"></span>
+            <input id="model-search" type="search" class="ui-dim" autocomplete="off" placeholder="搜索模型、论文或关键词">
+          </div>
+          <div class="field">
+            <label class="sr-only" for="model-task" data-copy="任务">任务</label>
+            <select id="model-task" class="ui-dim"></select>
+          </div>
+          <div class="field">
+            <label class="sr-only" for="model-source" data-copy="发表类型">发表类型</label>
+            <select id="model-source" class="ui-dim">
+              <option value="" data-copy="全部发表类型">全部发表类型</option>
+              <option value="conference" data-copy="会议及研讨会">会议及研讨会</option>
+              <option value="journal" data-copy="期刊">期刊</option>
+              <option value="preprint" data-copy="预印本">预印本</option>
+            </select>
+          </div>
+          <div class="field">
+            <label class="sr-only" for="model-sort" data-copy="排序方式">排序方式</label>
+            <select id="model-sort" class="ui-dim">
+              <option value="new" data-copy="年份从新到旧">年份从新到旧</option>
+              <option value="old" data-copy="年份从旧到新">年份从旧到新</option>
+              <option value="name" data-copy="模型名称 A–Z">模型名称 A–Z</option>
+            </select>
+          </div>
+        </fieldset>
+        <div id="model-selection" hidden></div>
+        <div id="model-content"></div>
+      </div>
     </section>
     <section id="results" class="view inner-page leaderboard" aria-labelledby="results-title" hidden>
       <header class="section-heading inner-heading leaderboard-heading">
