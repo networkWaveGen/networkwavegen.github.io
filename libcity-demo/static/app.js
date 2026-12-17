@@ -119,7 +119,7 @@ function show(focus = false) {
   }
   if (currentPage === "leaderboard" || currentPage === "results") showBenchmark();
   if (currentPage === "models") showModels();
-  if (currentPage === "datasets") renderDatasets();
+  if (currentPage === "datasets") { renderDatasets(); renderSampleDownloads(); }
   if (currentPage === "pipeline") showPublishedHistory();
   else byId("published-history-dialog").close();
   if (focus) {
@@ -171,7 +171,7 @@ async function downloadFile(response, defaultName) {
   setTimeout(() => URL.revokeObjectURL(blobUrl), 15000);
 }
 
-function renderDatasets() {
+function renderSampleDownloads() {
   const rows = catalog.datasets.map(dataset => {
     const task = taskMap.get(dataset.task);
     const row = el("article", "sheet dataset-row");

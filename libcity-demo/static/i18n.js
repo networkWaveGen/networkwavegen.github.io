@@ -6,7 +6,6 @@ const EN = {
   "主导航": "Main navigation",
   "评测榜单": "Leaderboard",
   "评测结果": "Model Results",
-  "所有模型": "All Models",
   "浏览模型": "Browse models",
   "筛选模型": "Filter models",
   "模型架构": "Architecture",
@@ -81,7 +80,6 @@ const EN = {
   "AgentCity 公开评测": "AgentCity public benchmarks",
   "任务": "Task",
   "可下载的 LibCity 原子格式数据。合成示例不用于衡量模型在真实城市中的表现。": "Download data in LibCity’s atomic format. Synthetic examples are not real-world benchmarks.",
-  "官方数据目录": "Official data catalog",
   "正在加载实验目录…": "Loading the experiment catalog…",
   "等待运行": "Queued",
   "准备数据": "Preparing data",
@@ -471,12 +469,16 @@ function localItem(item) {
 }
 
 function localizePage() {
-  for (const node of document.querySelectorAll("[data-copy]")) node.textContent = t(node.dataset.copy);
+  const english = document.documentElement.lang === "en";
+  for (const node of document.querySelectorAll("[data-copy]")) {
+    node.textContent = english && node.dataset.copyEn ? node.dataset.copyEn : t(node.dataset.copy);
+  }
   for (const node of document.querySelectorAll("[data-copy-aria]")) node.setAttribute("aria-label", t(node.dataset.copyAria));
   document.title = "LibCity2.0 · " + t("城市时空计算实验平台");
 }
 
 Object.assign(EN, {
+  "示例数据下载": "Sample downloads",
   "科研流程": "Research Workflow",
   "查看科研流程": "View the Workflow",
   "暂不支持在线评测，仅可在本地运行评测。以下为已完成的本地评测记录。": "Online evaluation is not available. Evaluations run locally. The records below are completed local evaluations.",

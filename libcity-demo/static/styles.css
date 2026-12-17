@@ -220,11 +220,11 @@ main:has(> .home:not([hidden])) { display: grid; align-items: center; }
 .ranking-model { color: var(--action-deep); text-decoration: underline; text-underline-offset: var(--s1); border-radius: var(--control-r); }
 .ranking-model:hover { background: var(--selected); }
 /* Model atlas: each bar is both a count and a filter. */
-#models {
+:is(#models, #datasets) {
   --atlas-paper: #f1ebe0; --atlas-rule: #d9cdbd; --atlas-track: #e1d7c9;
   --atlas-bar: #ad593c; --atlas-gap: var(--s6);
 }
-:root[data-theme="dark"] #models {
+:root[data-theme="dark"] :is(#models, #datasets) {
   --atlas-paper: var(--sheet); --atlas-rule: var(--line); --atlas-track: #34464b;
   --atlas-bar: var(--action);
 }
@@ -553,3 +553,6 @@ a.batch-record:hover { background: var(--quiet); }
   .view, .benchmark-report, .pipeline-dialog[open], .pipeline-dialog[open]::backdrop, .batch-stage-enter { animation: none; }
   .batch-page { --batch-state-motion: 0ms; }
 }
+
+.samples summary { cursor: pointer; font-weight: 600; }
+.samples[open] summary { margin-bottom: var(--s4); }

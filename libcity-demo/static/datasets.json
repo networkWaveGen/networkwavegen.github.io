@@ -1,0 +1,2407 @@
+{
+  "items": [
+    {
+      "id": "01",
+      "name": "METR_LA",
+      "task": "交通状态预测",
+      "topic": "道路交通",
+      "shapes": [
+        "点位"
+      ],
+      "kind": "高速车速",
+      "area": "美国·洛杉矶",
+      "period": "2012-03-01 至 06-27",
+      "sample": "5 分钟",
+      "scale": "207 个传感器",
+      "note": "",
+      "files": [
+        {
+          "path": "METR_LA.zip",
+          "label": "ZIP",
+          "bytes": 52604160
+        }
+      ],
+      "sources": [
+        [
+          "资料来源",
+          "https://github.com/liyaguang/DCRNN"
+        ]
+      ],
+      "en": {
+        "kind": "Freeway speed",
+        "area": "Los Angeles, US",
+        "note": "",
+        "period": "2012-03-01 to 06-27",
+        "sample": "5 min",
+        "scale": "207 sensors"
+      }
+    },
+    {
+      "id": "02",
+      "name": "LOS_LOOP",
+      "task": "交通状态预测",
+      "topic": "道路交通",
+      "shapes": [
+        "点位"
+      ],
+      "kind": "车速·插值版",
+      "area": "美国·洛杉矶",
+      "period": "2012-03-01 至 06-27",
+      "sample": "5 分钟",
+      "scale": "207 个传感器",
+      "note": "与 01METR_LA 数据集的站点和时段相同，但对缺失车速做了插值处理",
+      "files": [
+        {
+          "path": "LOS_LOOP.zip",
+          "label": "ZIP",
+          "bytes": 52752107
+        }
+      ],
+      "sources": [
+        [
+          "资料来源",
+          "https://github.com/lehaifeng/T-GCN/tree/master/data"
+        ]
+      ],
+      "en": {
+        "kind": "Speed · interpolated",
+        "area": "Los Angeles, US",
+        "note": "Same sites and period as 01 METR_LA, with missing speeds interpolated.",
+        "period": "2012-03-01 to 06-27",
+        "sample": "5 min",
+        "scale": "207 sensors"
+      }
+    },
+    {
+      "id": "03",
+      "name": "LOS_LOOP_SMALL",
+      "task": "交通状态预测",
+      "topic": "道路交通",
+      "shapes": [
+        "点位"
+      ],
+      "kind": "车速·小样本",
+      "area": "美国·洛杉矶",
+      "period": "2012-05-01 至 05-07",
+      "sample": "5 分钟",
+      "scale": "207 个传感器",
+      "note": "是02 LOS_LOOP的一周样本",
+      "files": [
+        {
+          "path": "LOS_LOOP_SMALL.zip",
+          "label": "ZIP",
+          "bytes": 3432802
+        }
+      ],
+      "sources": [
+        [
+          "资料来源",
+          "https://drive.google.com/file/d/1zGWGzHL-hjFJdNPh6EDKjYY1uokmWVQW/view?usp=drive_web"
+        ]
+      ],
+      "en": {
+        "kind": "Speed · sample",
+        "area": "Los Angeles, US",
+        "note": "One week of 02 LOS_LOOP.",
+        "period": "2012-05-01 to 05-07",
+        "sample": "5 min",
+        "scale": "207 sensors"
+      }
+    },
+    {
+      "id": "04",
+      "name": "PEMS_BAY",
+      "task": "交通状态预测",
+      "topic": "道路交通",
+      "shapes": [
+        "点位"
+      ],
+      "kind": "高速车速",
+      "area": "美国·旧金山湾区",
+      "period": "2017-01-01 至 06-30",
+      "sample": "5 分钟",
+      "scale": "325 个传感器",
+      "note": "",
+      "files": [
+        {
+          "path": "PEMS_BAY.zip",
+          "label": "ZIP",
+          "bytes": 115569330
+        }
+      ],
+      "sources": [
+        [
+          "资料来源",
+          "https://github.com/liyaguang/DCRNN"
+        ]
+      ],
+      "en": {
+        "kind": "Freeway speed",
+        "area": "San Francisco Bay Area, US",
+        "note": "",
+        "period": "2017-01-01 to 06-30",
+        "sample": "5 min",
+        "scale": "325 sensors"
+      }
+    },
+    {
+      "id": "05",
+      "name": "PEMSD3",
+      "task": "交通状态预测",
+      "topic": "道路交通",
+      "shapes": [
+        "点位"
+      ],
+      "kind": "高速流量",
+      "area": "美国·加州第 3 区",
+      "period": "2018-09-01 至 11-30",
+      "sample": "5 分钟",
+      "scale": "358 个传感器",
+      "note": "",
+      "files": [
+        {
+          "path": "PEMSD3.zip",
+          "label": "ZIP",
+          "bytes": 64628629
+        }
+      ],
+      "sources": [
+        [
+          "资料来源",
+          "https://github.com/Davidham3/STSGCN"
+        ]
+      ],
+      "en": {
+        "kind": "Freeway flow",
+        "area": "California District 3, US",
+        "note": "",
+        "period": "2018-09-01 to 11-30",
+        "sample": "5 min",
+        "scale": "358 sensors"
+      }
+    },
+    {
+      "id": "06",
+      "name": "PEMSD4",
+      "task": "交通状态预测",
+      "topic": "道路交通",
+      "shapes": [
+        "点位"
+      ],
+      "kind": "流量、车速、占有率",
+      "area": "美国·旧金山湾区（第 4 区）",
+      "period": "2018-01-01 至 02-28",
+      "sample": "5 分钟",
+      "scale": "307 个传感器",
+      "note": "",
+      "files": [
+        {
+          "path": "PEMSD4.zip",
+          "label": "ZIP",
+          "bytes": 58038021
+        }
+      ],
+      "sources": [
+        [
+          "资料来源",
+          "https://github.com/Davidham3/ASTGCN/tree/master/data/PEMS04"
+        ]
+      ],
+      "en": {
+        "kind": "Flow, speed & occupancy",
+        "area": "SF Bay Area (District 4), US",
+        "note": "",
+        "period": "2018-01-01 to 02-28",
+        "sample": "5 min",
+        "scale": "307 sensors"
+      }
+    },
+    {
+      "id": "07",
+      "name": "PEMSD7",
+      "task": "交通状态预测",
+      "topic": "道路交通",
+      "shapes": [
+        "点位"
+      ],
+      "kind": "高速流量",
+      "area": "美国·加州第 7 区",
+      "period": "2017-05-01 至 08-06（转换时间轴）",
+      "sample": "5 分钟",
+      "scale": "883 个传感器",
+      "note": "原始数据是 5 月 1 日到 8 月 31 日，没有加时间戳。我们通过转换脚本从 5 月 1 日起，每 5 分钟加一个时间戳，加到了 8 月 6 日。",
+      "files": [
+        {
+          "path": "PEMSD7.zip",
+          "label": "ZIP",
+          "bytes": 175710113
+        }
+      ],
+      "sources": [
+        [
+          "资料来源",
+          "https://github.com/Davidham3/STSGCN"
+        ]
+      ],
+      "en": {
+        "kind": "Freeway flow",
+        "area": "California District 7, US",
+        "note": "The source spans May 1 to August 31 without timestamps. The converter added timestamps every 5 minutes starting May 1 and ending August 6.",
+        "period": "2017-05-01 to 08-06 (converted timeline)",
+        "sample": "5 min",
+        "scale": "883 sensors"
+      }
+    },
+    {
+      "id": "08",
+      "name": "PEMSD7(M)",
+      "task": "交通状态预测",
+      "topic": "道路交通",
+      "shapes": [
+        "点位"
+      ],
+      "kind": "高速车速",
+      "area": "美国·加州第 7 区",
+      "period": "2012-05-01 至 06-29，44 个工作日",
+      "sample": "5 分钟",
+      "scale": "228 个传感器",
+      "note": "只含工作日车速。与 07PEMSD7 的年份、传感器和指标均不同，不是 07 的子集。",
+      "files": [
+        {
+          "path": "PEMSD7(M).zip",
+          "label": "ZIP",
+          "bytes": 20891623
+        }
+      ],
+      "sources": [
+        [
+          "资料来源",
+          "https://github.com/Davidham3/STGCN/tree/master/datasets"
+        ]
+      ],
+      "en": {
+        "kind": "Freeway speed",
+        "area": "California District 7, US",
+        "note": "Weekdays only. A different year, sensors and metric from 07 PEMSD7, not a subset.",
+        "period": "2012-05-01 to 06-29, 44 weekdays",
+        "sample": "5 min",
+        "scale": "228 sensors"
+      }
+    },
+    {
+      "id": "09",
+      "name": "PEMSD8",
+      "task": "交通状态预测",
+      "topic": "道路交通",
+      "shapes": [
+        "点位"
+      ],
+      "kind": "流量、车速、占有率",
+      "area": "美国·圣贝纳迪诺一带（第 8 区）",
+      "period": "2016-07-01 至 08-31",
+      "sample": "5 分钟",
+      "scale": "170 个传感器",
+      "note": "",
+      "files": [
+        {
+          "path": "PEMSD8.zip",
+          "label": "ZIP",
+          "bytes": 33124464
+        }
+      ],
+      "sources": [
+        [
+          "资料来源",
+          "https://github.com/Davidham3/ASTGCN/tree/master/data/PEMS08"
+        ]
+      ],
+      "en": {
+        "kind": "Flow, speed & occupancy",
+        "area": "San Bernardino (District 8), US",
+        "note": "",
+        "period": "2016-07-01 to 08-31",
+        "sample": "5 min",
+        "scale": "170 sensors"
+      }
+    },
+    {
+      "id": "10",
+      "name": "LOOP_SEATTLE",
+      "task": "交通状态预测",
+      "topic": "道路交通",
+      "shapes": [
+        "点位"
+      ],
+      "kind": "高速线圈车速",
+      "area": "美国·大西雅图地区",
+      "period": "2015 全年",
+      "sample": "5 分钟",
+      "scale": "323 个站点",
+      "note": "",
+      "files": [
+        {
+          "path": "LOOP_SEATTLE.zip",
+          "label": "ZIP",
+          "bytes": 472195838
+        }
+      ],
+      "sources": [
+        [
+          "资料来源",
+          "https://github.com/zhiyongc/Seattle-Loop-Data"
+        ]
+      ],
+      "en": {
+        "kind": "Loop detector speed",
+        "area": "Greater Seattle, US",
+        "note": "",
+        "period": "2015 (full year)",
+        "sample": "5 min",
+        "scale": "323 sites"
+      }
+    },
+    {
+      "id": "11",
+      "name": "Q_TRAFFIC",
+      "task": "交通状态预测",
+      "topic": "道路交通",
+      "shapes": [
+        "路段"
+      ],
+      "kind": "路段车速",
+      "area": "中国·北京",
+      "period": "2017-04-01 至 05-31",
+      "sample": "15 分钟",
+      "scale": "45,148 个路段",
+      "note": "",
+      "files": [
+        {
+          "path": "Q-TRAFFIC.zip",
+          "label": "ZIP",
+          "bytes": 3321626515
+        }
+      ],
+      "sources": [
+        [
+          "资料来源",
+          "https://github.com/JingqingZ/BaiduTraffic"
+        ]
+      ],
+      "en": {
+        "kind": "Road speed",
+        "area": "Beijing, China",
+        "note": "",
+        "period": "2017-04-01 to 05-31",
+        "sample": "15 min",
+        "scale": "45,148 road segments"
+      }
+    },
+    {
+      "id": "12",
+      "name": "SZ_TAXI",
+      "task": "交通状态预测",
+      "topic": "道路交通",
+      "shapes": [
+        "路段"
+      ],
+      "kind": "出租车推算路速",
+      "area": "中国·深圳",
+      "period": "2015-01-01 至 01-31",
+      "sample": "15 分钟",
+      "scale": "156 个路段",
+      "note": "有两个版本： SZ_TAXI.dyna和SZ_TAXI_new.dyna，后者是将原版中的 114,949 条零车速记录全部替换成了正数",
+      "files": [
+        {
+          "path": "SZ_TAXI.zip",
+          "label": "ZIP",
+          "bytes": 12036468
+        }
+      ],
+      "sources": [
+        [
+          "资料来源",
+          "https://github.com/lehaifeng/T-GCN/tree/master/data"
+        ]
+      ],
+      "en": {
+        "kind": "Taxi-derived speed",
+        "area": "Shenzhen, China",
+        "note": "SZ_TAXI_new.dyna replaces all 114,949 zero speeds in SZ_TAXI.dyna with positive values.",
+        "period": "2015-01-01 to 01-31",
+        "sample": "15 min",
+        "scale": "156 road segments"
+      }
+    },
+    {
+      "id": "13",
+      "name": "ROTTERDAM",
+      "task": "交通状态预测",
+      "topic": "道路交通",
+      "shapes": [
+        "路段"
+      ],
+      "kind": "路段车速",
+      "area": "荷兰·鹿特丹",
+      "period": "2018-01-01 至 07-06",
+      "sample": "2 分钟",
+      "scale": "208 个路段",
+      "note": "实际有 133 天的数据（跳过了数据量不符合预期的2天），每天 记录下午的部分时间段",
+      "files": [
+        {
+          "path": "ROTTERDAM.zip",
+          "label": "ZIP",
+          "bytes": 33680246
+        }
+      ],
+      "sources": [
+        [
+          "资料来源",
+          "https://github.com/RomainLITUD/DGCN_traffic_forecasting"
+        ]
+      ],
+      "en": {
+        "kind": "Road speed",
+        "area": "Rotterdam, Netherlands",
+        "note": "133 recorded days, excluding two with unexpected data volumes. Only part of each afternoon is covered.",
+        "period": "2018-01-01 to 07-06",
+        "sample": "2 min",
+        "scale": "208 road segments"
+      }
+    },
+    {
+      "id": "14",
+      "name": "M_DENSE",
+      "task": "交通状态预测",
+      "topic": "道路交通",
+      "shapes": [
+        "点位"
+      ],
+      "kind": "道路交通强度",
+      "area": "西班牙·马德里",
+      "period": "2018-01-01 至 2019-12-31",
+      "sample": "60 分钟",
+      "scale": "30 个监测点",
+      "note": "",
+      "files": [
+        {
+          "path": "M_DENSE.zip",
+          "label": "ZIP",
+          "bytes": 4329885
+        }
+      ],
+      "sources": [
+        [
+          "资料来源",
+          "https://drive.google.com/file/d/1kXHQF6pYLO-iCGMKW6AUkvgY6Vp09N8Z/view?usp=drive_web"
+        ]
+      ],
+      "en": {
+        "kind": "Traffic intensity",
+        "area": "Madrid, Spain",
+        "note": "",
+        "period": "2018-01-01 to 2019-12-31",
+        "sample": "60 min",
+        "scale": "30 monitors"
+      }
+    },
+    {
+      "id": "15",
+      "name": "BEIJING_SUBWAY_10MIN",
+      "task": "交通状态预测",
+      "topic": "地铁客流",
+      "shapes": [
+        "点位"
+      ],
+      "kind": "地铁进出站",
+      "area": "中国·北京",
+      "period": "2016-02-29 至 04-01，工作日",
+      "sample": "10 分钟",
+      "scale": "276 站",
+      "note": "25个工作日，每日 05:00–23:00",
+      "files": [
+        {
+          "path": "BEIJING_SUBWAY_10MIN.zip",
+          "label": "ZIP",
+          "bytes": 6959898
+        }
+      ],
+      "sources": [
+        [
+          "资料来源",
+          "https://github.com/LibCity/Bigscity-LibCity-Datasets/blob/51e52a67bdc0fe5707966a72b68d2ae07c7acae0/beijing_subway.py"
+        ]
+      ],
+      "en": {
+        "kind": "Metro entries & exits",
+        "area": "Beijing, China",
+        "note": "25 weekdays, 05:00–23:00 each day.",
+        "period": "2016-02-29 to 04-01, weekdays",
+        "sample": "10 min",
+        "scale": "276 stations"
+      }
+    },
+    {
+      "id": "16",
+      "name": "BEIJING_SUBWAY_15MIN",
+      "task": "交通状态预测",
+      "topic": "地铁客流",
+      "shapes": [
+        "点位"
+      ],
+      "kind": "地铁进出站",
+      "area": "中国·北京",
+      "period": "2016-02-29 至 04-01，工作日",
+      "sample": "15 分钟",
+      "scale": "276 站",
+      "note": "_new.dyna 是把零值处理并替换的版本",
+      "files": [
+        {
+          "path": "BEIJING_SUBWAY_15MIN.zip",
+          "label": "ZIP",
+          "bytes": 9597239
+        }
+      ],
+      "sources": [
+        [
+          "资料来源",
+          "https://github.com/LibCity/Bigscity-LibCity-Datasets/blob/51e52a67bdc0fe5707966a72b68d2ae07c7acae0/beijing_subway.py"
+        ]
+      ],
+      "en": {
+        "kind": "Metro entries & exits",
+        "area": "Beijing, China",
+        "note": "The _new.dyna version replaces zero values.",
+        "period": "2016-02-29 to 04-01, weekdays",
+        "sample": "15 min",
+        "scale": "276 stations"
+      }
+    },
+    {
+      "id": "17",
+      "name": "BEIJING_SUBWAY_30MIN",
+      "task": "交通状态预测",
+      "topic": "地铁客流",
+      "shapes": [
+        "点位"
+      ],
+      "kind": "地铁进出站",
+      "area": "中国·北京",
+      "period": "2016-02-29 至 04-01，工作日",
+      "sample": "30 分钟",
+      "scale": "276 站",
+      "note": "（此数据有问题！按照15分钟版本生成30分钟版本的数据，对不上，所以需要修改转换脚本）",
+      "files": [
+        {
+          "path": "BEIJING_SUBWAY_30MIN.zip",
+          "label": "ZIP",
+          "bytes": 2661491
+        }
+      ],
+      "sources": [
+        [
+          "资料来源",
+          "https://github.com/LibCity/Bigscity-LibCity-Datasets/blob/51e52a67bdc0fe5707966a72b68d2ae07c7acae0/beijing_subway.py"
+        ]
+      ],
+      "en": {
+        "kind": "Metro entries & exits",
+        "area": "Beijing, China",
+        "note": "Data issue: the 30-minute data does not match the version generated from 15-minute data. The conversion script needs correction.",
+        "period": "2016-02-29 to 04-01, weekdays",
+        "sample": "30 min",
+        "scale": "276 stations"
+      }
+    },
+    {
+      "id": "18",
+      "name": "HZMETRO",
+      "task": "交通状态预测",
+      "topic": "地铁客流",
+      "shapes": [
+        "点位"
+      ],
+      "kind": "地铁客流",
+      "area": "中国·杭州",
+      "period": "2019-01-01 至 01-25，每日 05:30–23:30",
+      "sample": "15 分钟",
+      "scale": "80 站",
+      "note": "HZMETRO_new.dyna是处理替换了零数据后的版本",
+      "files": [
+        {
+          "path": "HZMETRO.zip",
+          "label": "ZIP",
+          "bytes": 2778120
+        }
+      ],
+      "sources": [
+        [
+          "资料来源",
+          "https://github.com/ivechan/PVCGN"
+        ]
+      ],
+      "en": {
+        "kind": "Metro ridership",
+        "area": "Hangzhou, China",
+        "note": "HZMETRO_new.dyna replaces zero values.",
+        "period": "2019-01-01 to 01-25, daily 05:30–23:30",
+        "sample": "15 min",
+        "scale": "80 stations"
+      }
+    },
+    {
+      "id": "19",
+      "name": "SHMETRO",
+      "task": "交通状态预测",
+      "topic": "地铁客流",
+      "shapes": [
+        "点位"
+      ],
+      "kind": "地铁客流",
+      "area": "中国·上海",
+      "period": "2016-07-01 至 09-30，每日 05:30–23:30",
+      "sample": "15 分钟",
+      "scale": "288 站",
+      "note": "",
+      "files": [
+        {
+          "path": "SHMETRO.zip",
+          "label": "ZIP",
+          "bytes": 17991881
+        }
+      ],
+      "sources": [
+        [
+          "资料来源",
+          "https://github.com/ivechan/PVCGN"
+        ]
+      ],
+      "en": {
+        "kind": "Metro ridership",
+        "area": "Shanghai, China",
+        "note": "",
+        "period": "2016-07-01 to 09-30, daily 05:30–23:30",
+        "sample": "15 min",
+        "scale": "288 stations"
+      }
+    },
+    {
+      "id": "20",
+      "name": "TAXIBJ",
+      "task": "交通状态预测",
+      "topic": "出租车与网约车",
+      "shapes": [
+        "网格"
+      ],
+      "kind": "出租车网格流量",
+      "area": "中国·北京",
+      "period": "2013-07-01 至 10-29\n2014-03-01 至 06-26\n2015-03-01 至 06-30\n2015-11-02 至 2016-04-09",
+      "sample": "30 分钟",
+      "scale": "32 × 32",
+      "note": "四段均有缺日（由于我们LibCity的的数据处理规则，一些日期被剔除），不能按连续时序拼接。",
+      "files": [
+        {
+          "path": "TAXIBJ.zip",
+          "label": "ZIP",
+          "bytes": 179204160
+        }
+      ],
+      "sources": [
+        [
+          "资料来源",
+          "https://www.microsoft.com/en-us/research/wp-content/uploads/2016/11/ST-ResNet-AAAI17-Zhang.pdf#page=5"
+        ]
+      ],
+      "en": {
+        "kind": "Taxi grid flow",
+        "area": "Beijing, China",
+        "note": "All four periods have gaps because LibCity preprocessing excluded some dates. Do not concatenate as a continuous series.",
+        "period": "2013-07-01 to 10-29\n2014-03-01 to 06-26\n2015-03-01 to 06-30\n2015-11-02 to 2016-04-09",
+        "sample": "30 min",
+        "scale": "32 × 32"
+      }
+    },
+    {
+      "id": "21",
+      "name": "T_DRIVE20150206",
+      "task": "交通状态预测",
+      "topic": "出租车与网约车",
+      "shapes": [
+        "网格"
+      ],
+      "kind": "出租车网格流量",
+      "area": "中国·北京",
+      "period": "2015-02-01 至 06-30",
+      "sample": "60 分钟",
+      "scale": "32 × 32",
+      "note": "",
+      "files": [
+        {
+          "path": "T_DRIVE20150206.zip",
+          "label": "ZIP",
+          "bytes": 35974389
+        }
+      ],
+      "sources": [
+        [
+          "资料来源",
+          "https://github.com/panzheyi/ST-MetaNet/tree/master/flow-prediction"
+        ]
+      ],
+      "en": {
+        "kind": "Taxi grid flow",
+        "area": "Beijing, China",
+        "note": "",
+        "period": "2015-02-01 to 06-30",
+        "sample": "60 min",
+        "scale": "32 × 32"
+      }
+    },
+    {
+      "id": "22",
+      "name": "T_DRIVE_SMALL",
+      "task": "交通状态预测",
+      "topic": "出租车与网约车",
+      "shapes": [
+        "网格"
+      ],
+      "kind": "出租车网格流量",
+      "area": "中国·北京",
+      "period": "2008-02-02 至 02-08",
+      "sample": "60 分钟",
+      "scale": "32 × 32",
+      "note": "",
+      "files": [
+        {
+          "path": "T_DRIVE_SMALL.zip",
+          "label": "ZIP",
+          "bytes": 1216210
+        }
+      ],
+      "sources": [
+        [
+          "资料来源",
+          "https://www.microsoft.com/en-us/research/publication/t-drive-trajectory-data-sample/"
+        ]
+      ],
+      "en": {
+        "kind": "Taxi grid flow",
+        "area": "Beijing, China",
+        "note": "",
+        "period": "2008-02-02 to 02-08",
+        "sample": "60 min",
+        "scale": "32 × 32"
+      }
+    },
+    {
+      "id": "23",
+      "name": "NYCTaxi20140112",
+      "task": "交通状态预测",
+      "topic": "出租车与网约车",
+      "shapes": [
+        "网格"
+      ],
+      "kind": "出租车上车量、下车量",
+      "area": "美国·纽约",
+      "period": "2014-01-01 至 12-31",
+      "sample": "30 分钟",
+      "scale": "15 × 5",
+      "note": "",
+      "files": [
+        {
+          "path": "NYCTaxi20140112.zip",
+          "label": "ZIP",
+          "bytes": 11033275
+        }
+      ],
+      "sources": [
+        [
+          "资料来源",
+          "https://github.com/liulingbo918/ATFM/tree/master/data/TaxiNYC"
+        ]
+      ],
+      "en": {
+        "kind": "Taxi pickups & drop-offs",
+        "area": "New York, US",
+        "note": "",
+        "period": "2014-01-01 to 12-31",
+        "sample": "30 min",
+        "scale": "15 × 5"
+      }
+    },
+    {
+      "id": "24",
+      "name": "NYCTaxi20150103",
+      "task": "交通状态预测",
+      "topic": "出租车与网约车",
+      "shapes": [
+        "网格",
+        "网格 OD"
+      ],
+      "kind": "出租车网格进出量、网格 OD",
+      "area": "美国·纽约",
+      "period": "2015-01-01 至 03-01",
+      "sample": "30 分钟",
+      "scale": "10 × 20",
+      "note": "",
+      "files": [
+        {
+          "path": "NYCTaxi20150103.zip",
+          "label": "ZIP",
+          "bytes": 622969565
+        }
+      ],
+      "sources": [
+        [
+          "资料来源",
+          "https://github.com/tangxianfeng/STDN"
+        ]
+      ],
+      "en": {
+        "kind": "Taxi grid flow & grid OD",
+        "area": "New York, US",
+        "note": "",
+        "period": "2015-01-01 to 03-01",
+        "sample": "30 min",
+        "scale": "10 × 20"
+      }
+    },
+    {
+      "id": "25",
+      "name": "NYCTaxi20160102",
+      "task": "交通状态预测",
+      "topic": "出租车与网约车",
+      "shapes": [
+        "网格"
+      ],
+      "kind": "出租车网格流量",
+      "area": "美国·纽约",
+      "period": "2016-01-01 至 02-29",
+      "sample": "30 分钟",
+      "scale": "16 × 12",
+      "note": "",
+      "files": [
+        {
+          "path": "NYCTaxi20160102.zip",
+          "label": "ZIP",
+          "bytes": 3625022
+        }
+      ],
+      "sources": [
+        [
+          "资料来源",
+          "https://github.com/hxstarklin/DSAN"
+        ]
+      ],
+      "en": {
+        "kind": "Taxi grid flow",
+        "area": "New York, US",
+        "note": "",
+        "period": "2016-01-01 to 02-29",
+        "sample": "30 min",
+        "scale": "16 × 12"
+      }
+    },
+    {
+      "id": "26",
+      "name": "NYCTAXI20140112_FLOW",
+      "task": "交通状态预测",
+      "topic": "出租车与网约车",
+      "shapes": [
+        "网格"
+      ],
+      "kind": "出租车网格流量（ST-TSNet）",
+      "area": "美国·纽约",
+      "period": "2014-01 至 12（有缺口）",
+      "sample": "60 分钟",
+      "scale": "16 × 8",
+      "note": "暂缺（未找到处理后的版本）",
+      "files": [
+        {
+          "path": "上游原始版/26-STTSNet-TaxiNYC2014-上游文件本地打包.zip",
+          "label": "ST-TSNet 原始数据",
+          "bytes": 1565205
+        }
+      ],
+      "sources": [
+        [
+          "资料来源",
+          "https://github.com/LibCity/Bigscity-LibCity/pull/398"
+        ]
+      ],
+      "en": {
+        "kind": "Taxi grid flow (ST-TSNet)",
+        "area": "New York, US",
+        "note": "Processed version not found.",
+        "period": "2014-01 to 12 (gaps)",
+        "sample": "60 min",
+        "scale": "16 × 8"
+      }
+    },
+    {
+      "id": "27",
+      "name": "NYCTAXI_GRID",
+      "task": "交通状态预测",
+      "topic": "出租车与网约车",
+      "shapes": [
+        "网格"
+      ],
+      "kind": "出租车网格流量",
+      "area": "美国·纽约",
+      "period": "2014-01-01 至 03-31",
+      "sample": "60 分钟",
+      "scale": "10 × 20",
+      "note": "",
+      "files": [
+        {
+          "path": "NYCTAXI_GRID.zip",
+          "label": "ZIP",
+          "bytes": 2253930
+        }
+      ],
+      "sources": [
+        [
+          "资料来源",
+          "https://www.nyc.gov/site/tlc/about/tlc-trip-record-data.page"
+        ]
+      ],
+      "en": {
+        "kind": "Taxi grid flow",
+        "area": "New York, US",
+        "note": "",
+        "period": "2014-01-01 to 03-31",
+        "sample": "60 min",
+        "scale": "10 × 20"
+      }
+    },
+    {
+      "id": "28",
+      "name": "NYCTAXI_DYNA",
+      "task": "交通状态预测",
+      "topic": "出租车与网约车",
+      "shapes": [
+        "区域"
+      ],
+      "kind": "出租车分区进出量",
+      "area": "美国·纽约",
+      "period": "2020-01-01 至 03-31",
+      "sample": "60 分钟",
+      "scale": "263 个分区",
+      "note": "",
+      "files": [
+        {
+          "path": "NYCTAXI_DYNA.zip",
+          "label": "ZIP",
+          "bytes": 7600484
+        }
+      ],
+      "sources": [
+        [
+          "资料来源",
+          "https://drive.google.com/file/d/10jMJ5RPDMEGi1qFw26IDem9dKKMo1g6n/view?usp=drive_web"
+        ]
+      ],
+      "en": {
+        "kind": "Taxi zone flow",
+        "area": "New York, US",
+        "note": "",
+        "period": "2020-01-01 to 03-31",
+        "sample": "60 min",
+        "scale": "263 zones"
+      }
+    },
+    {
+      "id": "29",
+      "name": "NYCTAXI_OD",
+      "task": "交通状态预测",
+      "topic": "出租车与网约车",
+      "shapes": [
+        "区域 OD"
+      ],
+      "kind": "出租车分区 OD",
+      "area": "美国·纽约",
+      "period": "2020-04-01 至 06-30",
+      "sample": "60 分钟",
+      "scale": "263 个分区",
+      "note": "",
+      "files": [
+        {
+          "path": "NYCTAXI_OD.zip",
+          "label": "ZIP",
+          "bytes": 132786938
+        }
+      ],
+      "sources": [
+        [
+          "资料来源",
+          "https://www.nyc.gov/site/tlc/about/tlc-trip-record-data.page"
+        ]
+      ],
+      "en": {
+        "kind": "Taxi zone OD",
+        "area": "New York, US",
+        "note": "",
+        "period": "2020-04-01 to 06-30",
+        "sample": "60 min",
+        "scale": "263 zones"
+      }
+    },
+    {
+      "id": "30",
+      "name": "PORTO",
+      "task": "交通状态预测",
+      "topic": "出租车与网约车",
+      "shapes": [
+        "网格"
+      ],
+      "kind": "出租车网格流量",
+      "area": "葡萄牙·波尔图",
+      "period": "2013-07-01 至 09-30",
+      "sample": "60 分钟",
+      "scale": "20 × 10",
+      "note": "",
+      "files": [
+        {
+          "path": "PORTO.zip",
+          "label": "ZIP",
+          "bytes": 2281619
+        }
+      ],
+      "sources": [
+        [
+          "资料来源",
+          "https://archive.ics.uci.edu/dataset/339/taxi%2B"
+        ]
+      ],
+      "en": {
+        "kind": "Taxi grid flow",
+        "area": "Porto, Portugal",
+        "note": "",
+        "period": "2013-07-01 to 09-30",
+        "sample": "60 min",
+        "scale": "20 × 10"
+      }
+    },
+    {
+      "id": "31",
+      "name": "AUSTINRIDE",
+      "task": "交通状态预测",
+      "topic": "出租车与网约车",
+      "shapes": [
+        "网格"
+      ],
+      "kind": "网约车网格流量",
+      "area": "美国·奥斯汀",
+      "period": "2016-07-01 至 09-30",
+      "sample": "60 分钟",
+      "scale": "16 × 8",
+      "note": "",
+      "files": [
+        {
+          "path": "AUSTINRIDE.zip",
+          "label": "ZIP",
+          "bytes": 1456209
+        }
+      ],
+      "sources": [
+        [
+          "资料来源",
+          "https://data.world/ride-austin/ride-austin-june-6-april-13"
+        ]
+      ],
+      "en": {
+        "kind": "Ride-hailing grid flow",
+        "area": "Austin, US",
+        "note": "",
+        "period": "2016-07-01 to 09-30",
+        "sample": "60 min",
+        "scale": "16 × 8"
+      }
+    },
+    {
+      "id": "32",
+      "name": "Multi_Graph_Demand",
+      "task": "交通状态预测",
+      "topic": "出租车与网约车",
+      "shapes": [
+        "区域"
+      ],
+      "kind": "网约车需求预测",
+      "area": "美国·加州",
+      "period": "2017-01-01 至 02-09",
+      "sample": "5 分钟",
+      "scale": "30 个区域，345,600 条需求记录",
+      "note": ".dyna 的时间列实际名为 coordinates，加载前需核对表头，使用时需更改一下",
+      "files": [
+        {
+          "path": "补充-官方目录其他数据和辅助文件/Multi_Graph_Demand.zip",
+          "label": "ZIP",
+          "bytes": 2221264
+        }
+      ],
+      "sources": [
+        [
+          "资料来源",
+          "https://github.com/LibCity/Bigscity-LibCity-Datasets/blob/master/Multi_Graph_Demand.py"
+        ]
+      ],
+      "en": {
+        "kind": "Ride-hailing demand",
+        "area": "California, US",
+        "note": "The time column in .dyna is named coordinates. Check and rename it before loading.",
+        "period": "2017-01-01 to 02-09",
+        "sample": "5 min",
+        "scale": "30 areas, 345,600 requests"
+      }
+    },
+    {
+      "id": "33",
+      "name": "NYC_TOD",
+      "task": "交通状态预测",
+      "topic": "出租车与网约车",
+      "shapes": [
+        "网格 OD"
+      ],
+      "kind": "出租车网格 OD 流量",
+      "area": "美国·纽约",
+      "period": "2014-01-01 至 12-31",
+      "sample": "30 分钟",
+      "scale": "15 × 5 网格，98,550,000 条 OD 记录",
+      "note": "需要验证下是否能跑起来",
+      "files": [
+        {
+          "path": "补充-官方目录其他数据和辅助文件/NYC_TOD.zip",
+          "label": "ZIP",
+          "bytes": 288984388
+        }
+      ],
+      "sources": [
+        [
+          "资料来源",
+          "https://github.com/LibCity/Bigscity-LibCity-Datasets/blob/master/nyc_tod.py"
+        ]
+      ],
+      "en": {
+        "kind": "Taxi grid OD flow",
+        "area": "New York, US",
+        "note": "Execution still needs verification.",
+        "period": "2014-01-01 to 12-31",
+        "sample": "30 min",
+        "scale": "15 × 5 grid, 98,550,000 OD records"
+      }
+    },
+    {
+      "id": "34",
+      "name": "NYCBike20140409",
+      "task": "交通状态预测",
+      "topic": "共享单车",
+      "shapes": [
+        "网格"
+      ],
+      "kind": "单车网格流量",
+      "area": "美国·纽约",
+      "period": "2014-04-01 至 09-30",
+      "sample": "60 分钟",
+      "scale": "16 × 8",
+      "note": "",
+      "files": [
+        {
+          "path": "NYCBike20140409.zip",
+          "label": "ZIP",
+          "bytes": 3692001
+        }
+      ],
+      "sources": [
+        [
+          "资料来源",
+          "https://github.com/aptx1231/NYC-Dataset"
+        ]
+      ],
+      "en": {
+        "kind": "Bike grid flow",
+        "area": "New York, US",
+        "note": "",
+        "period": "2014-04-01 to 09-30",
+        "sample": "60 min",
+        "scale": "16 × 8"
+      }
+    },
+    {
+      "id": "35",
+      "name": "NYCBike20160708",
+      "task": "交通状态预测",
+      "topic": "共享单车",
+      "shapes": [
+        "网格",
+        "网格 OD"
+      ],
+      "kind": "单车网格进出量、网格 OD",
+      "area": "美国·纽约",
+      "period": "2016-07-01 至 08-29",
+      "sample": "30 分钟",
+      "scale": "10 × 20",
+      "note": "",
+      "files": [
+        {
+          "path": "NYCBike20160708.zip",
+          "label": "ZIP",
+          "bytes": 615303651
+        }
+      ],
+      "sources": [
+        [
+          "资料来源",
+          "https://github.com/tangxianfeng/STDN"
+        ]
+      ],
+      "en": {
+        "kind": "Bike grid flow & grid OD",
+        "area": "New York, US",
+        "note": "",
+        "period": "2016-07-01 to 08-29",
+        "sample": "30 min",
+        "scale": "10 × 20"
+      }
+    },
+    {
+      "id": "36",
+      "name": "NYCBike20160809",
+      "task": "交通状态预测",
+      "topic": "共享单车",
+      "shapes": [
+        "网格"
+      ],
+      "kind": "单车网格流量",
+      "area": "美国·纽约",
+      "period": "2016-08-01 至 09-29",
+      "sample": "30 分钟",
+      "scale": "14 × 8",
+      "note": "",
+      "files": [
+        {
+          "path": "NYCBike20160809.zip",
+          "label": "ZIP",
+          "bytes": 2048315
+        }
+      ],
+      "sources": [
+        [
+          "资料来源",
+          "https://github.com/hxstarklin/DSAN"
+        ]
+      ],
+      "en": {
+        "kind": "Bike grid flow",
+        "area": "New York, US",
+        "note": "",
+        "period": "2016-08-01 to 09-29",
+        "sample": "30 min",
+        "scale": "14 × 8"
+      }
+    },
+    {
+      "id": "37",
+      "name": "NYCBIKE",
+      "task": "交通状态预测",
+      "topic": "共享单车",
+      "shapes": [
+        "网格"
+      ],
+      "kind": "单车网格流量",
+      "area": "美国·纽约",
+      "period": "2020-07-01 至 09-30",
+      "sample": "60 分钟",
+      "scale": "10 × 20",
+      "note": "",
+      "files": [
+        {
+          "path": "NYCBIKE.zip",
+          "label": "ZIP",
+          "bytes": 2804348
+        }
+      ],
+      "sources": [
+        [
+          "资料来源",
+          "https://www.citibikenyc.com/system-data"
+        ]
+      ],
+      "en": {
+        "kind": "Bike grid flow",
+        "area": "New York, US",
+        "note": "",
+        "period": "2020-07-01 to 09-30",
+        "sample": "60 min",
+        "scale": "10 × 20"
+      }
+    },
+    {
+      "id": "38",
+      "name": "BIKEDC",
+      "task": "交通状态预测",
+      "topic": "共享单车",
+      "shapes": [
+        "网格"
+      ],
+      "kind": "单车网格流量",
+      "area": "美国·华盛顿特区",
+      "period": "2020-07-01 至 09-30",
+      "sample": "60 分钟",
+      "scale": "16 × 8",
+      "note": "",
+      "files": [
+        {
+          "path": "BIKEDC.zip",
+          "label": "ZIP",
+          "bytes": 1603307
+        }
+      ],
+      "sources": [
+        [
+          "资料来源",
+          "https://www.capitalbikeshare.com/system-data"
+        ]
+      ],
+      "en": {
+        "kind": "Bike grid flow",
+        "area": "Washington DC, US",
+        "note": "",
+        "period": "2020-07-01 to 09-30",
+        "sample": "60 min",
+        "scale": "16 × 8"
+      }
+    },
+    {
+      "id": "39",
+      "name": "BIKECHI",
+      "task": "交通状态预测",
+      "topic": "共享单车",
+      "shapes": [
+        "网格"
+      ],
+      "kind": "单车网格流量",
+      "area": "美国·芝加哥",
+      "period": "2020-07-01 至 09-30",
+      "sample": "30 或 60 分钟",
+      "scale": "15 × 18",
+      "note": "",
+      "files": [
+        {
+          "path": "BIKECHI202007-202009.zip",
+          "label": "30 分钟修正版",
+          "bytes": 6689633
+        },
+        {
+          "path": "BIKECHI202007-202009-3600.zip",
+          "label": "60 分钟版",
+          "bytes": 3355148
+        },
+        {
+          "path": "上游原始版/BIKECHI202007-202009.zip",
+          "label": "30 分钟原包（配置前缀不符）",
+          "bytes": 6686247
+        }
+      ],
+      "sources": [
+        [
+          "LibCity · 30 分钟",
+          "https://drive.google.com/file/d/1MtkDAb9wgBhTEyON7JBchvBtykC6GGib/view"
+        ],
+        [
+          "LibCity · 60 分钟",
+          "https://drive.google.com/file/d/1Ik1A5fH-GWqwh5A1a3NijvFw9JuB2IYu/view"
+        ],
+        [
+          "资料来源",
+          "https://www.divvybikes.com/system-data"
+        ]
+      ],
+      "en": {
+        "kind": "Bike grid flow",
+        "area": "Chicago, US",
+        "note": "",
+        "period": "2020-07-01 to 09-30",
+        "sample": "30 or 60 min",
+        "scale": "15 × 18"
+      }
+    },
+    {
+      "id": "40",
+      "name": "NYC_RISK",
+      "task": "交通状态预测",
+      "topic": "事故风险",
+      "shapes": [
+        "风险"
+      ],
+      "kind": "交通事故风险",
+      "area": "美国·纽约",
+      "period": "2013 全年",
+      "sample": "60 分钟",
+      "scale": "243 个图节点",
+      "note": "",
+      "files": [
+        {
+          "path": "NYC_RISK.zip",
+          "label": "ZIP",
+          "bytes": 37672358
+        }
+      ],
+      "sources": [
+        [
+          "资料来源",
+          "https://github.com/Echohhhhhh/GSNet"
+        ]
+      ],
+      "en": {
+        "kind": "Crash risk",
+        "area": "New York, US",
+        "note": "",
+        "period": "2013 (full year)",
+        "sample": "60 min",
+        "scale": "243 graph nodes"
+      }
+    },
+    {
+      "id": "41",
+      "name": "CHICAGO_RISK",
+      "task": "交通状态预测",
+      "topic": "事故风险",
+      "shapes": [
+        "风险"
+      ],
+      "kind": "交通事故风险",
+      "area": "美国·芝加哥",
+      "period": "2016-02-01 至 09-30",
+      "sample": "60 分钟",
+      "scale": "197 个图节点；20 × 20 网格",
+      "note": "",
+      "files": [
+        {
+          "path": "CHICAGO_RISK.zip",
+          "label": "ZIP",
+          "bytes": 23359496
+        }
+      ],
+      "sources": [
+        [
+          "资料来源",
+          "https://github.com/Echohhhhhh/GSNet"
+        ]
+      ],
+      "en": {
+        "kind": "Crash risk",
+        "area": "Chicago, US",
+        "note": "",
+        "period": "2016-02-01 to 09-30",
+        "sample": "60 min",
+        "scale": "197 graph nodes; 20 × 20 grid"
+      }
+    },
+    {
+      "id": "42",
+      "name": "ANTWERP",
+      "task": "交通状态预测",
+      "topic": "待分类",
+      "shapes": [
+        "待分类"
+      ],
+      "kind": "交通状态",
+      "area": "比利时·安特卫普",
+      "period": "—",
+      "sample": "—",
+      "scale": "—",
+      "note": "未找到",
+      "files": [],
+      "sources": [],
+      "reference": "./agentcity-modernization/Bigscity-LibCity/libcity/config/task_config.json#L348",
+      "en": {
+        "kind": "Traffic state",
+        "area": "Antwerp, Belgium",
+        "note": "Not found.",
+        "period": "—",
+        "sample": "—",
+        "scale": "—"
+      }
+    },
+    {
+      "id": "43",
+      "name": "Bangkok",
+      "task": "交通状态预测",
+      "topic": "待分类",
+      "shapes": [
+        "待分类"
+      ],
+      "kind": "交通状态",
+      "area": "泰国·曼谷",
+      "period": "—",
+      "sample": "—",
+      "scale": "—",
+      "note": "未找到",
+      "files": [],
+      "sources": [],
+      "reference": "./agentcity-modernization/Bigscity-LibCity/libcity/config/task_config.json#L349",
+      "en": {
+        "kind": "Traffic state",
+        "area": "Bangkok, Thailand",
+        "note": "Not found.",
+        "period": "—",
+        "sample": "—",
+        "scale": "—"
+      }
+    },
+    {
+      "id": "44",
+      "name": "Barcelona",
+      "task": "交通状态预测",
+      "topic": "待分类",
+      "shapes": [
+        "待分类"
+      ],
+      "kind": "交通状态",
+      "area": "西班牙·巴塞罗那",
+      "period": "—",
+      "sample": "—",
+      "scale": "—",
+      "note": "未找到",
+      "files": [],
+      "sources": [],
+      "reference": "./agentcity-modernization/Bigscity-LibCity/libcity/config/task_config.json#L350",
+      "en": {
+        "kind": "Traffic state",
+        "area": "Barcelona, Spain",
+        "note": "Not found.",
+        "period": "—",
+        "sample": "—",
+        "scale": "—"
+      }
+    },
+    {
+      "id": "45",
+      "name": "foursquare_tky",
+      "task": "轨迹位置预测",
+      "topic": "签到与位置",
+      "shapes": [
+        "POI 签到"
+      ],
+      "kind": "兴趣点签到",
+      "area": "日本·东京",
+      "period": "2012-04-04 至 2013-02-16",
+      "sample": "按签到事件",
+      "scale": "573,703 条",
+      "note": "",
+      "files": [
+        {
+          "path": "foursquare_tky.zip",
+          "label": "ZIP",
+          "bytes": 8534374
+        }
+      ],
+      "sources": [
+        [
+          "资料来源",
+          "https://drive.google.com/file/d/1-J36AE3DAwsydo8o3TqD41f5NnVd9AgL/view?usp=drive_web"
+        ]
+      ],
+      "en": {
+        "kind": "POI check-ins",
+        "area": "Tokyo, Japan",
+        "note": "",
+        "period": "2012-04-04 to 2013-02-16",
+        "sample": "Per check-in",
+        "scale": "573,703 records"
+      }
+    },
+    {
+      "id": "46",
+      "name": "foursquare_nyc",
+      "task": "轨迹位置预测",
+      "topic": "签到与位置",
+      "shapes": [
+        "POI 签到"
+      ],
+      "kind": "兴趣点签到",
+      "area": "美国·纽约",
+      "period": "2012-04-03 至 2013-02-15",
+      "sample": "按签到事件",
+      "scale": "227,428 条",
+      "note": "",
+      "files": [
+        {
+          "path": "foursquare_nyc.zip",
+          "label": "ZIP",
+          "bytes": 3280251
+        }
+      ],
+      "sources": [
+        [
+          "资料来源",
+          "https://drive.google.com/file/d/1iyf48DIXC9IxI0FrWP8qz7aziWD-63Bx/view?usp=drive_web"
+        ]
+      ],
+      "en": {
+        "kind": "POI check-ins",
+        "area": "New York, US",
+        "note": "",
+        "period": "2012-04-03 to 2013-02-15",
+        "sample": "Per check-in",
+        "scale": "227,428 records"
+      }
+    },
+    {
+      "id": "47",
+      "name": "gowalla",
+      "task": "轨迹位置预测",
+      "topic": "签到与位置",
+      "shapes": [
+        "POI 签到"
+      ],
+      "kind": "签到及社交关系",
+      "area": "全球多地",
+      "period": "2009-02-04 至 2010-10-23",
+      "sample": "按签到事件",
+      "scale": "6,442,892 条",
+      "note": "",
+      "files": [
+        {
+          "path": "gowalla.zip",
+          "label": "ZIP",
+          "bytes": 107638388
+        }
+      ],
+      "sources": [
+        [
+          "资料来源",
+          "https://snap.stanford.edu/data/loc-gowalla.html"
+        ]
+      ],
+      "en": {
+        "kind": "Check-ins & social ties",
+        "area": "Worldwide",
+        "note": "",
+        "period": "2009-02-04 to 2010-10-23",
+        "sample": "Per check-in",
+        "scale": "6,442,892 records"
+      }
+    },
+    {
+      "id": "48",
+      "name": "foursquare_serm",
+      "task": "轨迹位置预测",
+      "topic": "签到与位置",
+      "shapes": [
+        "POI 签到"
+      ],
+      "kind": "语义签到（SERM）",
+      "area": "美国·纽约",
+      "period": "2010-02-25 至 2011-01-19",
+      "sample": "按签到事件",
+      "scale": "293,559 条",
+      "note": "未找到处理后的版本",
+      "files": [
+        {
+          "path": "serm-git.zip",
+          "label": "SERM 实验包",
+          "bytes": 428906556
+        }
+      ],
+      "sources": [
+        [
+          "资料来源",
+          "https://github.com/yaodi833/serm"
+        ]
+      ],
+      "en": {
+        "kind": "Semantic check-ins (SERM)",
+        "area": "New York, US",
+        "note": "Processed version not found.",
+        "period": "2010-02-25 to 2011-01-19",
+        "sample": "Per check-in",
+        "scale": "293,559 records"
+      }
+    },
+    {
+      "id": "49",
+      "name": "brightkite",
+      "task": "轨迹位置预测",
+      "topic": "签到与位置",
+      "shapes": [
+        "POI 签到"
+      ],
+      "kind": "兴趣点签到及社交关系",
+      "area": "全球多地",
+      "period": "2008-03-21 至 2010-10-18",
+      "sample": "按签到事件",
+      "scale": "51,406 人，772,966 个地点，4,747,281 条签到",
+      "note": "",
+      "files": [
+        {
+          "path": "补充-官方目录其他数据和辅助文件/brightkite.zip",
+          "label": "ZIP",
+          "bytes": 67068568
+        }
+      ],
+      "sources": [
+        [
+          "资料来源",
+          "https://snap.stanford.edu/data/loc-brightkite.html"
+        ]
+      ],
+      "en": {
+        "kind": "POI check-ins & social ties",
+        "area": "Worldwide",
+        "note": "",
+        "period": "2008-03-21 to 2010-10-18",
+        "sample": "Per check-in",
+        "scale": "51,406 users, 772,966 places, 4,747,281 check-ins"
+      }
+    },
+    {
+      "id": "50",
+      "name": "instagram",
+      "task": "轨迹位置预测",
+      "topic": "签到与位置",
+      "shapes": [
+        "POI 签到"
+      ],
+      "kind": "带文本的兴趣点签到",
+      "area": "美国·纽约",
+      "period": "2011-06-15 至 2016-11-08",
+      "sample": "按签到事件",
+      "scale": "78,233 人，13,187 个地点，2,205,794 条签到",
+      "note": "",
+      "files": [
+        {
+          "path": "补充-官方目录其他数据和辅助文件/instagram.zip",
+          "label": "ZIP",
+          "bytes": 158835916
+        }
+      ],
+      "sources": [
+        [
+          "资料来源",
+          "https://libcity.ai/Bigscity-LibCity-Docs/user_guide/data/raw_data.html#instagram"
+        ]
+      ],
+      "en": {
+        "kind": "POI check-ins with text",
+        "area": "New York, US",
+        "note": "",
+        "period": "2011-06-15 to 2016-11-08",
+        "sample": "Per check-in",
+        "scale": "78,233 users, 13,187 places, 2,205,794 check-ins"
+      }
+    },
+    {
+      "id": "51",
+      "name": "Proto",
+      "task": "轨迹位置预测",
+      "topic": "签到与位置",
+      "shapes": [
+        "合成轨迹"
+      ],
+      "kind": "合成测试轨迹",
+      "area": "无真实城市",
+      "period": "无真实采集期",
+      "sample": "测试说明未列周期",
+      "scale": "未给出固定规模",
+      "note": "未找到处理后的版本",
+      "files": [],
+      "sources": [],
+      "reference": "./agentcity-modernization/documentation/DiffTraj_migration_summary.md#L274",
+      "en": {
+        "kind": "Synthetic test tracks",
+        "area": "Synthetic",
+        "note": "Processed version not found.",
+        "period": "Synthetic",
+        "sample": "Interval not specified",
+        "scale": "Not specified"
+      }
+    },
+    {
+      "id": "52",
+      "name": "Chengdu_Taxi_Sample1",
+      "task": "到达时间估计",
+      "topic": "出租车轨迹",
+      "shapes": [
+        "GPS 轨迹"
+      ],
+      "kind": "出租车 GPS 轨迹",
+      "area": "中国·成都",
+      "period": "2014-08-03 至 08-30，25 天有记录",
+      "sample": "不等间隔，中位 31 秒",
+      "scale": "19,400 条轨迹",
+      "note": "",
+      "files": [
+        {
+          "path": "Chengdu_Taxi_Sample1.zip",
+          "label": "ZIP",
+          "bytes": 14913018
+        }
+      ],
+      "sources": [
+        [
+          "资料来源",
+          "https://drive.google.com/file/d/1P2faZ0lrwpGQ8RMkWYKLnH5OAvaaW3MJ/view?usp=drive_web"
+        ]
+      ],
+      "en": {
+        "kind": "Taxi GPS tracks",
+        "area": "Chengdu, China",
+        "note": "",
+        "period": "2014-08-03 to 08-30, 25 recorded days",
+        "sample": "Irregular, median 31 s",
+        "scale": "19,400 tracks"
+      }
+    },
+    {
+      "id": "53",
+      "name": "Beijing_Taxi_Sample",
+      "task": "到达时间估计",
+      "topic": "出租车轨迹",
+      "shapes": [
+        "GPS 轨迹"
+      ],
+      "kind": "出租车 GPS 轨迹",
+      "area": "中国·北京",
+      "period": "2013-10-08 至 10-30，22 天有记录",
+      "sample": "不等间隔，中位 42 秒",
+      "scale": "22,000 条轨迹",
+      "note": "",
+      "files": [
+        {
+          "path": "Beijing_Taxi_Sample.zip",
+          "label": "ZIP",
+          "bytes": 43693482
+        }
+      ],
+      "sources": [
+        [
+          "资料来源",
+          "https://drive.google.com/file/d/1LIiXetX7Q8vysVOlgBIwDEFA47y4vBxU/view?usp=drive_web"
+        ]
+      ],
+      "en": {
+        "kind": "Taxi GPS tracks",
+        "area": "Beijing, China",
+        "note": "",
+        "period": "2013-10-08 to 10-30, 22 recorded days",
+        "sample": "Irregular, median 42 s",
+        "scale": "22,000 tracks"
+      }
+    },
+    {
+      "id": "54",
+      "name": "global",
+      "task": "地图匹配",
+      "topic": "GPS 与路网",
+      "shapes": [
+        "GPS 轨迹"
+      ],
+      "kind": "GPS 与路网·总集",
+      "area": "全球多地",
+      "period": "无绝对日期",
+      "sample": "96.89% 为 1 秒",
+      "scale": "100 条轨迹，共 247,251 个 GPS 点",
+      "note": "需分目录使用，Global.zip\n00000000/–00000099/",
+      "files": [
+        {
+          "path": "Global.zip",
+          "label": "ZIP",
+          "bytes": 98901847
+        },
+        {
+          "path": "上游原始版/map-matching-dataset.zip",
+          "label": "原始总包",
+          "bytes": 31710751
+        }
+      ],
+      "sources": [
+        [
+          "LibCity 标准版",
+          "https://drive.google.com/file/d/1wLfGLamS7v9fvdj7uQRudx4Z6Uc3q2oo/view"
+        ],
+        [
+          "资料来源",
+          "https://zenodo.org/records/57731"
+        ]
+      ],
+      "en": {
+        "kind": "GPS & road network · full set",
+        "area": "Worldwide",
+        "note": "Use individual folders in Global.zip\n00000000/–00000099/",
+        "period": "No absolute date",
+        "sample": "96.89% at 1 s",
+        "scale": "100 tracks, 247,251 GPS points"
+      }
+    },
+    {
+      "id": "55",
+      "name": "Seattle",
+      "task": "地图匹配",
+      "topic": "GPS 与路网",
+      "shapes": [
+        "GPS 轨迹"
+      ],
+      "kind": "GPS 与路网",
+      "area": "美国·西雅图",
+      "period": "2009-01-17\n20:27:37–22:34:28",
+      "sample": "99.95% 为 1 秒",
+      "scale": "7,531 个 GPS 点",
+      "note": "",
+      "files": [
+        {
+          "path": "Seattle.zip",
+          "label": "ZIP",
+          "bytes": 21623351
+        }
+      ],
+      "sources": [
+        [
+          "资料来源",
+          "https://www.microsoft.com/en-us/research/publication/hidden-markov-map-matching-noise-sparseness/"
+        ]
+      ],
+      "en": {
+        "kind": "GPS & road network",
+        "area": "Seattle, US",
+        "note": "",
+        "period": "2009-01-17\n20:27:37–22:34:28",
+        "sample": "99.95% at 1 s",
+        "scale": "7,531 GPS points"
+      }
+    },
+    {
+      "id": "56",
+      "name": "Neftekamsk",
+      "task": "地图匹配",
+      "topic": "GPS 与路网",
+      "shapes": [
+        "GPS 轨迹"
+      ],
+      "kind": "Global 城市子集",
+      "area": "俄罗斯·Neftekamsk",
+      "period": "2015",
+      "sample": "99.96% 为 1 秒",
+      "scale": "2,503 个 GPS 点",
+      "note": "Global.zip\n00000000/",
+      "files": [
+        {
+          "path": "Global.zip",
+          "label": "ZIP",
+          "bytes": 98901847
+        }
+      ],
+      "sources": [
+        [
+          "LibCity 总包",
+          "https://drive.google.com/file/d/1wLfGLamS7v9fvdj7uQRudx4Z6Uc3q2oo/view"
+        ],
+        [
+          "资料来源",
+          "https://zenodo.org/records/57731"
+        ]
+      ],
+      "en": {
+        "kind": "Global subset",
+        "area": "Neftekamsk, Russia",
+        "note": "Global.zip\n00000000/",
+        "period": "2015",
+        "sample": "99.96% at 1 s",
+        "scale": "2,503 GPS points"
+      }
+    },
+    {
+      "id": "57",
+      "name": "Valky",
+      "task": "地图匹配",
+      "topic": "GPS 与路网",
+      "shapes": [
+        "GPS 轨迹"
+      ],
+      "kind": "Global 城市子集",
+      "area": "乌克兰·Valky",
+      "period": "2015",
+      "sample": "固定 1 秒",
+      "scale": "1,045 个 GPS 点",
+      "note": "Global.zip\n00000005/",
+      "files": [
+        {
+          "path": "Global.zip",
+          "label": "ZIP",
+          "bytes": 98901847
+        }
+      ],
+      "sources": [
+        [
+          "LibCity 总包",
+          "https://drive.google.com/file/d/1wLfGLamS7v9fvdj7uQRudx4Z6Uc3q2oo/view"
+        ],
+        [
+          "资料来源",
+          "https://zenodo.org/records/57731"
+        ]
+      ],
+      "en": {
+        "kind": "Global subset",
+        "area": "Valky, Ukraine",
+        "note": "Global.zip\n00000005/",
+        "period": "2015",
+        "sample": "1 s",
+        "scale": "1,045 GPS points"
+      }
+    },
+    {
+      "id": "58",
+      "name": "Ruzhany",
+      "task": "地图匹配",
+      "topic": "GPS 与路网",
+      "shapes": [
+        "GPS 轨迹"
+      ],
+      "kind": "Global 城市子集",
+      "area": "白俄罗斯·Ruzhany",
+      "period": "无绝对日期",
+      "sample": "固定 1 秒",
+      "scale": "2,353 个 GPS 点",
+      "note": "Global.zip\n00000020/",
+      "files": [
+        {
+          "path": "Global.zip",
+          "label": "ZIP",
+          "bytes": 98901847
+        }
+      ],
+      "sources": [
+        [
+          "LibCity 总包",
+          "https://drive.google.com/file/d/1wLfGLamS7v9fvdj7uQRudx4Z6Uc3q2oo/view"
+        ],
+        [
+          "资料来源",
+          "https://zenodo.org/records/57731"
+        ]
+      ],
+      "en": {
+        "kind": "Global subset",
+        "area": "Ruzhany, Belarus",
+        "note": "Global.zip\n00000020/",
+        "period": "No absolute date",
+        "sample": "1 s",
+        "scale": "2,353 GPS points"
+      }
+    },
+    {
+      "id": "59",
+      "name": "Santander",
+      "task": "地图匹配",
+      "topic": "GPS 与路网",
+      "shapes": [
+        "GPS 轨迹"
+      ],
+      "kind": "Global 城市子集",
+      "area": "西班牙·Santander",
+      "period": "2015",
+      "sample": "99.85% 为 1 秒",
+      "scale": "654 个 GPS 点",
+      "note": "Global.zip\n00000030/",
+      "files": [
+        {
+          "path": "Global.zip",
+          "label": "ZIP",
+          "bytes": 98901847
+        }
+      ],
+      "sources": [
+        [
+          "LibCity 总包",
+          "https://drive.google.com/file/d/1wLfGLamS7v9fvdj7uQRudx4Z6Uc3q2oo/view"
+        ],
+        [
+          "资料来源",
+          "https://zenodo.org/records/57731"
+        ]
+      ],
+      "en": {
+        "kind": "Global subset",
+        "area": "Santander, Spain",
+        "note": "Global.zip\n00000030/",
+        "period": "2015",
+        "sample": "99.85% at 1 s",
+        "scale": "654 GPS points"
+      }
+    },
+    {
+      "id": "60",
+      "name": "Spaichingen",
+      "task": "地图匹配",
+      "topic": "GPS 与路网",
+      "shapes": [
+        "GPS 轨迹"
+      ],
+      "kind": "Global 城市子集",
+      "area": "德国·Spaichingen",
+      "period": "2015",
+      "sample": "固定 1 秒",
+      "scale": "518 个 GPS 点",
+      "note": "Global.zip\n00000050/",
+      "files": [
+        {
+          "path": "Global.zip",
+          "label": "ZIP",
+          "bytes": 98901847
+        }
+      ],
+      "sources": [
+        [
+          "LibCity 总包",
+          "https://drive.google.com/file/d/1wLfGLamS7v9fvdj7uQRudx4Z6Uc3q2oo/view"
+        ],
+        [
+          "资料来源",
+          "https://zenodo.org/records/57731"
+        ]
+      ],
+      "en": {
+        "kind": "Global subset",
+        "area": "Spaichingen, Germany",
+        "note": "Global.zip\n00000050/",
+        "period": "2015",
+        "sample": "1 s",
+        "scale": "518 GPS points"
+      }
+    },
+    {
+      "id": "61",
+      "name": "NovoHamburgo",
+      "task": "地图匹配",
+      "topic": "GPS 与路网",
+      "shapes": [
+        "GPS 轨迹"
+      ],
+      "kind": "Global 城市子集",
+      "area": "巴西·Novo Hamburgo",
+      "period": "无绝对日期",
+      "sample": "77.29% 为 1 秒",
+      "scale": "5,584 个 GPS 点",
+      "note": "Global.zip\n00000098/",
+      "files": [
+        {
+          "path": "Global.zip",
+          "label": "ZIP",
+          "bytes": 98901847
+        }
+      ],
+      "sources": [
+        [
+          "LibCity 总包",
+          "https://drive.google.com/file/d/1wLfGLamS7v9fvdj7uQRudx4Z6Uc3q2oo/view"
+        ],
+        [
+          "资料来源",
+          "https://zenodo.org/records/57731"
+        ]
+      ],
+      "en": {
+        "kind": "Global subset",
+        "area": "Novo Hamburgo, Brazil",
+        "note": "Global.zip\n00000098/",
+        "period": "No absolute date",
+        "sample": "77.29% at 1 s",
+        "scale": "5,584 GPS points"
+      }
+    },
+    {
+      "id": "62",
+      "name": "BJ_roadmap",
+      "task": "路网表示学习",
+      "topic": "静态路网",
+      "shapes": [
+        "路网"
+      ],
+      "kind": "静态路网（边图、点图）",
+      "area": "中国·北京",
+      "period": "标准包未列快照日期",
+      "sample": "不适用",
+      "scale": "38,027 条路段、16,927 个路口",
+      "note": "bj_roadmap_edge.zip\n是边图\nbj_roadmap_node.zip\n是点图",
+      "files": [
+        {
+          "path": "bj_roadmap_edge.zip",
+          "label": "边图",
+          "bytes": 1530892
+        },
+        {
+          "path": "bj_roadmap_node.zip",
+          "label": "点图",
+          "bytes": 704893
+        }
+      ],
+      "sources": [
+        [
+          "LibCity · 边图",
+          "https://drive.google.com/file/d/1xihx2_x6MrhxPVbm7h545u1WS5dssqsV/view"
+        ],
+        [
+          "LibCity · 点图",
+          "https://drive.google.com/file/d/1NsaEk-1O4k0pMTWaorodTbIUBRuPqMYf/view"
+        ],
+        [
+          "资料来源",
+          "https://github.com/LibCity/Bigscity-LibCity-Docs/blob/master/source/user_guide/data/raw_data.md#bj_roadmap"
+        ]
+      ],
+      "en": {
+        "kind": "Static road network (edge & node graphs)",
+        "area": "Beijing, China",
+        "note": "bj_roadmap_edge.zip: edge graph\nbj_roadmap_node.zip: node graph",
+        "period": "Snapshot date not specified",
+        "sample": "N/A",
+        "scale": "38,027 road segments, 16,927 junctions"
+      }
+    },
+    {
+      "id": "63",
+      "name": "geolife",
+      "task": "轨迹表示学习",
+      "topic": "个人与车辆轨迹",
+      "shapes": [
+        "GPS 轨迹"
+      ],
+      "kind": "个人 GPS 轨迹",
+      "area": "多地，以北京为主",
+      "period": "2007-04 至 2012-08（原版）",
+      "sample": "多为 1–5 秒或 5–10 米",
+      "scale": "17,621 条轨迹（官方）\n18,670 个 .plt 文件",
+      "note": "未找到处理后的版本。",
+      "files": [
+        {
+          "path": "上游原始版/Geolife Trajectories 1.3.zip",
+          "label": "微软原版",
+          "bytes": 313164406
+        }
+      ],
+      "sources": [
+        [
+          "资料来源",
+          "https://www.microsoft.com/en-us/research/publication/geolife-gps-trajectory-dataset-user-guide/"
+        ]
+      ],
+      "en": {
+        "kind": "Personal GPS tracks",
+        "area": "Multiple locations, mainly Beijing",
+        "note": "Processed version not found.",
+        "period": "2007-04 to 2012-08 (original)",
+        "sample": "Mostly 1–5 s or 5–10 m",
+        "scale": "17,621 tracks (official)\n18,670 .plt files"
+      }
+    },
+    {
+      "id": "64",
+      "name": "porto",
+      "task": "轨迹表示学习",
+      "topic": "个人与车辆轨迹",
+      "shapes": [
+        "路段轨迹"
+      ],
+      "kind": "路网轨迹",
+      "area": "葡萄牙·波尔图",
+      "period": "2013-07-01 至 2014-07-01",
+      "sample": "按路段记时",
+      "scale": "435 名用户，695,085 条轨迹",
+      "note": "待确认处理后的版本是否适配LibCity",
+      "files": [
+        {
+          "path": "上游原始版/Porto_data.zip",
+          "label": "START 预处理版",
+          "bytes": 413788135
+        },
+        {
+          "path": "taxi+service+trajectory+prediction+challenge+ecml+pkdd+2015.zip",
+          "label": "UCI 原始 GPS",
+          "bytes": 534065916
+        }
+      ],
+      "sources": [
+        [
+          "START",
+          "https://github.com/aptx1231/START"
+        ],
+        [
+          "处理版网盘",
+          "https://drive.google.com/file/d/14yTivaV41gst0_k4ufHBHSV205tcRNqb/view"
+        ]
+      ],
+      "reference": "./LibCity论文/proposedlibrary.tex#L182",
+      "en": {
+        "kind": "Road segment tracks",
+        "area": "Porto, Portugal",
+        "note": "Compatibility of the processed version with LibCity is unconfirmed.",
+        "period": "2013-07-01 to 2014-07-01",
+        "sample": "Per road segment",
+        "scale": "435 users, 695,085 tracks"
+      }
+    },
+    {
+      "id": "65",
+      "name": "bj_taxi",
+      "task": "轨迹表示学习",
+      "topic": "个人与车辆轨迹",
+      "shapes": [
+        "路段轨迹"
+      ],
+      "kind": "出租车路网轨迹",
+      "area": "中国·北京",
+      "period": "2015-11-01 至 11-30",
+      "sample": "按路段记时，无固定周期说明",
+      "scale": "1,677 个用户，1,018,312 条轨迹",
+      "note": "待确认处理后的版本是否适配LibCity",
+      "files": [
+        {
+          "path": "BJ_data.zip",
+          "label": "START 北京版（仅限科研）",
+          "bytes": 212504529
+        }
+      ],
+      "sources": [
+        [
+          "START 北京版",
+          "https://github.com/aptx1231/START/blob/master/bj-data-introduction.md"
+        ],
+        [
+          "网盘",
+          "https://pan.baidu.com/s/1TbqhtImm_dWQZ1-9-1XsIQ?pwd=1231"
+        ]
+      ],
+      "en": {
+        "kind": "Taxi road segment tracks",
+        "area": "Beijing, China",
+        "note": "Compatibility of the processed version with LibCity is unconfirmed.",
+        "period": "2015-11-01 to 11-30",
+        "sample": "Per road segment, interval not specified",
+        "scale": "1,677 users, 1,018,312 tracks"
+      }
+    }
+  ],
+  "supplement": {
+    "name": "GloVe Twitter 50 维词向量",
+    "task": "轨迹位置预测 · SERM",
+    "note": "每行是一个词和 50 个数。例如，地点类别是 Coffee Shop 时，SERM 会拆出 coffee 和 shop，查找各自的向量，把地点的语义与用户到访的地点和时间一起用于预测下一站。词向量是在大量文本中按词语共同出现的情况预先学到的，不是经纬度或人工打分。",
+    "files": [
+      {
+        "path": "补充-官方目录其他数据和辅助文件/serm_glove_word_vec.zip",
+        "label": "ZIP",
+        "bytes": 214278387
+      }
+    ],
+    "sources": [
+      [
+        "斯坦福 GloVe",
+        "https://nlp.stanford.edu/projects/glove/"
+      ]
+    ],
+    "en": {
+      "name": "GloVe Twitter 50-dimensional word vectors",
+      "task": "Trajectory location prediction · SERM",
+      "note": "Each line contains a word and 50 numbers. For Coffee Shop, SERM looks up coffee and shop and combines those vectors with visit locations and times to predict the next stop. Vectors are learned from word co-occurrence in large text corpora; they are neither coordinates nor manual scores."
+    }
+  }
+}
