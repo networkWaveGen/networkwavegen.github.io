@@ -168,6 +168,9 @@
 .ds-resources { margin-top: var(--s4); border-top: 1px dashed var(--line); padding-top: var(--s3); font-size: var(--label); }
 .ds-file, .ds-sources, .ds-aux summary { display: flex; flex-wrap: wrap; align-items: center; gap: 0 var(--s5); }
 .ds-sources { align-items: baseline; }
+.ds-split { width: 100%; display: grid; gap: var(--s2); }
+.ds-split summary { cursor: pointer; color: var(--action-deep); font-weight: 600; }
+.ds-parts { display: flex; flex-wrap: wrap; gap: var(--s2) var(--s4); margin-block: var(--s3); }
 .ds-file { padding: var(--s1) 0; }
 .ds-resources code { color: var(--muted); line-height: 1.6; font-size: .8125rem; overflow-wrap: anywhere; user-select: all; }
 .ds-aux { padding: var(--s4) var(--ds-gutter); }

@@ -368,6 +368,64 @@ const renderDatasets = (() => {
     refresh();
   }
 
+  function splitDownload(file) {
+    const panel = el("div", "ds-split");
+    const translate = (zh, en) => english() ? en : zh;
+    const script = link(translate("下载自动合并脚本", "Download helper script"), file.url, "ds-download text-link", "download");
+    script.download = "download-q-traffic.py";
+    const guide = el("p", "", translate(
+      "在目标文件夹运行以下命令，自动下载、校验并合并全部分片。中断后重新运行即可续传。",
+      "Run in the destination folder to download, verify and join the parts. Run again to resume."));
+    panel.append(script, guide, el("code", "", "python download-q-traffic.py"));
+    const manual = el("details");
+    manual.append(el("summary", "", translate("手动下载并合并（" + file.parts.length + " 个分片）", "Manual download and merge (" + file.parts.length + " parts)")));
+    const links = el("div", "ds-parts");
+    for (const part of file.parts) {
+      const a = link(part.url.split(".").pop(), part.url, "text-link", "download");
+      a.target = "_blank";
+      a.rel = "noopener noreferrer";
+      links.append(a);
+    }
+    const input = el("input");
+    input.type = "file";
+    input.multiple = true;
+    input.hidden = true;
+    const status = el("p", "muted");
+    status.setAttribute("role", "status");
+    const join = button(translate("选择已下载的分片并合并", "Select downloaded parts and merge"), "button secondary", () => input.click());
+    input.onchange = async () => {
+      const selected = new Map(Array.from(input.files, f => [f.name, f]));
+      input.value = "";
+      join.disabled = true;
+      try {
+        const ordered = [];
+        for (const part of file.parts) {
+          const name = part.url.split("/").pop();
+          const chunk = selected.get(name);
+          if (chunk?.size !== part.size) throw new Error(translate("缺少分片或大小不符：", "Missing or wrong size: ") + name);
+          status.textContent = translate("正在校验 ", "Verifying ") + name;
+          const hash = await crypto.subtle.digest("SHA-256", await chunk.arrayBuffer());
+          const hex = Array.from(new Uint8Array(hash), b => b.toString(16).padStart(2, "0")).join("");
+          if (hex !== part.sha256) throw new Error(translate("校验失败：", "Checksum mismatch: ") + name);
+          ordered.push(chunk);
+        }
+        const a = document.createElement("a");
+        a.href = URL.createObjectURL(new Blob(ordered, { type: "application/zip" }));
+        a.download = file.path;
+        a.click();
+        setTimeout(() => URL.revokeObjectURL(a.href), 120000);
+        status.textContent = translate("全部分片校验通过，已请求保存 ZIP。", "All parts verified. ZIP save requested.");
+      } catch (error) {
+        status.textContent = error.message;
+      } finally {
+        join.disabled = false;
+      }
+    };
+    manual.append(links, input, join, status);
+    panel.append(manual);
+    return panel;
+  }
+
   function downloadLink(file) {
     const cloud = file.url.startsWith("https://pan.baidu.com/");
     const label = cloud ? (english() ? "Baidu Drive" : "百度网盘") : t("下载 ZIP");
@@ -388,7 +446,9 @@ const renderDatasets = (() => {
     for (const file of item.files) {
       const row = el("div", "ds-file");
       const label = tr(file.label) + (file.bytes ? " · " + formatNumber.format(Math.ceil(file.bytes / 100000) / 10) + " MB" : "");
-      row.append(downloadLink(file), el("strong", "", label), el("code", "", file.path.split("/").pop()));
+      if (file.parts) {
+        row.append(el("strong", "", "Q-TRAFFIC.zip · 3.32 GB"), splitDownload(file));
+      } else row.append(downloadLink(file), el("strong", "", label), el("code", "", file.path.split("/").pop()));
       if (file.url.startsWith("https://pan.baidu.com/")) {
         row.append(el("code", "", (english() ? "Access code: " : "提取码：") + new URL(file.url).searchParams.get("pwd")));
       }
@@ -531,7 +591,7 @@ const renderDatasets = (() => {
     try {
       let previews;
       [catalog, previews] = await Promise.all([
-        json("./static/datasets.json?v=zip1217"),
+        json("./static/datasets.json?v=release1217"),
         json("./static/dataset-previews.json?v=catalog1217")
       ]);
       for (const d of catalog.items) {

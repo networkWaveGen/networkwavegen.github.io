@@ -19,7 +19,8 @@
           "path": "METR_LA.zip",
           "label": "ZIP",
           "bytes": 52604160,
-          "url": "https://drive.usercontent.google.com/download?id=1ySgp1I8CdUDEcaJ4PE8m3409AwbIJoen&export=download&confirm=t"
+          "url": "https://github.com/networkWaveGen/networkwavegen.github.io/releases/download/libcity-datasets-20261217/METR_LA.zip",
+          "sha256": "5b282e37745ec2537b5f9c376b05b26b823bf4226ddb05a6e59f5d086adc283b"
         }
       ],
       "sources": [
@@ -56,7 +57,8 @@
           "path": "LOS_LOOP.zip",
           "label": "ZIP",
           "bytes": 52752107,
-          "url": "https://drive.usercontent.google.com/download?id=1SAABiwtpFg7LE70C3jnxW8JckoRk6LoQ&export=download&confirm=t"
+          "url": "https://github.com/networkWaveGen/networkwavegen.github.io/releases/download/libcity-datasets-20261217/LOS_LOOP.zip",
+          "sha256": "d82cbe1464c709fa2360dcd14f35e042d551a685b313cbcb2711fa91461828ff"
         }
       ],
       "sources": [
@@ -93,7 +95,8 @@
           "path": "LOS_LOOP_SMALL.zip",
           "label": "ZIP",
           "bytes": 3432802,
-          "url": "https://drive.usercontent.google.com/download?id=1zGWGzHL-hjFJdNPh6EDKjYY1uokmWVQW&export=download&confirm=t"
+          "url": "https://github.com/networkWaveGen/networkwavegen.github.io/releases/download/libcity-datasets-20261217/LOS_LOOP_SMALL.zip",
+          "sha256": "59e8c1dee2beb5fa28468482ac782a202109c92290f2d7c21eeef554d3021620"
         }
       ],
       "sources": [
@@ -130,7 +133,8 @@
           "path": "PEMS_BAY.zip",
           "label": "ZIP",
           "bytes": 115569330,
-          "url": "https://drive.usercontent.google.com/download?id=1M1MFTp58aiK8KHVkVjadgirbFO5A4Ht0&export=download&confirm=t"
+          "url": "https://github.com/networkWaveGen/networkwavegen.github.io/releases/download/libcity-datasets-20261217/PEMS_BAY.zip",
+          "sha256": "9c105e93500eacaaa893e3af6ce4faa8517ac3ebb193a7b283bacbfd103d87c2"
         }
       ],
       "sources": [
@@ -167,7 +171,8 @@
           "path": "PEMSD3.zip",
           "label": "ZIP",
           "bytes": 64628629,
-          "url": "https://drive.usercontent.google.com/download?id=17zzexWxZTkfIoVM07RYoIZhFoM5qVgPJ&export=download&confirm=t"
+          "url": "https://github.com/networkWaveGen/networkwavegen.github.io/releases/download/libcity-datasets-20261217/PEMSD3.zip",
+          "sha256": "bd1a4770f82cf0308d05b5acd6a0c46f8188418a8f15ec1382fa5233fe804a17"
         }
       ],
       "sources": [
@@ -204,7 +209,8 @@
           "path": "PEMSD4.zip",
           "label": "ZIP",
           "bytes": 58038021,
-          "url": "https://drive.usercontent.google.com/download?id=1NuHSa1yY6ZPRsDdIv98zqmWDzAio3RAj&export=download&confirm=t"
+          "url": "https://github.com/networkWaveGen/networkwavegen.github.io/releases/download/libcity-datasets-20261217/PEMSD4.zip",
+          "sha256": "e3ee507843adcfc69b91076e90224f13aeacf9b6b4afe615c232a87e0621a208"
         }
       ],
       "sources": [
@@ -241,7 +247,8 @@
           "path": "PEMSD7.zip",
           "label": "ZIP",
           "bytes": 175710113,
-          "url": "https://drive.usercontent.google.com/download?id=1GAmp0c0sOFuz8uIXp6Eu01soVjwhHvcz&export=download&confirm=t"
+          "url": "https://github.com/networkWaveGen/networkwavegen.github.io/releases/download/libcity-datasets-20261217/PEMSD7.zip",
+          "sha256": "f89d97d92796159d6e5cf52f5a7496684e7540451481ba55ecca09fec45fd193"
         }
       ],
       "sources": [
@@ -278,7 +285,8 @@
           "path": "PEMSD7(M).zip",
           "label": "ZIP",
           "bytes": 20891623,
-          "url": "https://drive.usercontent.google.com/download?id=1i425AKg5DG807ldOaNzqKnBdChKC9zab&export=download&confirm=t"
+          "url": "https://github.com/networkWaveGen/networkwavegen.github.io/releases/download/libcity-datasets-20261217/PEMSD7-M.zip",
+          "sha256": "bfa5af135aa3c5fd2a671ea086981df0f4481a820c45bf1ce9773991c73ef3c0"
         }
       ],
       "sources": [
@@ -315,7 +323,8 @@
           "path": "PEMSD8.zip",
           "label": "ZIP",
           "bytes": 33124464,
-          "url": "https://drive.usercontent.google.com/download?id=1IYBfRTnhyrrpGofJNUzUDs6nc_I41SK-&export=download&confirm=t"
+          "url": "https://github.com/networkWaveGen/networkwavegen.github.io/releases/download/libcity-datasets-20261217/PEMSD8.zip",
+          "sha256": "869aaccbaa6557c338d54b03c83c0e01b486a1dd9a3b9a7baab158c5ea2224e2"
         }
       ],
       "sources": [
@@ -352,7 +361,8 @@
           "path": "LOOP_SEATTLE.zip",
           "label": "ZIP",
           "bytes": 472195838,
-          "url": "https://drive.usercontent.google.com/download?id=1C4zr2Jt4odCziRdKpRUDnxmSlTvn9v50&export=download&confirm=t"
+          "url": "https://github.com/networkWaveGen/networkwavegen.github.io/releases/download/libcity-datasets-20261217/LOOP_SEATTLE.zip",
+          "sha256": "3d2aefa5f7d5c68e1e12e4359e5f426af120d580cea3d4d3843e2d64fda4c605"
         }
       ],
       "sources": [
@@ -389,7 +399,135 @@
           "path": "Q-TRAFFIC.zip",
           "label": "ZIP",
           "bytes": 3321626515,
-          "url": "https://drive.usercontent.google.com/download?id=1t1DW82s1mw2yO76esvkiY0tA6H5aQZwv&export=download&confirm=t"
+          "url": "./static/download-q-traffic.py",
+          "parts": [
+            {
+              "url": "https://github.com/networkWaveGen/networkwavegen.github.io/releases/download/libcity-datasets-20261217/Q-TRAFFIC.zip.part001",
+              "size": 134217728,
+              "sha256": "656b78f4685651b0b414733f72664f8532169933b426bd1cb7741999b256e85c"
+            },
+            {
+              "url": "https://github.com/networkWaveGen/networkwavegen.github.io/releases/download/libcity-datasets-20261217/Q-TRAFFIC.zip.part002",
+              "size": 134217728,
+              "sha256": "eef2f79b0dc8460eeb0ef7e897327f86e98a77e18d5572985f470f08781f2599"
+            },
+            {
+              "url": "https://github.com/networkWaveGen/networkwavegen.github.io/releases/download/libcity-datasets-20261217/Q-TRAFFIC.zip.part003",
+              "size": 134217728,
+              "sha256": "a8ddaaf62e28adaff4c4fd1d9a366ed96a545523ddfe231b2845834e2c387631"
+            },
+            {
+              "url": "https://github.com/networkWaveGen/networkwavegen.github.io/releases/download/libcity-datasets-20261217/Q-TRAFFIC.zip.part004",
+              "size": 134217728,
+              "sha256": "af46df076df842874435935d51ee34afe03d8a7ede3b7bebad44e4cb65281d98"
+            },
+            {
+              "url": "https://github.com/networkWaveGen/networkwavegen.github.io/releases/download/libcity-datasets-20261217/Q-TRAFFIC.zip.part005",
+              "size": 134217728,
+              "sha256": "31569c400428e533ca6ae71df7774fb0defc6d64bde15df21f064134aef02b17"
+            },
+            {
+              "url": "https://github.com/networkWaveGen/networkwavegen.github.io/releases/download/libcity-datasets-20261217/Q-TRAFFIC.zip.part006",
+              "size": 134217728,
+              "sha256": "ec13a46cba21a2c536984c62c60d723c83f24e967cc14e0a8ae25c9fb78f5316"
+            },
+            {
+              "url": "https://github.com/networkWaveGen/networkwavegen.github.io/releases/download/libcity-datasets-20261217/Q-TRAFFIC.zip.part007",
+              "size": 134217728,
+              "sha256": "52f7023be2100524ba87ff560eef5b8e30b7f8be1f9d1d23f1f93513d459616c"
+            },
+            {
+              "url": "https://github.com/networkWaveGen/networkwavegen.github.io/releases/download/libcity-datasets-20261217/Q-TRAFFIC.zip.part008",
+              "size": 134217728,
+              "sha256": "c728dad136c83c75335c60843d9ccf0dbcc38bf3669290dc4e464689d2290a2f"
+            },
+            {
+              "url": "https://github.com/networkWaveGen/networkwavegen.github.io/releases/download/libcity-datasets-20261217/Q-TRAFFIC.zip.part009",
+              "size": 134217728,
+              "sha256": "dd998ad253b62024c998d62dfec565c798c3e582544061891e8f9f9646677bee"
+            },
+            {
+              "url": "https://github.com/networkWaveGen/networkwavegen.github.io/releases/download/libcity-datasets-20261217/Q-TRAFFIC.zip.part010",
+              "size": 134217728,
+              "sha256": "2b4eb7f30b479228d8180a0724d6b399aac206eacaee2aac135b09b65520a701"
+            },
+            {
+              "url": "https://github.com/networkWaveGen/networkwavegen.github.io/releases/download/libcity-datasets-20261217/Q-TRAFFIC.zip.part011",
+              "size": 134217728,
+              "sha256": "09ed7aef80885ee4b1d2ffd1270961a272f52bc0cf149e9fbd6be9e544c7fc46"
+            },
+            {
+              "url": "https://github.com/networkWaveGen/networkwavegen.github.io/releases/download/libcity-datasets-20261217/Q-TRAFFIC.zip.part012",
+              "size": 134217728,
+              "sha256": "7a5ea50febcb65ce7a1785879a8214381a9e9c58e906a0aaf3fd5ca440489a29"
+            },
+            {
+              "url": "https://github.com/networkWaveGen/networkwavegen.github.io/releases/download/libcity-datasets-20261217/Q-TRAFFIC.zip.part013",
+              "size": 134217728,
+              "sha256": "d06b1d4e8116754e21ee678d7f2b228ad91d239e6943018c7e3c517629994351"
+            },
+            {
+              "url": "https://github.com/networkWaveGen/networkwavegen.github.io/releases/download/libcity-datasets-20261217/Q-TRAFFIC.zip.part014",
+              "size": 134217728,
+              "sha256": "e1338f7249ad9b34d013a690c60d68fbaf844ee48dd3913592f6fb69b6102d92"
+            },
+            {
+              "url": "https://github.com/networkWaveGen/networkwavegen.github.io/releases/download/libcity-datasets-20261217/Q-TRAFFIC.zip.part015",
+              "size": 134217728,
+              "sha256": "36d24d35a921d0fe51bfb6f1b222f279307e7a41673e653ae1712f4dc44c6b2c"
+            },
+            {
+              "url": "https://github.com/networkWaveGen/networkwavegen.github.io/releases/download/libcity-datasets-20261217/Q-TRAFFIC.zip.part016",
+              "size": 134217728,
+              "sha256": "9777b0e2d2ca3b5d2a5fc396a657a26e857ab8870194f10d93586b6468b147ee"
+            },
+            {
+              "url": "https://github.com/networkWaveGen/networkwavegen.github.io/releases/download/libcity-datasets-20261217/Q-TRAFFIC.zip.part017",
+              "size": 134217728,
+              "sha256": "125ccb64d76d9aa37adb65c8b9f1c4cc47c82b4f1d12c8c5b53040dc868b7f23"
+            },
+            {
+              "url": "https://github.com/networkWaveGen/networkwavegen.github.io/releases/download/libcity-datasets-20261217/Q-TRAFFIC.zip.part018",
+              "size": 134217728,
+              "sha256": "010797c9e91e12120a374635abdbb1f9e0e4c1811e14234ebd7daf7a8f0fccc3"
+            },
+            {
+              "url": "https://github.com/networkWaveGen/networkwavegen.github.io/releases/download/libcity-datasets-20261217/Q-TRAFFIC.zip.part019",
+              "size": 134217728,
+              "sha256": "547cc7100b06fcb1803cdfe0b8dc5e3711286ec05cae1fbfa80d6ac1ab2ece2b"
+            },
+            {
+              "url": "https://github.com/networkWaveGen/networkwavegen.github.io/releases/download/libcity-datasets-20261217/Q-TRAFFIC.zip.part020",
+              "size": 134217728,
+              "sha256": "53b88a2884b7dc87fd1895e87512de1b5e2f7c7fa54be3734bca598e8afe2ec9"
+            },
+            {
+              "url": "https://github.com/networkWaveGen/networkwavegen.github.io/releases/download/libcity-datasets-20261217/Q-TRAFFIC.zip.part021",
+              "size": 134217728,
+              "sha256": "f05d11e5a339a23a53a8b5a6a38f01f9da3042b66193548282e93043933c8166"
+            },
+            {
+              "url": "https://github.com/networkWaveGen/networkwavegen.github.io/releases/download/libcity-datasets-20261217/Q-TRAFFIC.zip.part022",
+              "size": 134217728,
+              "sha256": "f6864bccda71013c8778e326492ca63a9e853b850c6fde972c28db2a6cbdadb3"
+            },
+            {
+              "url": "https://github.com/networkWaveGen/networkwavegen.github.io/releases/download/libcity-datasets-20261217/Q-TRAFFIC.zip.part023",
+              "size": 134217728,
+              "sha256": "6c925c0615f090677c4ddeca5e3f210106accce757a822b3580f6c70ee6aa014"
+            },
+            {
+              "url": "https://github.com/networkWaveGen/networkwavegen.github.io/releases/download/libcity-datasets-20261217/Q-TRAFFIC.zip.part024",
+              "size": 134217728,
+              "sha256": "c9a6f569f85ffe70734e491c252e4baf59308217841d208ca266869c17a55575"
+            },
+            {
+              "url": "https://github.com/networkWaveGen/networkwavegen.github.io/releases/download/libcity-datasets-20261217/Q-TRAFFIC.zip.part025",
+              "size": 100401043,
+              "sha256": "5323692487d074797bd1438eae2b3516ccd1922c3578317f91acf585b11c29f9"
+            }
+          ],
+          "sha256": "47d5413d5e4d2db316bbc21a1964af969d74dbca9a92c2f4dea9446f921e18d0"
         }
       ],
       "sources": [
@@ -426,7 +564,8 @@
           "path": "SZ_TAXI.zip",
           "label": "ZIP",
           "bytes": 12036468,
-          "url": "https://drive.usercontent.google.com/download?id=15JtkPjDx5KfvpZjUPA9PDu6EMeN_g7Fr&export=download&confirm=t"
+          "url": "https://github.com/networkWaveGen/networkwavegen.github.io/releases/download/libcity-datasets-20261217/SZ_TAXI.zip",
+          "sha256": "58806ae575dbdf390ce68a4294fd2d9b4acbad2954fe90906166e1d266313c8c"
         }
       ],
       "sources": [
@@ -463,7 +602,8 @@
           "path": "ROTTERDAM.zip",
           "label": "ZIP",
           "bytes": 33680246,
-          "url": "https://drive.usercontent.google.com/download?id=17aNUruX3rHwxr12RiT5LimajCVFt0Fp8&export=download&confirm=t"
+          "url": "https://github.com/networkWaveGen/networkwavegen.github.io/releases/download/libcity-datasets-20261217/ROTTERDAM.zip",
+          "sha256": "650d20aea068bb2816497786153c85a9e000f4511fb58149f42527dbd7842af8"
         }
       ],
       "sources": [
@@ -500,7 +640,8 @@
           "path": "M_DENSE.zip",
           "label": "ZIP",
           "bytes": 4329885,
-          "url": "https://drive.usercontent.google.com/download?id=1kXHQF6pYLO-iCGMKW6AUkvgY6Vp09N8Z&export=download&confirm=t"
+          "url": "https://github.com/networkWaveGen/networkwavegen.github.io/releases/download/libcity-datasets-20261217/M_DENSE.zip",
+          "sha256": "ddad1b5a270f28761acf8a7f504a4d1879e22074d798e1cf1ef3c9f53c93ec26"
         }
       ],
       "sources": [
@@ -537,7 +678,8 @@
           "path": "BEIJING_SUBWAY_10MIN.zip",
           "label": "ZIP",
           "bytes": 6959898,
-          "url": "https://drive.usercontent.google.com/download?id=1hunTsPUiC_rRdASOHs-PExhPsctvOlGn&export=download&confirm=t"
+          "url": "https://github.com/networkWaveGen/networkwavegen.github.io/releases/download/libcity-datasets-20261217/BEIJING_SUBWAY_10MIN.zip",
+          "sha256": "328e1d4e57c2d86768a830116a4ece44c7600e0776e69a4d8d2f2707bef68b5c"
         }
       ],
       "sources": [
@@ -574,7 +716,8 @@
           "path": "BEIJING_SUBWAY_15MIN.zip",
           "label": "ZIP",
           "bytes": 9597239,
-          "url": "https://drive.usercontent.google.com/download?id=1fegnbXO7Fblz3ppSBKMkDoYMoUmJDBC2&export=download&confirm=t"
+          "url": "https://github.com/networkWaveGen/networkwavegen.github.io/releases/download/libcity-datasets-20261217/BEIJING_SUBWAY_15MIN.zip",
+          "sha256": "c8c4c11edccfdf7a9d5485a6d2bbb08aa2022d41630eae725c9b4928447df73e"
         }
       ],
       "sources": [
@@ -611,7 +754,8 @@
           "path": "BEIJING_SUBWAY_30MIN.zip",
           "label": "ZIP",
           "bytes": 2661491,
-          "url": "https://drive.usercontent.google.com/download?id=1QHIeZb5vMIK7MY1d3ud02Bc4CgQrw3Kl&export=download&confirm=t"
+          "url": "https://github.com/networkWaveGen/networkwavegen.github.io/releases/download/libcity-datasets-20261217/BEIJING_SUBWAY_30MIN.zip",
+          "sha256": "fef7f8fe5e544ef48cd273cc4f3350fafcc88530389a03911cbdff8905690ef5"
         }
       ],
       "sources": [
@@ -648,7 +792,8 @@
           "path": "HZMETRO.zip",
           "label": "ZIP",
           "bytes": 2778120,
-          "url": "https://drive.usercontent.google.com/download?id=1c51xHeaVQcSz2pzjf4GCr8pUHw3Va7jx&export=download&confirm=t"
+          "url": "https://github.com/networkWaveGen/networkwavegen.github.io/releases/download/libcity-datasets-20261217/HZMETRO.zip",
+          "sha256": "448ce66b4f54b96e26746758807dc551014449ff0ec8ee38ffd3255261d3c4e1"
         }
       ],
       "sources": [
@@ -685,7 +830,8 @@
           "path": "SHMETRO.zip",
           "label": "ZIP",
           "bytes": 17991881,
-          "url": "https://drive.usercontent.google.com/download?id=1sDHWx4Xi-nfnb5IRcRH2pKXIP0nVF-An&export=download&confirm=t"
+          "url": "https://github.com/networkWaveGen/networkwavegen.github.io/releases/download/libcity-datasets-20261217/SHMETRO.zip",
+          "sha256": "9e98aa3da3d4deb7ec53c6a7dc0f205a922d943630d7f2dd7ef14709c6fab663"
         }
       ],
       "sources": [
@@ -722,7 +868,8 @@
           "path": "TAXIBJ.zip",
           "label": "ZIP",
           "bytes": 179204160,
-          "url": "https://drive.usercontent.google.com/download?id=1Ar-RixC_E4NaPNNP_ZUvKpIQePsBJ7zQ&export=download&confirm=t"
+          "url": "https://github.com/networkWaveGen/networkwavegen.github.io/releases/download/libcity-datasets-20261217/TAXIBJ.zip",
+          "sha256": "bf7ba548651141739bf4c9998fb0526adf559a3e8989db64558453a393f9753c"
         }
       ],
       "sources": [
@@ -759,7 +906,8 @@
           "path": "T_DRIVE20150206.zip",
           "label": "ZIP",
           "bytes": 35974389,
-          "url": "https://drive.usercontent.google.com/download?id=1ZSUgMmkQGsBOIXkyR4665SsdMfRKvmcm&export=download&confirm=t"
+          "url": "https://github.com/networkWaveGen/networkwavegen.github.io/releases/download/libcity-datasets-20261217/T_DRIVE20150206.zip",
+          "sha256": "96bb63965c4251a0e09cb53c8cf210a3f20586e54c6eb9a747e0b8a6843a6618"
         }
       ],
       "sources": [
@@ -796,7 +944,8 @@
           "path": "T_DRIVE_SMALL.zip",
           "label": "ZIP",
           "bytes": 1216210,
-          "url": "https://drive.usercontent.google.com/download?id=1JsclPvykCB3yUHTuUk3bCvIeojMTaJ5y&export=download&confirm=t"
+          "url": "https://github.com/networkWaveGen/networkwavegen.github.io/releases/download/libcity-datasets-20261217/T_DRIVE_SMALL.zip",
+          "sha256": "bc031dc403aa080fc8167861364cf84723840f743a1d0c8768d32eafa2abed75"
         }
       ],
       "sources": [
@@ -833,7 +982,8 @@
           "path": "NYCTaxi20140112.zip",
           "label": "ZIP",
           "bytes": 11033275,
-          "url": "https://drive.usercontent.google.com/download?id=1L9jNQbU5lDIpXHgk0evGlYeNOsKGzn5k&export=download&confirm=t"
+          "url": "https://github.com/networkWaveGen/networkwavegen.github.io/releases/download/libcity-datasets-20261217/NYCTaxi20140112.zip",
+          "sha256": "407b0927ee692354cb6ef94e976bbbc4d4d8d347093bc62d93fccf8f0f9523f6"
         }
       ],
       "sources": [
@@ -871,7 +1021,8 @@
           "path": "NYCTaxi20150103.zip",
           "label": "ZIP",
           "bytes": 622969565,
-          "url": "https://drive.usercontent.google.com/download?id=1m_1uG5l6NIe3a_wNUwOC5eFd0_EtP8AM&export=download&confirm=t"
+          "url": "https://github.com/networkWaveGen/networkwavegen.github.io/releases/download/libcity-datasets-20261217/NYCTaxi20150103.zip",
+          "sha256": "bbe8af15f6c13b61ff9071a7886ab24c067ca70b7ad2c5288943610e00dda702"
         }
       ],
       "sources": [
@@ -908,7 +1059,8 @@
           "path": "NYCTaxi20160102.zip",
           "label": "ZIP",
           "bytes": 3625022,
-          "url": "https://drive.usercontent.google.com/download?id=18QMWkrEdf2P-mkVe_clYrQecPWGbjS2J&export=download&confirm=t"
+          "url": "https://github.com/networkWaveGen/networkwavegen.github.io/releases/download/libcity-datasets-20261217/NYCTaxi20160102.zip",
+          "sha256": "4deb7c314e186d0f35a885271fcf3715cb2a8529d611f5c06c2158442e99f17d"
         }
       ],
       "sources": [
@@ -982,7 +1134,8 @@
           "path": "NYCTAXI_GRID.zip",
           "label": "ZIP",
           "bytes": 2253930,
-          "url": "https://drive.usercontent.google.com/download?id=1eDHTOIRCyQ6NARNpIB8SvquG5JpOkj8z&export=download&confirm=t"
+          "url": "https://github.com/networkWaveGen/networkwavegen.github.io/releases/download/libcity-datasets-20261217/NYCTAXI_GRID.zip",
+          "sha256": "6a8154edd607790ad06915ab805ced4184534fcf8a96d8845255a99f532f7d0a"
         }
       ],
       "sources": [
@@ -1019,7 +1172,8 @@
           "path": "NYCTAXI_DYNA.zip",
           "label": "ZIP",
           "bytes": 7600484,
-          "url": "https://drive.usercontent.google.com/download?id=10jMJ5RPDMEGi1qFw26IDem9dKKMo1g6n&export=download&confirm=t"
+          "url": "https://github.com/networkWaveGen/networkwavegen.github.io/releases/download/libcity-datasets-20261217/NYCTAXI_DYNA.zip",
+          "sha256": "2c85e1e5202063560e70301887ab7abea060657c47159f1bfaf6b0b990f6f0fc"
         }
       ],
       "sources": [
@@ -1056,7 +1210,8 @@
           "path": "NYCTAXI_OD.zip",
           "label": "ZIP",
           "bytes": 132786938,
-          "url": "https://drive.usercontent.google.com/download?id=1GdmfiakSgvh9TdzhtCPbCRDJIWtwsWIC&export=download&confirm=t"
+          "url": "https://github.com/networkWaveGen/networkwavegen.github.io/releases/download/libcity-datasets-20261217/NYCTAXI_OD.zip",
+          "sha256": "533c948ccde42084fbeed8b1050423f50d06fbf34ae38165658ede683c1812f2"
         }
       ],
       "sources": [
@@ -1093,7 +1248,8 @@
           "path": "PORTO.zip",
           "label": "ZIP",
           "bytes": 2281619,
-          "url": "https://drive.usercontent.google.com/download?id=1dhMCLEB4B3ckGoqkjAmT9VfhC0lqQ-zj&export=download&confirm=t"
+          "url": "https://github.com/networkWaveGen/networkwavegen.github.io/releases/download/libcity-datasets-20261217/PORTO.zip",
+          "sha256": "7ae3b1a5bab919d019e65667dee02e46760ef9a89b75a181ee6d7b51aa713e84"
         }
       ],
       "sources": [
@@ -1130,7 +1286,8 @@
           "path": "AUSTINRIDE.zip",
           "label": "ZIP",
           "bytes": 1456209,
-          "url": "https://drive.usercontent.google.com/download?id=1-GDS_2k5JHLSPWG95oXm01WoBqAaaiy8&export=download&confirm=t"
+          "url": "https://github.com/networkWaveGen/networkwavegen.github.io/releases/download/libcity-datasets-20261217/AUSTINRIDE.zip",
+          "sha256": "26b58ee5f3da0c3cd5eb713580e7d1da7b231a347d59b51c3b341dd8857c6413"
         }
       ],
       "sources": [
@@ -1167,7 +1324,8 @@
           "path": "补充-官方目录其他数据和辅助文件/Multi_Graph_Demand.zip",
           "label": "ZIP",
           "bytes": 2221264,
-          "url": "https://drive.usercontent.google.com/download?id=12gZ1XlhU_-1kHufOy8pZtn3CFcIITlrr&export=download&confirm=t"
+          "url": "https://github.com/networkWaveGen/networkwavegen.github.io/releases/download/libcity-datasets-20261217/Multi_Graph_Demand.zip",
+          "sha256": "2504e164c652412bf03464df9a7e7140cfab3be6eaa3e7123d48b372896f9ee9"
         }
       ],
       "sources": [
@@ -1204,7 +1362,8 @@
           "path": "补充-官方目录其他数据和辅助文件/NYC_TOD.zip",
           "label": "ZIP",
           "bytes": 288984388,
-          "url": "https://drive.usercontent.google.com/download?id=1b_xTXGS-j-Cm6Ki8QfDxAdhznkH9Qq0p&export=download&confirm=t"
+          "url": "https://github.com/networkWaveGen/networkwavegen.github.io/releases/download/libcity-datasets-20261217/NYC_TOD.zip",
+          "sha256": "14c71175d64f7615dd9315fec61e2b16ea02649dea1189e873e674bb2c9c7e3a"
         }
       ],
       "sources": [
@@ -1241,7 +1400,8 @@
           "path": "NYCBike20140409.zip",
           "label": "ZIP",
           "bytes": 3692001,
-          "url": "https://drive.usercontent.google.com/download?id=1GRf5NyurxRG7a5RDjHliNvkFIS8nB7Lb&export=download&confirm=t"
+          "url": "https://github.com/networkWaveGen/networkwavegen.github.io/releases/download/libcity-datasets-20261217/NYCBike20140409.zip",
+          "sha256": "21e68e7d0e58431c1b335f8100560df9eaebf32502d298e0f812b067dcd1f1c3"
         }
       ],
       "sources": [
@@ -1279,7 +1439,8 @@
           "path": "NYCBike20160708.zip",
           "label": "ZIP",
           "bytes": 615303651,
-          "url": "https://drive.usercontent.google.com/download?id=1gTa0e8KHu-5ysCIgUK4zU_-gpJmcDxK2&export=download&confirm=t"
+          "url": "https://github.com/networkWaveGen/networkwavegen.github.io/releases/download/libcity-datasets-20261217/NYCBike20160708.zip",
+          "sha256": "59035faff589b9fd6c9e3f71a1e53042f7a4a14c49f864ba5b3453621c8446db"
         }
       ],
       "sources": [
@@ -1316,7 +1477,8 @@
           "path": "NYCBike20160809.zip",
           "label": "ZIP",
           "bytes": 2048315,
-          "url": "https://drive.usercontent.google.com/download?id=1aQ7-rsjlUIZgy3x6AhqWqX6R-Wl01RyL&export=download&confirm=t"
+          "url": "https://github.com/networkWaveGen/networkwavegen.github.io/releases/download/libcity-datasets-20261217/NYCBike20160809.zip",
+          "sha256": "a5fdfb1ea21723ee220dc2d88756448a1be42375d64340a997a4de7ca5553f97"
         }
       ],
       "sources": [
@@ -1353,7 +1515,8 @@
           "path": "NYCBIKE.zip",
           "label": "ZIP",
           "bytes": 2804348,
-          "url": "https://drive.usercontent.google.com/download?id=1Qz5xDm0cDjhWgbObj7mPI3UbB7wjf-eT&export=download&confirm=t"
+          "url": "https://github.com/networkWaveGen/networkwavegen.github.io/releases/download/libcity-datasets-20261217/NYCBIKE.zip",
+          "sha256": "5f93bb0fe911a6123b2df5ef19bade5754380260dd99e4aa21268d5b52f34ba5"
         }
       ],
       "sources": [
@@ -1390,7 +1553,8 @@
           "path": "BIKEDC.zip",
           "label": "ZIP",
           "bytes": 1603307,
-          "url": "https://drive.usercontent.google.com/download?id=1ZfKDixfRjHzdKJEMDL4UkuXfwCJH_UWV&export=download&confirm=t"
+          "url": "https://github.com/networkWaveGen/networkwavegen.github.io/releases/download/libcity-datasets-20261217/BIKEDC.zip",
+          "sha256": "ecc9549b17bfc42a2c38180974e7c09f3972d757dc1ab46c8aee2f9b4df1f1d3"
         }
       ],
       "sources": [
@@ -1427,13 +1591,15 @@
           "path": "BIKECHI202007-202009.zip",
           "label": "30 分钟修正版",
           "bytes": 6689633,
-          "url": "./static/downloads/BIKECHI202007-202009.zip"
+          "url": "https://github.com/networkWaveGen/networkwavegen.github.io/releases/download/libcity-datasets-20261217/BIKECHI202007-202009.zip",
+          "sha256": "23cf8a0d2c6f3fb747964169cc3223a47dfc04888e4d5f1f380172b1e3d5edff"
         },
         {
           "path": "BIKECHI202007-202009-3600.zip",
           "label": "60 分钟版",
           "bytes": 3355148,
-          "url": "https://drive.usercontent.google.com/download?id=1Ik1A5fH-GWqwh5A1a3NijvFw9JuB2IYu&export=download&confirm=t"
+          "url": "https://github.com/networkWaveGen/networkwavegen.github.io/releases/download/libcity-datasets-20261217/BIKECHI202007-202009-3600.zip",
+          "sha256": "a8615e6718dfcbd16b9db4d56b483473c12224a28a2b7026bedae875a3bbeef5"
         },
         {
           "path": "上游原始版/BIKECHI202007-202009.zip",
@@ -1484,7 +1650,8 @@
           "path": "NYC_RISK.zip",
           "label": "ZIP",
           "bytes": 37672358,
-          "url": "https://drive.usercontent.google.com/download?id=13E2oTSUs7JjFLt7bVHzR3rWJzmVSGKIZ&export=download&confirm=t"
+          "url": "https://github.com/networkWaveGen/networkwavegen.github.io/releases/download/libcity-datasets-20261217/NYC_RISK.zip",
+          "sha256": "b117e6a7146ddac2c8b6c901b07b1c8a3e06c0089ec7149bd6a1e52633bb281d"
         }
       ],
       "sources": [
@@ -1521,7 +1688,8 @@
           "path": "CHICAGO_RISK.zip",
           "label": "ZIP",
           "bytes": 23359496,
-          "url": "https://drive.usercontent.google.com/download?id=1bQiqlZY07pIGEokxJT2yrxePqUKG77OG&export=download&confirm=t"
+          "url": "https://github.com/networkWaveGen/networkwavegen.github.io/releases/download/libcity-datasets-20261217/CHICAGO_RISK.zip",
+          "sha256": "215fb5306241673792ec4972cac2225a68ae77eb8e2d17c6abec9525d1a3db13"
         }
       ],
       "sources": [
@@ -1636,7 +1804,8 @@
           "path": "foursquare_tky.zip",
           "label": "ZIP",
           "bytes": 8534374,
-          "url": "https://drive.usercontent.google.com/download?id=1-J36AE3DAwsydo8o3TqD41f5NnVd9AgL&export=download&confirm=t"
+          "url": "https://github.com/networkWaveGen/networkwavegen.github.io/releases/download/libcity-datasets-20261217/foursquare_tky.zip",
+          "sha256": "787b0823d4788323a7e76069075217cfbff689a894c10de6ed0334c9c0fc5b74"
         }
       ],
       "sources": [
@@ -1673,7 +1842,8 @@
           "path": "foursquare_nyc.zip",
           "label": "ZIP",
           "bytes": 3280251,
-          "url": "https://drive.usercontent.google.com/download?id=1iyf48DIXC9IxI0FrWP8qz7aziWD-63Bx&export=download&confirm=t"
+          "url": "https://github.com/networkWaveGen/networkwavegen.github.io/releases/download/libcity-datasets-20261217/foursquare_nyc.zip",
+          "sha256": "bc166180fadf7bef1f5da7939ee590325394963ea893e339991ceadd5456e98f"
         }
       ],
       "sources": [
@@ -1710,7 +1880,8 @@
           "path": "gowalla.zip",
           "label": "ZIP",
           "bytes": 107638388,
-          "url": "https://drive.usercontent.google.com/download?id=1c46BRdGEcM4fKiUMrB9zdmjI4uGE2oW6&export=download&confirm=t"
+          "url": "https://github.com/networkWaveGen/networkwavegen.github.io/releases/download/libcity-datasets-20261217/gowalla.zip",
+          "sha256": "fe5174c9e242eb2b943a36c2c8bf00e3a34df82979c4f0b6a5df9e96f6328c57"
         }
       ],
       "sources": [
@@ -1784,7 +1955,8 @@
           "path": "补充-官方目录其他数据和辅助文件/brightkite.zip",
           "label": "ZIP",
           "bytes": 67068568,
-          "url": "https://drive.usercontent.google.com/download?id=1B4lW_FDkTnTVO4UmYbgAY3qnbmFLCHmX&export=download&confirm=t"
+          "url": "https://github.com/networkWaveGen/networkwavegen.github.io/releases/download/libcity-datasets-20261217/brightkite.zip",
+          "sha256": "35de4167aa1bd4dd0d62559b1eaadf51657ae9484a55b1e2fcae18637e31278e"
         }
       ],
       "sources": [
@@ -1821,7 +1993,8 @@
           "path": "补充-官方目录其他数据和辅助文件/instagram.zip",
           "label": "ZIP",
           "bytes": 158835916,
-          "url": "https://drive.usercontent.google.com/download?id=1JEkPbQBbrQv8Twe-GzvWUaG7meiimGvT&export=download&confirm=t"
+          "url": "https://github.com/networkWaveGen/networkwavegen.github.io/releases/download/libcity-datasets-20261217/instagram.zip",
+          "sha256": "ed2af2dcffc3c1dba89b547864a2b719c1463a4d223004ae9e6f4f937f4e03c2"
         }
       ],
       "sources": [
@@ -1884,7 +2057,8 @@
           "path": "Chengdu_Taxi_Sample1.zip",
           "label": "ZIP",
           "bytes": 14913018,
-          "url": "https://drive.usercontent.google.com/download?id=1P2faZ0lrwpGQ8RMkWYKLnH5OAvaaW3MJ&export=download&confirm=t"
+          "url": "https://github.com/networkWaveGen/networkwavegen.github.io/releases/download/libcity-datasets-20261217/Chengdu_Taxi_Sample1.zip",
+          "sha256": "9eed0722f38d3c1c481e8b7ab25632833023e7fb292c550c7d0085440d3fc5ad"
         }
       ],
       "sources": [
@@ -1921,7 +2095,8 @@
           "path": "Beijing_Taxi_Sample.zip",
           "label": "ZIP",
           "bytes": 43693482,
-          "url": "https://drive.usercontent.google.com/download?id=1LIiXetX7Q8vysVOlgBIwDEFA47y4vBxU&export=download&confirm=t"
+          "url": "https://github.com/networkWaveGen/networkwavegen.github.io/releases/download/libcity-datasets-20261217/Beijing_Taxi_Sample.zip",
+          "sha256": "7bc14d40d9694c412ec3e885e4a0afc00aaa23ca946d5588f7c09775f35c86ba"
         }
       ],
       "sources": [
@@ -1958,7 +2133,8 @@
           "path": "Global.zip",
           "label": "ZIP",
           "bytes": 98901847,
-          "url": "https://drive.usercontent.google.com/download?id=1wLfGLamS7v9fvdj7uQRudx4Z6Uc3q2oo&export=download&confirm=t"
+          "url": "https://github.com/networkWaveGen/networkwavegen.github.io/releases/download/libcity-datasets-20261217/Global.zip",
+          "sha256": "bd4ee3bc8ff9502ccaa43247b58605550ebe6d00fda1272633cb90fe05883e23"
         },
         {
           "path": "上游原始版/map-matching-dataset.zip",
@@ -2005,7 +2181,8 @@
           "path": "Seattle.zip",
           "label": "ZIP",
           "bytes": 21623351,
-          "url": "https://drive.usercontent.google.com/download?id=1MOyzSsw1qEyJhMzbTjWlPyvhs8SyoWRM&export=download&confirm=t"
+          "url": "https://github.com/networkWaveGen/networkwavegen.github.io/releases/download/libcity-datasets-20261217/Seattle.zip",
+          "sha256": "16a4ed0b3b34eebfd6721e4302546910d5af04a663a143a0ee7ff549fd7b1892"
         }
       ],
       "sources": [
@@ -2042,7 +2219,8 @@
           "path": "Global.zip",
           "label": "ZIP",
           "bytes": 98901847,
-          "url": "https://drive.usercontent.google.com/download?id=1wLfGLamS7v9fvdj7uQRudx4Z6Uc3q2oo&export=download&confirm=t"
+          "url": "https://github.com/networkWaveGen/networkwavegen.github.io/releases/download/libcity-datasets-20261217/Global.zip",
+          "sha256": "bd4ee3bc8ff9502ccaa43247b58605550ebe6d00fda1272633cb90fe05883e23"
         }
       ],
       "sources": [
@@ -2083,7 +2261,8 @@
           "path": "Global.zip",
           "label": "ZIP",
           "bytes": 98901847,
-          "url": "https://drive.usercontent.google.com/download?id=1wLfGLamS7v9fvdj7uQRudx4Z6Uc3q2oo&export=download&confirm=t"
+          "url": "https://github.com/networkWaveGen/networkwavegen.github.io/releases/download/libcity-datasets-20261217/Global.zip",
+          "sha256": "bd4ee3bc8ff9502ccaa43247b58605550ebe6d00fda1272633cb90fe05883e23"
         }
       ],
       "sources": [
@@ -2124,7 +2303,8 @@
           "path": "Global.zip",
           "label": "ZIP",
           "bytes": 98901847,
-          "url": "https://drive.usercontent.google.com/download?id=1wLfGLamS7v9fvdj7uQRudx4Z6Uc3q2oo&export=download&confirm=t"
+          "url": "https://github.com/networkWaveGen/networkwavegen.github.io/releases/download/libcity-datasets-20261217/Global.zip",
+          "sha256": "bd4ee3bc8ff9502ccaa43247b58605550ebe6d00fda1272633cb90fe05883e23"
         }
       ],
       "sources": [
@@ -2165,7 +2345,8 @@
           "path": "Global.zip",
           "label": "ZIP",
           "bytes": 98901847,
-          "url": "https://drive.usercontent.google.com/download?id=1wLfGLamS7v9fvdj7uQRudx4Z6Uc3q2oo&export=download&confirm=t"
+          "url": "https://github.com/networkWaveGen/networkwavegen.github.io/releases/download/libcity-datasets-20261217/Global.zip",
+          "sha256": "bd4ee3bc8ff9502ccaa43247b58605550ebe6d00fda1272633cb90fe05883e23"
         }
       ],
       "sources": [
@@ -2206,7 +2387,8 @@
           "path": "Global.zip",
           "label": "ZIP",
           "bytes": 98901847,
-          "url": "https://drive.usercontent.google.com/download?id=1wLfGLamS7v9fvdj7uQRudx4Z6Uc3q2oo&export=download&confirm=t"
+          "url": "https://github.com/networkWaveGen/networkwavegen.github.io/releases/download/libcity-datasets-20261217/Global.zip",
+          "sha256": "bd4ee3bc8ff9502ccaa43247b58605550ebe6d00fda1272633cb90fe05883e23"
         }
       ],
       "sources": [
@@ -2247,7 +2429,8 @@
           "path": "Global.zip",
           "label": "ZIP",
           "bytes": 98901847,
-          "url": "https://drive.usercontent.google.com/download?id=1wLfGLamS7v9fvdj7uQRudx4Z6Uc3q2oo&export=download&confirm=t"
+          "url": "https://github.com/networkWaveGen/networkwavegen.github.io/releases/download/libcity-datasets-20261217/Global.zip",
+          "sha256": "bd4ee3bc8ff9502ccaa43247b58605550ebe6d00fda1272633cb90fe05883e23"
         }
       ],
       "sources": [
@@ -2288,13 +2471,15 @@
           "path": "bj_roadmap_edge.zip",
           "label": "边图",
           "bytes": 1530892,
-          "url": "https://drive.usercontent.google.com/download?id=1xihx2_x6MrhxPVbm7h545u1WS5dssqsV&export=download&confirm=t"
+          "url": "https://github.com/networkWaveGen/networkwavegen.github.io/releases/download/libcity-datasets-20261217/bj_roadmap_edge.zip",
+          "sha256": "7bda9f7c924fc9a5db232db28f468e99bca9656c84a00b3c2fb19e7f9a562c61"
         },
         {
           "path": "bj_roadmap_node.zip",
           "label": "点图",
           "bytes": 704893,
-          "url": "https://drive.usercontent.google.com/download?id=1NsaEk-1O4k0pMTWaorodTbIUBRuPqMYf&export=download&confirm=t"
+          "url": "https://github.com/networkWaveGen/networkwavegen.github.io/releases/download/libcity-datasets-20261217/bj_roadmap_node.zip",
+          "sha256": "ab20f54f0c000bae7fee74e16046e4db6ad38ea336deaa06ea33e2bd6356f8eb"
         }
       ],
       "sources": [
@@ -2376,7 +2561,8 @@
           "path": "上游原始版/Porto_data.zip",
           "label": "START 预处理版",
           "bytes": 413788135,
-          "url": "https://drive.usercontent.google.com/download?id=14yTivaV41gst0_k4ufHBHSV205tcRNqb&export=download&confirm=t"
+          "url": "https://github.com/networkWaveGen/networkwavegen.github.io/releases/download/libcity-datasets-20261217/Porto_data.zip",
+          "sha256": "a4d26427c0add8a074bacdd923c17c0fd85ad6eaf6b4ce1c9ae8133f41f0af02"
         },
         {
           "path": "taxi+service+trajectory+prediction+challenge+ecml+pkdd+2015.zip",
@@ -2424,7 +2610,8 @@
           "path": "BJ_data.zip",
           "label": "START 北京版（仅限科研）",
           "bytes": 212504529,
-          "url": "https://pan.baidu.com/s/1TbqhtImm_dWQZ1-9-1XsIQ?pwd=1231"
+          "url": "https://github.com/networkWaveGen/networkwavegen.github.io/releases/download/libcity-datasets-20261217/BJ_data.zip",
+          "sha256": "7f6d4bf0f9d1e2ec8d319e9ef17ff345ef42ff632e1d5685055c0919d7447979"
         }
       ],
       "sources": [
@@ -2456,7 +2643,8 @@
         "path": "补充-官方目录其他数据和辅助文件/serm_glove_word_vec.zip",
         "label": "ZIP",
         "bytes": 214278387,
-        "url": "https://drive.usercontent.google.com/download?id=1hqi-WAqHHTsyoHRQ9WW-ynigYBfWYI2y&export=download&confirm=t"
+        "url": "https://github.com/networkWaveGen/networkwavegen.github.io/releases/download/libcity-datasets-20261217/serm_glove_word_vec.zip",
+        "sha256": "67d1cb8f52a64bd2d493bc6784cf8bc167f3870e380c6af43c7188525f3abe47"
       }
     ],
     "sources": [
