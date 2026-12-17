@@ -478,7 +478,6 @@ function localizePage() {
 }
 
 Object.assign(EN, {
-  "示例数据下载": "Sample downloads",
   "科研流程": "Research Workflow",
   "查看科研流程": "View the Workflow",
   "暂不支持在线评测，仅可在本地运行评测。以下为已完成的本地评测记录。": "Online evaluation is not available. Evaluations run locally. The records below are completed local evaluations.",

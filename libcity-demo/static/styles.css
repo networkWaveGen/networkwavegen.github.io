@@ -357,17 +357,6 @@ main:has(> .home:not([hidden])) { display: grid; align-items: center; }
 .benchmark-loading-shapes { display: grid; grid-template-columns: repeat(3, minmax(0, 1fr)); gap: var(--s4); }
 
 progress { width: 100%; accent-color: var(--action); }
-.dataset-list { display: grid; gap: var(--s3); }
-.dataset-row { display: grid; grid-template-columns: minmax(0, 1fr) minmax(0, auto); align-items: center; gap: var(--s4); }
-.dataset-row h2 { display: flex; flex-wrap: wrap; align-items: center; gap: var(--s2); overflow-wrap: anywhere; }
-.dataset-row p { color: var(--muted); margin-top: var(--s2); font-size: var(--label); }
-.dataset-meta { display: flex; flex-wrap: wrap; align-items: center; gap: var(--s1) var(--s3); margin-top: var(--s3); color: var(--muted); font-size: var(--caption); }
-.dataset-tag { color: var(--ink); font-size: var(--caption); background: var(--quiet); font-weight: 600; border-radius: var(--control-r); padding: var(--s1) var(--s2); }
-.dataset-tag.observed { color: var(--success); }
-.dataset-action { display: flex; align-items: center; gap: var(--s2); flex-wrap: wrap; justify-content: flex-end; }
-.dataset-action select { width: auto; }
-.dataset-action .field { display: flex; align-items: center; }
-.dataset-message { grid-column: 1 / -1; }
 .research-status { border: 1px solid var(--line); border-radius: var(--control-r); padding: var(--s3) var(--s4); background: var(--sheet); font-size: var(--label); overflow-wrap: anywhere; }
 .research-status.success { color: var(--success); background: var(--success-bg); }
 .research-status.error { color: var(--error); background: var(--error-bg); }
@@ -522,8 +511,6 @@ a.batch-record:hover { background: var(--quiet); }
   :lang(en).nav { display: grid; grid-template-columns: repeat(5, minmax(0, 1fr)); }
   :lang(en).nav a { min-inline-size: 0; font-size: var(--caption); overflow-wrap: anywhere; }
   .section-heading h1, .section-heading h2 { font-size: clamp(1.5rem, 6vw, var(--heading)); }
-  .dataset-row { grid-template-columns: minmax(0, 1fr); }
-  .dataset-action { justify-content: flex-start; }
 }
 @media (max-width: 440px) {
   :lang(en).nav { grid-template-columns: repeat(6, minmax(0, 1fr)); }
@@ -553,6 +540,3 @@ a.batch-record:hover { background: var(--quiet); }
   .view, .benchmark-report, .pipeline-dialog[open], .pipeline-dialog[open]::backdrop, .batch-stage-enter { animation: none; }
   .batch-page { --batch-state-motion: 0ms; }
 }
-
-.samples summary { cursor: pointer; font-weight: 600; }
-.samples[open] summary { margin-bottom: var(--s4); }

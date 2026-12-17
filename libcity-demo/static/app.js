@@ -119,7 +119,7 @@ function show(focus = false) {
   }
   if (currentPage === "leaderboard" || currentPage === "results") showBenchmark();
   if (currentPage === "models") showModels();
-  if (currentPage === "datasets") { renderDatasets(); renderSampleDownloads(); }
+  if (currentPage === "datasets") renderDatasets();
   if (currentPage === "pipeline") showPublishedHistory();
   else byId("published-history-dialog").close();
   if (focus) {
@@ -171,47 +171,6 @@ async function downloadFile(response, defaultName) {
   setTimeout(() => URL.revokeObjectURL(blobUrl), 15000);
 }
 
-function renderSampleDownloads() {
-  const rows = catalog.datasets.map(dataset => {
-    const task = taskMap.get(dataset.task);
-    const row = el("article", "sheet dataset-row");
-    const left = el("div");
-    const title = el("h2");
-    const tag = el("span", "dataset-tag " + (dataset.models ? "observed" : ""), dataset.kind);
-    title.append(dataset.label, tag);
-    const meta = el("div", "dataset-meta");
-    meta.append(el("span", "", task.label), el("span", "", dataset.files));
-    left.append(title, el("p", "", dataset.description), meta);
-    if (dataset.id === "metr-la-week") {
-      left.append(link(t("完整数据来源"), "https://github.com/LibCity/Bigscity-LibCity-Datasets#traffic-state-datasets-point-based-flow-or-speed-or-occupancy", "text-link", "external"));
-    }
-    const action = el("div", "dataset-action");
-    const download = link(t("下载 ZIP"), "./static/downloads/", "button secondary", "download");
-    download.setAttribute("aria-label", t("下载 ZIP：{dataset}", { dataset: dataset.label }));
-    function selectArchive(model) {
-      const file = dataset.id === "metr-la-week" ? "METR-LA-one-week.zip" : dataset.id + "-" + model + ".zip";
-      download.href = "./static/downloads/" + encodeURIComponent(file);
-      download.download = file;
-    }
-    selectArchive(task.models[0]);
-    if (!dataset.models && task.models.length > 1) {
-      const field = el("div", "field");
-      const label = el("label", "sr-only", t("{dataset}的模型", { dataset: dataset.label }));
-      const select = el("select", "ui-dim");
-      select.id = "model-" + dataset.id;
-      select.translate = false;
-      label.htmlFor = select.id;
-      options(select, task.models.map(model => [model, model]), task.models[0]);
-      select.addEventListener("change", () => selectArchive(select.value));
-      field.append(label, select);
-      action.append(field);
-    }
-    action.append(download);
-    row.append(left, action);
-    return row;
-  });
-  byId("dataset-list").replaceChildren(...rows);
-}
 
 async function boot() {
   if (route().page === "home") show();
