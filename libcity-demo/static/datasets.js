@@ -368,12 +368,30 @@ const renderDatasets = (() => {
     refresh();
   }
 
+  function downloadLink(file) {
+    const cloud = file.url.startsWith("https://pan.baidu.com/");
+    const label = cloud ? (english() ? "Baidu Drive" : "百度网盘") : t("下载 ZIP");
+    const a = link(label, file.url, "ds-download text-link", cloud ? "external" : "download");
+    const filename = file.path.split("/").pop();
+    a.title = filename;
+    a.setAttribute("aria-label", label + " · " + filename + " · " + tr(file.label));
+    if (file.url.startsWith("./")) a.download = filename;
+    else {
+      a.target = "_blank";
+      a.rel = "noopener noreferrer";
+    }
+    return a;
+  }
+
   function resources(item) {
     const panel = el("div", "ds-resources");
     for (const file of item.files) {
       const row = el("div", "ds-file");
       const label = tr(file.label) + (file.bytes ? " · " + formatNumber.format(Math.ceil(file.bytes / 100000) / 10) + " MB" : "");
-      row.append(el("strong", "", label), el("code", "", file.path));
+      row.append(downloadLink(file), el("strong", "", label), el("code", "", file.path.split("/").pop()));
+      if (file.url.startsWith("https://pan.baidu.com/")) {
+        row.append(el("code", "", (english() ? "Access code: " : "提取码：") + new URL(file.url).searchParams.get("pwd")));
+      }
       panel.append(row);
     }
     if (item.reference) panel.append(el("code", "", item.reference));
@@ -409,7 +427,9 @@ const renderDatasets = (() => {
     const period = el("div");
     period.append(el("p", "", d.period), el("p", "muted", d.sample));
     const scale = el("div", "ds-scale", d.scale);
-    const toggle = button(tr(d.files.length ? "数据来源" : "查看出处"), "ds-toggle", () => {
+    const caption = d.files.length > 1 ? (english() ? "Versions" : "选择版本")
+      : tr(d.files.length ? "数据来源" : "查看出处");
+    const toggle = button(caption, "ds-toggle", () => {
       if (expanded.has(d.id)) expanded.delete(d.id);
       else expanded.add(d.id);
       sync();
@@ -428,7 +448,19 @@ const renderDatasets = (() => {
         article.append(detail);
       }
     }
-    layout.append(name, area, period, scale, toggle);
+    const actions = el("span", "ds-actions");
+    if (d.files.length === 1) {
+      const file = d.files[0];
+      actions.append(downloadLink(file));
+      if (file.url.startsWith("https://pan.baidu.com/")) {
+        actions.append(el("small", "muted", (english() ? "Code: " : "提取码：") + new URL(file.url).searchParams.get("pwd")));
+      }
+      if (file.label !== "ZIP") {
+        actions.append(el("small", "muted", tr(file.label)));
+      }
+    }
+    actions.append(toggle);
+    layout.append(name, area, period, scale, actions);
     article.append(layout);
     if (d.preview) {
       const chart = el("div", "ds-inline-chart");
@@ -513,7 +545,7 @@ const renderDatasets = (() => {
     try {
       let previews;
       [catalog, previews] = await Promise.all([
-        json("./static/datasets.json?v=catalog1217"),
+        json("./static/datasets.json?v=zip1217"),
         json("./static/dataset-previews.json?v=catalog1217")
       ]);
       for (const d of catalog.items) {

@@ -18,7 +18,8 @@
         {
           "path": "METR_LA.zip",
           "label": "ZIP",
-          "bytes": 52604160
+          "bytes": 52604160,
+          "url": "https://drive.usercontent.google.com/download?id=1ySgp1I8CdUDEcaJ4PE8m3409AwbIJoen&export=download&confirm=t"
         }
       ],
       "sources": [
@@ -54,7 +55,8 @@
         {
           "path": "LOS_LOOP.zip",
           "label": "ZIP",
-          "bytes": 52752107
+          "bytes": 52752107,
+          "url": "https://drive.usercontent.google.com/download?id=1SAABiwtpFg7LE70C3jnxW8JckoRk6LoQ&export=download&confirm=t"
         }
       ],
       "sources": [
@@ -90,7 +92,8 @@
         {
           "path": "LOS_LOOP_SMALL.zip",
           "label": "ZIP",
-          "bytes": 3432802
+          "bytes": 3432802,
+          "url": "https://drive.usercontent.google.com/download?id=1zGWGzHL-hjFJdNPh6EDKjYY1uokmWVQW&export=download&confirm=t"
         }
       ],
       "sources": [
@@ -126,7 +129,8 @@
         {
           "path": "PEMS_BAY.zip",
           "label": "ZIP",
-          "bytes": 115569330
+          "bytes": 115569330,
+          "url": "https://drive.usercontent.google.com/download?id=1M1MFTp58aiK8KHVkVjadgirbFO5A4Ht0&export=download&confirm=t"
         }
       ],
       "sources": [
@@ -162,7 +166,8 @@
         {
           "path": "PEMSD3.zip",
           "label": "ZIP",
-          "bytes": 64628629
+          "bytes": 64628629,
+          "url": "https://drive.usercontent.google.com/download?id=17zzexWxZTkfIoVM07RYoIZhFoM5qVgPJ&export=download&confirm=t"
         }
       ],
       "sources": [
@@ -198,7 +203,8 @@
         {
           "path": "PEMSD4.zip",
           "label": "ZIP",
-          "bytes": 58038021
+          "bytes": 58038021,
+          "url": "https://drive.usercontent.google.com/download?id=1NuHSa1yY6ZPRsDdIv98zqmWDzAio3RAj&export=download&confirm=t"
         }
       ],
       "sources": [
@@ -234,7 +240,8 @@
         {
           "path": "PEMSD7.zip",
           "label": "ZIP",
-          "bytes": 175710113
+          "bytes": 175710113,
+          "url": "https://drive.usercontent.google.com/download?id=1GAmp0c0sOFuz8uIXp6Eu01soVjwhHvcz&export=download&confirm=t"
         }
       ],
       "sources": [
@@ -270,7 +277,8 @@
         {
           "path": "PEMSD7(M).zip",
           "label": "ZIP",
-          "bytes": 20891623
+          "bytes": 20891623,
+          "url": "https://drive.usercontent.google.com/download?id=1i425AKg5DG807ldOaNzqKnBdChKC9zab&export=download&confirm=t"
         }
       ],
       "sources": [
@@ -306,7 +314,8 @@
         {
           "path": "PEMSD8.zip",
           "label": "ZIP",
-          "bytes": 33124464
+          "bytes": 33124464,
+          "url": "https://drive.usercontent.google.com/download?id=1IYBfRTnhyrrpGofJNUzUDs6nc_I41SK-&export=download&confirm=t"
         }
       ],
       "sources": [
@@ -342,7 +351,8 @@
         {
           "path": "LOOP_SEATTLE.zip",
           "label": "ZIP",
-          "bytes": 472195838
+          "bytes": 472195838,
+          "url": "https://drive.usercontent.google.com/download?id=1C4zr2Jt4odCziRdKpRUDnxmSlTvn9v50&export=download&confirm=t"
         }
       ],
       "sources": [
@@ -378,7 +388,8 @@
         {
           "path": "Q-TRAFFIC.zip",
           "label": "ZIP",
-          "bytes": 3321626515
+          "bytes": 3321626515,
+          "url": "https://drive.usercontent.google.com/download?id=1t1DW82s1mw2yO76esvkiY0tA6H5aQZwv&export=download&confirm=t"
         }
       ],
       "sources": [
@@ -414,7 +425,8 @@
         {
           "path": "SZ_TAXI.zip",
           "label": "ZIP",
-          "bytes": 12036468
+          "bytes": 12036468,
+          "url": "https://drive.usercontent.google.com/download?id=15JtkPjDx5KfvpZjUPA9PDu6EMeN_g7Fr&export=download&confirm=t"
         }
       ],
       "sources": [
@@ -450,7 +462,8 @@
         {
           "path": "ROTTERDAM.zip",
           "label": "ZIP",
-          "bytes": 33680246
+          "bytes": 33680246,
+          "url": "https://drive.usercontent.google.com/download?id=17aNUruX3rHwxr12RiT5LimajCVFt0Fp8&export=download&confirm=t"
         }
       ],
       "sources": [
@@ -486,7 +499,8 @@
         {
           "path": "M_DENSE.zip",
           "label": "ZIP",
-          "bytes": 4329885
+          "bytes": 4329885,
+          "url": "https://drive.usercontent.google.com/download?id=1kXHQF6pYLO-iCGMKW6AUkvgY6Vp09N8Z&export=download&confirm=t"
         }
       ],
       "sources": [
@@ -522,7 +536,8 @@
         {
           "path": "BEIJING_SUBWAY_10MIN.zip",
           "label": "ZIP",
-          "bytes": 6959898
+          "bytes": 6959898,
+          "url": "https://drive.usercontent.google.com/download?id=1hunTsPUiC_rRdASOHs-PExhPsctvOlGn&export=download&confirm=t"
         }
       ],
       "sources": [
@@ -558,7 +573,8 @@
         {
           "path": "BEIJING_SUBWAY_15MIN.zip",
           "label": "ZIP",
-          "bytes": 9597239
+          "bytes": 9597239,
+          "url": "https://drive.usercontent.google.com/download?id=1fegnbXO7Fblz3ppSBKMkDoYMoUmJDBC2&export=download&confirm=t"
         }
       ],
       "sources": [
@@ -594,7 +610,8 @@
         {
           "path": "BEIJING_SUBWAY_30MIN.zip",
           "label": "ZIP",
-          "bytes": 2661491
+          "bytes": 2661491,
+          "url": "https://drive.usercontent.google.com/download?id=1QHIeZb5vMIK7MY1d3ud02Bc4CgQrw3Kl&export=download&confirm=t"
         }
       ],
       "sources": [
@@ -630,7 +647,8 @@
         {
           "path": "HZMETRO.zip",
           "label": "ZIP",
-          "bytes": 2778120
+          "bytes": 2778120,
+          "url": "https://drive.usercontent.google.com/download?id=1c51xHeaVQcSz2pzjf4GCr8pUHw3Va7jx&export=download&confirm=t"
         }
       ],
       "sources": [
@@ -666,7 +684,8 @@
         {
           "path": "SHMETRO.zip",
           "label": "ZIP",
-          "bytes": 17991881
+          "bytes": 17991881,
+          "url": "https://drive.usercontent.google.com/download?id=1sDHWx4Xi-nfnb5IRcRH2pKXIP0nVF-An&export=download&confirm=t"
         }
       ],
       "sources": [
@@ -702,7 +721,8 @@
         {
           "path": "TAXIBJ.zip",
           "label": "ZIP",
-          "bytes": 179204160
+          "bytes": 179204160,
+          "url": "https://drive.usercontent.google.com/download?id=1Ar-RixC_E4NaPNNP_ZUvKpIQePsBJ7zQ&export=download&confirm=t"
         }
       ],
       "sources": [
@@ -738,7 +758,8 @@
         {
           "path": "T_DRIVE20150206.zip",
           "label": "ZIP",
-          "bytes": 35974389
+          "bytes": 35974389,
+          "url": "https://drive.usercontent.google.com/download?id=1ZSUgMmkQGsBOIXkyR4665SsdMfRKvmcm&export=download&confirm=t"
         }
       ],
       "sources": [
@@ -774,7 +795,8 @@
         {
           "path": "T_DRIVE_SMALL.zip",
           "label": "ZIP",
-          "bytes": 1216210
+          "bytes": 1216210,
+          "url": "https://drive.usercontent.google.com/download?id=1JsclPvykCB3yUHTuUk3bCvIeojMTaJ5y&export=download&confirm=t"
         }
       ],
       "sources": [
@@ -810,7 +832,8 @@
         {
           "path": "NYCTaxi20140112.zip",
           "label": "ZIP",
-          "bytes": 11033275
+          "bytes": 11033275,
+          "url": "https://drive.usercontent.google.com/download?id=1L9jNQbU5lDIpXHgk0evGlYeNOsKGzn5k&export=download&confirm=t"
         }
       ],
       "sources": [
@@ -847,7 +870,8 @@
         {
           "path": "NYCTaxi20150103.zip",
           "label": "ZIP",
-          "bytes": 622969565
+          "bytes": 622969565,
+          "url": "https://drive.usercontent.google.com/download?id=1m_1uG5l6NIe3a_wNUwOC5eFd0_EtP8AM&export=download&confirm=t"
         }
       ],
       "sources": [
@@ -883,7 +907,8 @@
         {
           "path": "NYCTaxi20160102.zip",
           "label": "ZIP",
-          "bytes": 3625022
+          "bytes": 3625022,
+          "url": "https://drive.usercontent.google.com/download?id=18QMWkrEdf2P-mkVe_clYrQecPWGbjS2J&export=download&confirm=t"
         }
       ],
       "sources": [
@@ -919,7 +944,8 @@
         {
           "path": "上游原始版/26-STTSNet-TaxiNYC2014-上游文件本地打包.zip",
           "label": "ST-TSNet 原始数据",
-          "bytes": 1565205
+          "bytes": 1565205,
+          "url": "./static/downloads/TaxiNYC2014-STTSNet.zip"
         }
       ],
       "sources": [
@@ -955,7 +981,8 @@
         {
           "path": "NYCTAXI_GRID.zip",
           "label": "ZIP",
-          "bytes": 2253930
+          "bytes": 2253930,
+          "url": "https://drive.usercontent.google.com/download?id=1eDHTOIRCyQ6NARNpIB8SvquG5JpOkj8z&export=download&confirm=t"
         }
       ],
       "sources": [
@@ -991,7 +1018,8 @@
         {
           "path": "NYCTAXI_DYNA.zip",
           "label": "ZIP",
-          "bytes": 7600484
+          "bytes": 7600484,
+          "url": "https://drive.usercontent.google.com/download?id=10jMJ5RPDMEGi1qFw26IDem9dKKMo1g6n&export=download&confirm=t"
         }
       ],
       "sources": [
@@ -1027,7 +1055,8 @@
         {
           "path": "NYCTAXI_OD.zip",
           "label": "ZIP",
-          "bytes": 132786938
+          "bytes": 132786938,
+          "url": "https://drive.usercontent.google.com/download?id=1GdmfiakSgvh9TdzhtCPbCRDJIWtwsWIC&export=download&confirm=t"
         }
       ],
       "sources": [
@@ -1063,7 +1092,8 @@
         {
           "path": "PORTO.zip",
           "label": "ZIP",
-          "bytes": 2281619
+          "bytes": 2281619,
+          "url": "https://drive.usercontent.google.com/download?id=1dhMCLEB4B3ckGoqkjAmT9VfhC0lqQ-zj&export=download&confirm=t"
         }
       ],
       "sources": [
@@ -1099,7 +1129,8 @@
         {
           "path": "AUSTINRIDE.zip",
           "label": "ZIP",
-          "bytes": 1456209
+          "bytes": 1456209,
+          "url": "https://drive.usercontent.google.com/download?id=1-GDS_2k5JHLSPWG95oXm01WoBqAaaiy8&export=download&confirm=t"
         }
       ],
       "sources": [
@@ -1135,7 +1166,8 @@
         {
           "path": "补充-官方目录其他数据和辅助文件/Multi_Graph_Demand.zip",
           "label": "ZIP",
-          "bytes": 2221264
+          "bytes": 2221264,
+          "url": "https://drive.usercontent.google.com/download?id=12gZ1XlhU_-1kHufOy8pZtn3CFcIITlrr&export=download&confirm=t"
         }
       ],
       "sources": [
@@ -1171,7 +1203,8 @@
         {
           "path": "补充-官方目录其他数据和辅助文件/NYC_TOD.zip",
           "label": "ZIP",
-          "bytes": 288984388
+          "bytes": 288984388,
+          "url": "https://drive.usercontent.google.com/download?id=1b_xTXGS-j-Cm6Ki8QfDxAdhznkH9Qq0p&export=download&confirm=t"
         }
       ],
       "sources": [
@@ -1207,7 +1240,8 @@
         {
           "path": "NYCBike20140409.zip",
           "label": "ZIP",
-          "bytes": 3692001
+          "bytes": 3692001,
+          "url": "https://drive.usercontent.google.com/download?id=1GRf5NyurxRG7a5RDjHliNvkFIS8nB7Lb&export=download&confirm=t"
         }
       ],
       "sources": [
@@ -1244,7 +1278,8 @@
         {
           "path": "NYCBike20160708.zip",
           "label": "ZIP",
-          "bytes": 615303651
+          "bytes": 615303651,
+          "url": "https://drive.usercontent.google.com/download?id=1gTa0e8KHu-5ysCIgUK4zU_-gpJmcDxK2&export=download&confirm=t"
         }
       ],
       "sources": [
@@ -1280,7 +1315,8 @@
         {
           "path": "NYCBike20160809.zip",
           "label": "ZIP",
-          "bytes": 2048315
+          "bytes": 2048315,
+          "url": "https://drive.usercontent.google.com/download?id=1aQ7-rsjlUIZgy3x6AhqWqX6R-Wl01RyL&export=download&confirm=t"
         }
       ],
       "sources": [
@@ -1316,7 +1352,8 @@
         {
           "path": "NYCBIKE.zip",
           "label": "ZIP",
-          "bytes": 2804348
+          "bytes": 2804348,
+          "url": "https://drive.usercontent.google.com/download?id=1Qz5xDm0cDjhWgbObj7mPI3UbB7wjf-eT&export=download&confirm=t"
         }
       ],
       "sources": [
@@ -1352,7 +1389,8 @@
         {
           "path": "BIKEDC.zip",
           "label": "ZIP",
-          "bytes": 1603307
+          "bytes": 1603307,
+          "url": "https://drive.usercontent.google.com/download?id=1ZfKDixfRjHzdKJEMDL4UkuXfwCJH_UWV&export=download&confirm=t"
         }
       ],
       "sources": [
@@ -1388,17 +1426,20 @@
         {
           "path": "BIKECHI202007-202009.zip",
           "label": "30 分钟修正版",
-          "bytes": 6689633
+          "bytes": 6689633,
+          "url": "./static/downloads/BIKECHI202007-202009.zip"
         },
         {
           "path": "BIKECHI202007-202009-3600.zip",
           "label": "60 分钟版",
-          "bytes": 3355148
+          "bytes": 3355148,
+          "url": "https://drive.usercontent.google.com/download?id=1Ik1A5fH-GWqwh5A1a3NijvFw9JuB2IYu&export=download&confirm=t"
         },
         {
           "path": "上游原始版/BIKECHI202007-202009.zip",
           "label": "30 分钟原包（配置前缀不符）",
-          "bytes": 6686247
+          "bytes": 6686247,
+          "url": "https://drive.usercontent.google.com/download?id=1MtkDAb9wgBhTEyON7JBchvBtykC6GGib&export=download&confirm=t"
         }
       ],
       "sources": [
@@ -1442,7 +1483,8 @@
         {
           "path": "NYC_RISK.zip",
           "label": "ZIP",
-          "bytes": 37672358
+          "bytes": 37672358,
+          "url": "https://drive.usercontent.google.com/download?id=13E2oTSUs7JjFLt7bVHzR3rWJzmVSGKIZ&export=download&confirm=t"
         }
       ],
       "sources": [
@@ -1478,7 +1520,8 @@
         {
           "path": "CHICAGO_RISK.zip",
           "label": "ZIP",
-          "bytes": 23359496
+          "bytes": 23359496,
+          "url": "https://drive.usercontent.google.com/download?id=1bQiqlZY07pIGEokxJT2yrxePqUKG77OG&export=download&confirm=t"
         }
       ],
       "sources": [
@@ -1592,7 +1635,8 @@
         {
           "path": "foursquare_tky.zip",
           "label": "ZIP",
-          "bytes": 8534374
+          "bytes": 8534374,
+          "url": "https://drive.usercontent.google.com/download?id=1-J36AE3DAwsydo8o3TqD41f5NnVd9AgL&export=download&confirm=t"
         }
       ],
       "sources": [
@@ -1628,7 +1672,8 @@
         {
           "path": "foursquare_nyc.zip",
           "label": "ZIP",
-          "bytes": 3280251
+          "bytes": 3280251,
+          "url": "https://drive.usercontent.google.com/download?id=1iyf48DIXC9IxI0FrWP8qz7aziWD-63Bx&export=download&confirm=t"
         }
       ],
       "sources": [
@@ -1664,7 +1709,8 @@
         {
           "path": "gowalla.zip",
           "label": "ZIP",
-          "bytes": 107638388
+          "bytes": 107638388,
+          "url": "https://drive.usercontent.google.com/download?id=1c46BRdGEcM4fKiUMrB9zdmjI4uGE2oW6&export=download&confirm=t"
         }
       ],
       "sources": [
@@ -1700,7 +1746,8 @@
         {
           "path": "serm-git.zip",
           "label": "SERM 实验包",
-          "bytes": 428906556
+          "bytes": 428906556,
+          "url": "https://pan.baidu.com/s/1NKZ4Tq86VIP0Ae5gSGGVcw?pwd=59z1"
         }
       ],
       "sources": [
@@ -1736,7 +1783,8 @@
         {
           "path": "补充-官方目录其他数据和辅助文件/brightkite.zip",
           "label": "ZIP",
-          "bytes": 67068568
+          "bytes": 67068568,
+          "url": "https://drive.usercontent.google.com/download?id=1B4lW_FDkTnTVO4UmYbgAY3qnbmFLCHmX&export=download&confirm=t"
         }
       ],
       "sources": [
@@ -1772,7 +1820,8 @@
         {
           "path": "补充-官方目录其他数据和辅助文件/instagram.zip",
           "label": "ZIP",
-          "bytes": 158835916
+          "bytes": 158835916,
+          "url": "https://drive.usercontent.google.com/download?id=1JEkPbQBbrQv8Twe-GzvWUaG7meiimGvT&export=download&confirm=t"
         }
       ],
       "sources": [
@@ -1834,7 +1883,8 @@
         {
           "path": "Chengdu_Taxi_Sample1.zip",
           "label": "ZIP",
-          "bytes": 14913018
+          "bytes": 14913018,
+          "url": "https://drive.usercontent.google.com/download?id=1P2faZ0lrwpGQ8RMkWYKLnH5OAvaaW3MJ&export=download&confirm=t"
         }
       ],
       "sources": [
@@ -1870,7 +1920,8 @@
         {
           "path": "Beijing_Taxi_Sample.zip",
           "label": "ZIP",
-          "bytes": 43693482
+          "bytes": 43693482,
+          "url": "https://drive.usercontent.google.com/download?id=1LIiXetX7Q8vysVOlgBIwDEFA47y4vBxU&export=download&confirm=t"
         }
       ],
       "sources": [
@@ -1906,12 +1957,14 @@
         {
           "path": "Global.zip",
           "label": "ZIP",
-          "bytes": 98901847
+          "bytes": 98901847,
+          "url": "https://drive.usercontent.google.com/download?id=1wLfGLamS7v9fvdj7uQRudx4Z6Uc3q2oo&export=download&confirm=t"
         },
         {
           "path": "上游原始版/map-matching-dataset.zip",
           "label": "原始总包",
-          "bytes": 31710751
+          "bytes": 31710751,
+          "url": "https://zenodo.org/records/57731/files/map-matching-dataset.zip?download=1"
         }
       ],
       "sources": [
@@ -1951,7 +2004,8 @@
         {
           "path": "Seattle.zip",
           "label": "ZIP",
-          "bytes": 21623351
+          "bytes": 21623351,
+          "url": "https://drive.usercontent.google.com/download?id=1MOyzSsw1qEyJhMzbTjWlPyvhs8SyoWRM&export=download&confirm=t"
         }
       ],
       "sources": [
@@ -1987,7 +2041,8 @@
         {
           "path": "Global.zip",
           "label": "ZIP",
-          "bytes": 98901847
+          "bytes": 98901847,
+          "url": "https://drive.usercontent.google.com/download?id=1wLfGLamS7v9fvdj7uQRudx4Z6Uc3q2oo&export=download&confirm=t"
         }
       ],
       "sources": [
@@ -2027,7 +2082,8 @@
         {
           "path": "Global.zip",
           "label": "ZIP",
-          "bytes": 98901847
+          "bytes": 98901847,
+          "url": "https://drive.usercontent.google.com/download?id=1wLfGLamS7v9fvdj7uQRudx4Z6Uc3q2oo&export=download&confirm=t"
         }
       ],
       "sources": [
@@ -2067,7 +2123,8 @@
         {
           "path": "Global.zip",
           "label": "ZIP",
-          "bytes": 98901847
+          "bytes": 98901847,
+          "url": "https://drive.usercontent.google.com/download?id=1wLfGLamS7v9fvdj7uQRudx4Z6Uc3q2oo&export=download&confirm=t"
         }
       ],
       "sources": [
@@ -2107,7 +2164,8 @@
         {
           "path": "Global.zip",
           "label": "ZIP",
-          "bytes": 98901847
+          "bytes": 98901847,
+          "url": "https://drive.usercontent.google.com/download?id=1wLfGLamS7v9fvdj7uQRudx4Z6Uc3q2oo&export=download&confirm=t"
         }
       ],
       "sources": [
@@ -2147,7 +2205,8 @@
         {
           "path": "Global.zip",
           "label": "ZIP",
-          "bytes": 98901847
+          "bytes": 98901847,
+          "url": "https://drive.usercontent.google.com/download?id=1wLfGLamS7v9fvdj7uQRudx4Z6Uc3q2oo&export=download&confirm=t"
         }
       ],
       "sources": [
@@ -2187,7 +2246,8 @@
         {
           "path": "Global.zip",
           "label": "ZIP",
-          "bytes": 98901847
+          "bytes": 98901847,
+          "url": "https://drive.usercontent.google.com/download?id=1wLfGLamS7v9fvdj7uQRudx4Z6Uc3q2oo&export=download&confirm=t"
         }
       ],
       "sources": [
@@ -2227,12 +2287,14 @@
         {
           "path": "bj_roadmap_edge.zip",
           "label": "边图",
-          "bytes": 1530892
+          "bytes": 1530892,
+          "url": "https://drive.usercontent.google.com/download?id=1xihx2_x6MrhxPVbm7h545u1WS5dssqsV&export=download&confirm=t"
         },
         {
           "path": "bj_roadmap_node.zip",
           "label": "点图",
-          "bytes": 704893
+          "bytes": 704893,
+          "url": "https://drive.usercontent.google.com/download?id=1NsaEk-1O4k0pMTWaorodTbIUBRuPqMYf&export=download&confirm=t"
         }
       ],
       "sources": [
@@ -2276,7 +2338,8 @@
         {
           "path": "上游原始版/Geolife Trajectories 1.3.zip",
           "label": "微软原版",
-          "bytes": 313164406
+          "bytes": 313164406,
+          "url": "https://download.microsoft.com/download/F/4/8/F4894AA5-FDBC-481E-9285-D5F8C4C4F039/Geolife%20Trajectories%201.3.zip"
         }
       ],
       "sources": [
@@ -2312,12 +2375,14 @@
         {
           "path": "上游原始版/Porto_data.zip",
           "label": "START 预处理版",
-          "bytes": 413788135
+          "bytes": 413788135,
+          "url": "https://drive.usercontent.google.com/download?id=14yTivaV41gst0_k4ufHBHSV205tcRNqb&export=download&confirm=t"
         },
         {
           "path": "taxi+service+trajectory+prediction+challenge+ecml+pkdd+2015.zip",
           "label": "UCI 原始 GPS",
-          "bytes": 534065916
+          "bytes": 534065916,
+          "url": "https://archive.ics.uci.edu/static/public/339/taxi+service+trajectory+prediction+challenge+ecml+pkdd+2015.zip"
         }
       ],
       "sources": [
@@ -2358,7 +2423,8 @@
         {
           "path": "BJ_data.zip",
           "label": "START 北京版（仅限科研）",
-          "bytes": 212504529
+          "bytes": 212504529,
+          "url": "https://pan.baidu.com/s/1TbqhtImm_dWQZ1-9-1XsIQ?pwd=1231"
         }
       ],
       "sources": [
@@ -2389,7 +2455,8 @@
       {
         "path": "补充-官方目录其他数据和辅助文件/serm_glove_word_vec.zip",
         "label": "ZIP",
-        "bytes": 214278387
+        "bytes": 214278387,
+        "url": "https://drive.usercontent.google.com/download?id=1hqi-WAqHHTsyoHRQ9WW-ynigYBfWYI2y&export=download&confirm=t"
       }
     ],
     "sources": [
