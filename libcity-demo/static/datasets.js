@@ -33,7 +33,7 @@ const renderDatasets = (() => {
     "全部场景": "All scenarios", "全部数据形态": "All data types", "全部地区": "All locations",
     "全部年份": "All years", "全部采样密度": "All intervals", "其他": "Other",
     "清除筛选": "Clear filters", "数据集名称": "Dataset name", "地区与指标": "Location & metric",
-    "时间与采样": "Dates & sampling", "规模": "Scale", "资源": "Resources", "数据来源": "Data sources",
+    "时间与采样": "Dates & sampling", "规模": "Scale", "资源": "Resources", "获取数据": "Get data",
     "查看出处": "Reference", "备注": "Notes", "本地文件": "Local files", "资料来源": "Reference",
     "配套资源": "Related resource", "没有匹配的数据集": "No matching datasets",
     "读取数据集…": "Loading datasets…", "无法加载数据集。": "Could not load the dataset catalog.",
@@ -427,9 +427,7 @@ const renderDatasets = (() => {
     const period = el("div");
     period.append(el("p", "", d.period), el("p", "muted", d.sample));
     const scale = el("div", "ds-scale", d.scale);
-    const caption = d.files.length > 1 ? (english() ? "Versions" : "选择版本")
-      : tr(d.files.length ? "数据来源" : "查看出处");
-    const toggle = button(caption, "ds-toggle", () => {
+    const toggle = button(tr(d.files.length ? "获取数据" : "查看出处"), "ds-toggle", () => {
       if (expanded.has(d.id)) expanded.delete(d.id);
       else expanded.add(d.id);
       sync();
@@ -448,19 +446,7 @@ const renderDatasets = (() => {
         article.append(detail);
       }
     }
-    const actions = el("span", "ds-actions");
-    if (d.files.length === 1) {
-      const file = d.files[0];
-      actions.append(downloadLink(file));
-      if (file.url.startsWith("https://pan.baidu.com/")) {
-        actions.append(el("small", "muted", (english() ? "Code: " : "提取码：") + new URL(file.url).searchParams.get("pwd")));
-      }
-      if (file.label !== "ZIP") {
-        actions.append(el("small", "muted", tr(file.label)));
-      }
-    }
-    actions.append(toggle);
-    layout.append(name, area, period, scale, actions);
+    layout.append(name, area, period, scale, toggle);
     article.append(layout);
     if (d.preview) {
       const chart = el("div", "ds-inline-chart");

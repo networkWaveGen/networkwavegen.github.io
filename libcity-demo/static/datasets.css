@@ -140,7 +140,7 @@
 .ds-status { display: flex; align-items: center; justify-content: space-between; flex-wrap: wrap; padding: 0 var(--ds-gutter) var(--s2); }
 .ds-status button { padding: 0; }
 .ds-columns {
-  display: grid; grid-template-columns: minmax(0, 1.32fr) minmax(0, 1fr) minmax(0, 1.1fr) minmax(0, .75fr) 8rem;
+  display: grid; grid-template-columns: minmax(0, 1.32fr) minmax(0, 1fr) minmax(0, 1.1fr) minmax(0, .75fr) 6.75rem;
   gap: var(--s5); align-items: start;
 }
 .ds-header {
@@ -160,9 +160,7 @@
 .ds-note { flex: 1 1 16rem; min-width: 0; display: flex; align-items: baseline; gap: var(--s2); color: var(--muted); }
 .ds-note span { min-width: 0; }
 .ds-note strong { flex: none; color: var(--action-deep); font-size: var(--caption); }
-.ds-actions { display: grid; justify-items: end; align-content: start; }
 .ds-download { display: inline-flex; align-items: center; gap: var(--s2); min-height: var(--small-h); color: var(--action-deep); font-weight: 650; white-space: nowrap; }
-.ds-actions .ds-toggle { font-size: var(--label); }
 .ds-toggle { display: inline-flex; align-items: center; gap: var(--s2); justify-self: end; min-height: var(--small-h); font-weight: 650; border-radius: var(--control-r); }
 #dataset-catalog .ds-toggle:is(:hover, [aria-expanded=true]) { background: var(--selected); }
 .ds-toggle[aria-expanded=true] .icon { transform: rotate(180deg); }
@@ -195,7 +193,7 @@
   .ds-columns { grid-template-columns: minmax(0, 1fr) minmax(0, 1fr) auto; }
   .ds-header { display: none; }
   .ds-record { border-top: 1px solid var(--line); }
-  .ds-actions { grid-area: 1 / 3 / 2 / 4; }
+  .ds-toggle { grid-area: 1 / 3 / 2 / 4; }
   .ds-record .ds-columns > div:nth-child(3), .ds-scale { color: var(--muted); }
   .ds-scale { grid-column: 2 / -1; }
   .ds-chart figcaption { font-size: var(--caption); }
@@ -219,7 +217,7 @@
   .ds-filters { grid-template-columns: repeat(2, minmax(0, 1fr)); gap: var(--s2); padding-block: var(--s4); }
   .ds-search, .ds-filters .field:nth-child(4) { grid-column: 1 / -1; }
   .ds-columns { grid-template-columns: minmax(0, 1fr) auto; gap: var(--s2); }
-  .ds-actions { grid-area: 1 / 2; }
+  .ds-toggle { grid-area: 1 / 2; }
   .ds-columns > div:not(.ds-name) { grid-column: 1 / -1; }
   .ds-columns > div:not(.ds-name) p { display: inline; }
   .ds-columns > div:not(.ds-name) .muted::before { content: " · "; }
