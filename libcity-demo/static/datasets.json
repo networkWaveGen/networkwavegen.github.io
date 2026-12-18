@@ -400,6 +400,7 @@
           "label": "ZIP",
           "bytes": 3321626515,
           "url": "./static/download-q-traffic.py",
+          "sha256": "47d5413d5e4d2db316bbc21a1964af969d74dbca9a92c2f4dea9446f921e18d0",
           "parts": [
             {
               "url": "https://github.com/networkWaveGen/networkwavegen.github.io/releases/download/libcity-datasets-20261217/Q-TRAFFIC.zip.part001",
@@ -526,8 +527,7 @@
               "size": 100401043,
               "sha256": "5323692487d074797bd1438eae2b3516ccd1922c3578317f91acf585b11c29f9"
             }
-          ],
-          "sha256": "47d5413d5e4d2db316bbc21a1964af969d74dbca9a92c2f4dea9446f921e18d0"
+          ]
         }
       ],
       "sources": [
@@ -1600,12 +1600,6 @@
           "bytes": 3355148,
           "url": "https://github.com/networkWaveGen/networkwavegen.github.io/releases/download/libcity-datasets-20261217/BIKECHI202007-202009-3600.zip",
           "sha256": "a8615e6718dfcbd16b9db4d56b483473c12224a28a2b7026bedae875a3bbeef5"
-        },
-        {
-          "path": "上游原始版/BIKECHI202007-202009.zip",
-          "label": "30 分钟原包（配置前缀不符）",
-          "bytes": 6686247,
-          "url": "https://drive.usercontent.google.com/download?id=1MtkDAb9wgBhTEyON7JBchvBtykC6GGib&export=download&confirm=t"
         }
       ],
       "sources": [
@@ -2135,19 +2129,9 @@
           "bytes": 98901847,
           "url": "https://github.com/networkWaveGen/networkwavegen.github.io/releases/download/libcity-datasets-20261217/Global.zip",
           "sha256": "bd4ee3bc8ff9502ccaa43247b58605550ebe6d00fda1272633cb90fe05883e23"
-        },
-        {
-          "path": "上游原始版/map-matching-dataset.zip",
-          "label": "原始总包",
-          "bytes": 31710751,
-          "url": "https://zenodo.org/records/57731/files/map-matching-dataset.zip?download=1"
         }
       ],
       "sources": [
-        [
-          "LibCity 标准版",
-          "https://drive.google.com/file/d/1wLfGLamS7v9fvdj7uQRudx4Z6Uc3q2oo/view"
-        ],
         [
           "资料来源",
           "https://zenodo.org/records/57731"
@@ -2225,10 +2209,6 @@
       ],
       "sources": [
         [
-          "LibCity 总包",
-          "https://drive.google.com/file/d/1wLfGLamS7v9fvdj7uQRudx4Z6Uc3q2oo/view"
-        ],
-        [
           "资料来源",
           "https://zenodo.org/records/57731"
         ]
@@ -2266,10 +2246,6 @@
         }
       ],
       "sources": [
-        [
-          "LibCity 总包",
-          "https://drive.google.com/file/d/1wLfGLamS7v9fvdj7uQRudx4Z6Uc3q2oo/view"
-        ],
         [
           "资料来源",
           "https://zenodo.org/records/57731"
@@ -2309,10 +2285,6 @@
       ],
       "sources": [
         [
-          "LibCity 总包",
-          "https://drive.google.com/file/d/1wLfGLamS7v9fvdj7uQRudx4Z6Uc3q2oo/view"
-        ],
-        [
           "资料来源",
           "https://zenodo.org/records/57731"
         ]
@@ -2350,10 +2322,6 @@
         }
       ],
       "sources": [
-        [
-          "LibCity 总包",
-          "https://drive.google.com/file/d/1wLfGLamS7v9fvdj7uQRudx4Z6Uc3q2oo/view"
-        ],
         [
           "资料来源",
           "https://zenodo.org/records/57731"
@@ -2393,10 +2361,6 @@
       ],
       "sources": [
         [
-          "LibCity 总包",
-          "https://drive.google.com/file/d/1wLfGLamS7v9fvdj7uQRudx4Z6Uc3q2oo/view"
-        ],
-        [
           "资料来源",
           "https://zenodo.org/records/57731"
         ]
@@ -2434,10 +2398,6 @@
         }
       ],
       "sources": [
-        [
-          "LibCity 总包",
-          "https://drive.google.com/file/d/1wLfGLamS7v9fvdj7uQRudx4Z6Uc3q2oo/view"
-        ],
         [
           "资料来源",
           "https://zenodo.org/records/57731"
@@ -2483,14 +2443,6 @@
         }
       ],
       "sources": [
-        [
-          "LibCity · 边图",
-          "https://drive.google.com/file/d/1xihx2_x6MrhxPVbm7h545u1WS5dssqsV/view"
-        ],
-        [
-          "LibCity · 点图",
-          "https://drive.google.com/file/d/1NsaEk-1O4k0pMTWaorodTbIUBRuPqMYf/view"
-        ],
         [
           "资料来源",
           "https://github.com/LibCity/Bigscity-LibCity-Docs/blob/master/source/user_guide/data/raw_data.md#bj_roadmap"
@@ -2563,25 +2515,14 @@
           "bytes": 413788135,
           "url": "https://github.com/networkWaveGen/networkwavegen.github.io/releases/download/libcity-datasets-20261217/Porto_data.zip",
           "sha256": "a4d26427c0add8a074bacdd923c17c0fd85ad6eaf6b4ce1c9ae8133f41f0af02"
-        },
-        {
-          "path": "taxi+service+trajectory+prediction+challenge+ecml+pkdd+2015.zip",
-          "label": "UCI 原始 GPS",
-          "bytes": 534065916,
-          "url": "https://archive.ics.uci.edu/static/public/339/taxi+service+trajectory+prediction+challenge+ecml+pkdd+2015.zip"
         }
       ],
       "sources": [
         [
           "START",
           "https://github.com/aptx1231/START"
-        ],
-        [
-          "处理版网盘",
-          "https://drive.google.com/file/d/14yTivaV41gst0_k4ufHBHSV205tcRNqb/view"
         ]
       ],
-      "reference": "./LibCity论文/proposedlibrary.tex#L182",
       "en": {
         "kind": "Road segment tracks",
         "area": "Porto, Portugal",
@@ -2618,10 +2559,6 @@
         [
           "START 北京版",
           "https://github.com/aptx1231/START/blob/master/bj-data-introduction.md"
-        ],
-        [
-          "网盘",
-          "https://pan.baidu.com/s/1TbqhtImm_dWQZ1-9-1XsIQ?pwd=1231"
         ]
       ],
       "en": {

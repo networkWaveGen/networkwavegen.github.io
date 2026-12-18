@@ -37,16 +37,12 @@ const renderDatasets = (() => {
     "查看出处": "Reference", "备注": "Notes", "本地文件": "Local files", "资料来源": "Reference",
     "配套资源": "Related resource", "没有匹配的数据集": "No matching datasets",
     "读取数据集…": "Loading datasets…", "无法加载数据集。": "Could not load the dataset catalog.",
-    "LibCity 标准版": "LibCity package", "LibCity 总包": "LibCity bundle",
     "LibCity · 30 分钟": "LibCity · 30 min", "LibCity · 60 分钟": "LibCity · 60 min",
-    "LibCity · 边图": "LibCity · edges", "LibCity · 点图": "LibCity · nodes",
-    "斯坦福 GloVe": "Stanford GloVe", "处理版网盘": "Processed data", "网盘": "Cloud drive",
+    "斯坦福 GloVe": "Stanford GloVe",
     "START 北京版": "START Beijing", "边图": "Edge graph", "点图": "Node graph",
     "ST-TSNet 原始数据": "ST-TSNet raw data", "30 分钟修正版": "30 min, corrected", "60 分钟版": "60 min",
-    "30 分钟原包（配置前缀不符）": "30 min, original (config prefix mismatch)",
-    "SERM 实验包": "SERM experiment files", "原始总包": "Original bundle", "微软原版": "Microsoft original",
-    "START 预处理版": "START preprocessed", "START 北京版（仅限科研）": "START Beijing (research only)",
-    "UCI 原始 GPS": "UCI raw GPS"
+    "SERM 实验包": "SERM experiment files", "微软原版": "Microsoft original",
+    "START 预处理版": "START preprocessed", "START 北京版（仅限科研）": "START Beijing (research only)"
   };
   const english = () => document.documentElement.lang === "en";
   const tr = key => english() ? labels[key] || key : key;
@@ -591,7 +587,7 @@ const renderDatasets = (() => {
     try {
       let previews;
       [catalog, previews] = await Promise.all([
-        json("./static/datasets.json?v=release1217"),
+        json("./static/datasets.json?v=catalog1218"),
         json("./static/dataset-previews.json?v=catalog1217")
       ]);
       for (const d of catalog.items) {
