@@ -232,7 +232,7 @@ const EN = {
   "指标 CSV": "Metrics CSV",
   "每次最多返回 40 篇。": "Up to 40 results per search.",
   "选择数据集": "Dataset",
-  "LibCity2.0 首页": "LibCity 2.0 home",
+  "AgentCity 首页": "AgentCity home",
   "A Project by BIGSCITY · BIGSCITY 官网": "A Project by BIGSCITY · BIGSCITY official website",
   "城市时空预测研究平台": "A research platform for urban forecasting",
   "从发现论文到验证模型，在统一实验协议下比较结果。": "From finding papers to testing models, compare results under a common protocol.",

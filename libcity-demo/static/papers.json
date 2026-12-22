@@ -1,0 +1,717 @@
+[
+  {
+    "title": "LibCity: An Open Library for Traffic Prediction",
+    "url": "https://doi.org/10.1145/3474717.3483923",
+    "authors": [
+      "Jingyuan Wang",
+      "Jiawei Jiang",
+      "Wenjun Jiang",
+      "Chao Li",
+      "Wayne Xin Zhao"
+    ],
+    "year": 2021,
+    "venue": "ACM SIGSPATIAL International Conference on Advances in Geographic Information Systems (SIGSPATIAL GIS)",
+    "abbr": "SIGSPATIAL GIS",
+    "type": "conference",
+    "topic": "platform",
+    "alias": "LibCity 初版",
+    "pdf": "LibCity： An Open Library for Traffic Prediction.pdf",
+    "file": "4481aab83bfefffa.pdf"
+  },
+  {
+    "title": "LibCity: A Unified Library Towards Efficient and Comprehensive Urban Spatial-Temporal Prediction",
+    "url": "https://arxiv.org/abs/2304.14343",
+    "authors": [
+      "Jiawei Jiang",
+      "Chengkai Han",
+      "Wenjun Jiang",
+      "Wayne Xin Zhao",
+      "Jingyuan Wang"
+    ],
+    "year": 2023,
+    "venue": "arXiv:2304.14343",
+    "abbr": "arXiv",
+    "type": "preprint",
+    "topic": "platform",
+    "alias": "LibCity 长文",
+    "pdf": "LibCity： A Unified Library Towards Efficient and Comprehensive Urban Spatial-Temporal Prediction.pdf",
+    "file": "3d0a04ed38893d40.pdf"
+  },
+  {
+    "title": "Unified Data Management and Comprehensive Performance Evaluation for Urban Spatial-Temporal Prediction [Experiment, Analysis & Benchmark]",
+    "url": "https://arxiv.org/abs/2308.12899",
+    "authors": [
+      "Jiawei Jiang",
+      "Chengkai Han",
+      "Wayne Xin Zhao",
+      "Jingyuan Wang"
+    ],
+    "year": 2023,
+    "venue": "arXiv:2308.12899",
+    "abbr": "arXiv",
+    "type": "preprint",
+    "topic": "platform",
+    "alias": "原子文件与基准评测",
+    "pdf": "Unified Data Management and Comprehensive Performance Evaluation for Urban Spatial-Temporal Prediction [Experiment, Analysis & Benchmark].pdf",
+    "file": "9aec2948d9711e5b.pdf"
+  },
+  {
+    "title": "AgentCity: An AI-Maintained Continuous Benchmark for Traffic Prediction",
+    "url": "https://doi.org/10.1145/3770855.3817547",
+    "authors": [
+      "Dayan Pan",
+      "Hongkang Su",
+      "Jingyuan Wang",
+      "Xie Yu"
+    ],
+    "year": 2026,
+    "venue": "ACM SIGKDD Conference on Knowledge Discovery and Data Mining (KDD)",
+    "abbr": "KDD",
+    "type": "conference",
+    "topic": "platform",
+    "alias": "AgentCity：持续更新交通预测基准",
+    "pdf": "AgentCity： An AI-Maintained Continuous Benchmark for Traffic Prediction.pdf",
+    "ccfA": true,
+    "file": "7d6647eed41cf05a.pdf"
+  },
+  {
+    "title": "VecCity: A Taxonomy-guided Library for Map Entity Representation Learning",
+    "url": "https://doi.org/10.14778/3742728.3742749",
+    "authors": [
+      "Wentao Zhang",
+      "Jingyuan Wang",
+      "Yifan Yang",
+      "Leong Hou U"
+    ],
+    "year": 2025,
+    "venue": "Proceedings of the VLDB Endowment (PVLDB), 18(8), 2575–2588",
+    "abbr": "PVLDB",
+    "type": "journal",
+    "topic": "platform",
+    "alias": "VecCity：地图实体表示学习库",
+    "pdf": "VecCity： A Taxonomy-guided Library for Map Entity Representation Learning.pdf",
+    "ccfA": true,
+    "file": "448ec72b70ee8135.pdf"
+  },
+  {
+    "title": "PDFormer: Propagation Delay-Aware Dynamic Long-Range Transformer for Traffic Flow Prediction",
+    "url": "https://ojs.aaai.org/index.php/AAAI/article/view/25556",
+    "authors": [
+      "Jiawei Jiang",
+      "Chengkai Han",
+      "Wayne Xin Zhao",
+      "Jingyuan Wang"
+    ],
+    "year": 2023,
+    "venue": "AAAI Conference on Artificial Intelligence (AAAI)",
+    "abbr": "AAAI",
+    "type": "conference",
+    "topic": "traffic",
+    "alias": "PDFormer｜交通状态预测",
+    "pdf": "PDFormer： Propagation Delay-Aware Dynamic Long-Range Transformer for Traffic Flow Prediction.pdf",
+    "ccfA": true,
+    "file": "27e47ec7f9e18d25.pdf"
+  },
+  {
+    "title": "Spatio-Temporal Self-Supervised Learning for Traffic Flow Prediction",
+    "url": "https://ojs.aaai.org/index.php/AAAI/article/view/25555",
+    "authors": [
+      "Jiahao Ji",
+      "Jingyuan Wang",
+      "Chao Huang",
+      "Junjie Wu",
+      "Boren Xu",
+      "Zhenhe Wu",
+      "Junbo Zhang",
+      "Yu Zheng"
+    ],
+    "year": 2023,
+    "venue": "AAAI Conference on Artificial Intelligence (AAAI)",
+    "abbr": "AAAI",
+    "type": "conference",
+    "topic": "traffic",
+    "alias": "STSSL｜交通状态预测",
+    "pdf": "Spatio-Temporal Self-Supervised Learning for Traffic Flow Prediction.pdf",
+    "ccfA": true,
+    "file": "8f2820d3acd56082.pdf"
+  },
+  {
+    "title": "Self-supervised Trajectory Representation Learning with Temporal Regularities and Travel Semantics",
+    "url": "https://doi.org/10.1109/ICDE55515.2023.00070",
+    "authors": [
+      "Jiawei Jiang",
+      "Dayan Pan",
+      "Houxing Ren",
+      "Xiaohan Jiang",
+      "Chao Li",
+      "Jingyuan Wang"
+    ],
+    "year": 2023,
+    "venue": "IEEE International Conference on Data Engineering (ICDE)",
+    "abbr": "ICDE",
+    "type": "conference",
+    "topic": "trajectory",
+    "alias": "START｜轨迹表示学习",
+    "pdf": "Self-supervised Trajectory Representation Learning with Temporal Regularities and Travel Semantics.pdf",
+    "ccfA": true,
+    "file": "b82b10abe70f8f70.pdf"
+  },
+  {
+    "title": "Bridging Traffic State and Trajectory for Dynamic Road Network and Trajectory Representation Learning",
+    "url": "https://ojs.aaai.org/index.php/AAAI/article/view/33280",
+    "authors": [
+      "Chengkai Han",
+      "Jingyuan Wang",
+      "Yongyao Wang",
+      "Xie Yu",
+      "Hao Lin",
+      "Chao Li",
+      "Junjie Wu"
+    ],
+    "year": 2025,
+    "venue": "AAAI Conference on Artificial Intelligence (AAAI)",
+    "abbr": "AAAI",
+    "type": "conference",
+    "topic": "trajectory",
+    "alias": "TRACK｜交通状态预测与轨迹表示",
+    "pdf": "Bridging Traffic State and Trajectory for Dynamic Road Network and Trajectory Representation Learning.pdf",
+    "ccfA": true,
+    "file": "e69ace5f3545d343.pdf"
+  },
+  {
+    "title": "BIGCity: A Universal Spatiotemporal Model for Unified Trajectory and Traffic State Data Analysis",
+    "url": "https://doi.org/10.1109/ICDE65448.2025.00334",
+    "authors": [
+      "Xie Yu",
+      "Jingyuan Wang",
+      "Yifan Yang",
+      "Qian Huang",
+      "Ke Qu"
+    ],
+    "year": 2025,
+    "venue": "IEEE International Conference on Data Engineering (ICDE)",
+    "abbr": "ICDE",
+    "type": "conference",
+    "topic": "traffic",
+    "alias": "BIGCity：统一轨迹与交通状态",
+    "pdf": "BIGCity： A Universal Spatiotemporal Model for Unified Trajectory and Traffic State Data Analysis.pdf",
+    "ccfA": true,
+    "file": "20d7660b20076881.pdf"
+  },
+  {
+    "title": "HieraMix: A Hierarchical MLP-Mixer for Large-Scale Traffic Forecasting",
+    "url": "https://www.ijcai.org/proceedings/2026/0729.pdf",
+    "authors": [
+      "Yongyao Wang",
+      "Xie Yu",
+      "Jingyuan Wang",
+      "Jiahao Ji",
+      "Chao Li"
+    ],
+    "year": 2026,
+    "venue": "International Joint Conference on Artificial Intelligence (IJCAI)",
+    "abbr": "IJCAI",
+    "type": "conference",
+    "topic": "traffic",
+    "alias": "HieraMix：大规模路网预测",
+    "pdf": "HieraMix： A Hierarchical MLP-Mixer for Large-Scale Traffic Forecasting.pdf",
+    "file": "8c0bf49fc758f579.pdf"
+  },
+  {
+    "title": "How to Break It Down for Building It Up? Theory-Guided Graph Decomposition Learning for Spatiotemporal Traffic Prediction",
+    "url": "https://doi.org/10.1109/TPAMI.2026.3651246",
+    "authors": [
+      "Jiahao Ji",
+      "Jingyuan Wang",
+      "Yu Mou",
+      "Cheng Long",
+      "Junjie Wu"
+    ],
+    "year": 2026,
+    "venue": "IEEE Transactions on Pattern Analysis and Machine Intelligence (TPAMI), 48(5), 5442–5459",
+    "abbr": "TPAMI",
+    "type": "journal",
+    "topic": "traffic",
+    "alias": "TGDL：分解交通图",
+    "pdf": "How to Break It Down for Building It Up？ Theory-Guided Graph Decomposition Learning for Spatiotemporal Traffic Prediction.pdf",
+    "ccfA": true,
+    "file": "9f081171ba383173.pdf"
+  },
+  {
+    "title": "Seeing the Unseen: Learning Basis Confounder Representations for Robust Traffic Prediction",
+    "url": "https://doi.org/10.1145/3690624.3709201",
+    "authors": [
+      "Jiahao Ji",
+      "Wentao Zhang",
+      "Jingyuan Wang",
+      "Chao Huang"
+    ],
+    "year": 2025,
+    "venue": "ACM SIGKDD Conference on Knowledge Discovery and Data Mining (KDD)",
+    "abbr": "KDD",
+    "type": "conference",
+    "topic": "traffic",
+    "alias": "STEVE：未观测因素与预测鲁棒性",
+    "pdf": "Seeing the Unseen： Learning Basis Confounder Representations for Robust Traffic Prediction.pdf",
+    "ccfA": true,
+    "file": "2705db7e080c3d6e.pdf"
+  },
+  {
+    "title": "Full Bayesian Significance Testing for Neural Networks in Traffic Forecasting",
+    "url": "https://www.ijcai.org/proceedings/2024/245",
+    "authors": [
+      "Zehua Liu",
+      "Jingyuan Wang",
+      "Zimeng Li",
+      "Yue He"
+    ],
+    "year": 2024,
+    "venue": "International Joint Conference on Artificial Intelligence (IJCAI)",
+    "abbr": "IJCAI",
+    "type": "conference",
+    "topic": "traffic",
+    "alias": "ST-nFBST：交通预测中的特征显著性",
+    "pdf": "Full Bayesian Significance Testing for Neural Networks in Traffic Forecasting.pdf",
+    "file": "f3f466592584af9b.pdf"
+  },
+  {
+    "title": "Traffic Flow Prediction Based on Spatiotemporal Potential Energy Fields",
+    "url": "https://doi.org/10.1109/TKDE.2022.3221183",
+    "authors": [
+      "Jingyuan Wang",
+      "Jiahao Ji",
+      "Zhe Jiang",
+      "Leilei Sun"
+    ],
+    "year": 2023,
+    "venue": "IEEE Transactions on Knowledge and Data Engineering (TKDE), 35(9), 9073–9087",
+    "abbr": "TKDE",
+    "type": "journal",
+    "topic": "traffic",
+    "alias": "ST-PEF+：时空势能场",
+    "pdf": "Traffic Flow Prediction Based on Spatiotemporal Potential Energy Fields.pdf",
+    "ccfA": true,
+    "file": "ac5004c9e8f7ed02.pdf"
+  },
+  {
+    "title": "STDEN: Towards Physics-Guided Neural Networks for Traffic Flow Prediction",
+    "url": "https://doi.org/10.1609/aaai.v36i4.20322",
+    "authors": [
+      "Jiahao Ji",
+      "Jingyuan Wang",
+      "Zhe Jiang",
+      "Jiawei Jiang",
+      "Hu Zhang"
+    ],
+    "year": 2022,
+    "venue": "AAAI Conference on Artificial Intelligence (AAAI)",
+    "abbr": "AAAI",
+    "type": "conference",
+    "topic": "traffic",
+    "alias": "STDEN：物理引导的交通动力学",
+    "pdf": "STDEN： Towards Physics-Guided Neural Networks for Traffic Flow Prediction.pdf",
+    "ccfA": true,
+    "file": "feacf64b7ae0f72b.pdf"
+  },
+  {
+    "title": "Interpretable Spatiotemporal Deep Learning Model for Traffic Flow Prediction Based on Potential Energy Fields",
+    "url": "https://doi.org/10.1109/ICDM50108.2020.00128",
+    "authors": [
+      "Jiahao Ji",
+      "Jingyuan Wang",
+      "Zhe Jiang",
+      "Jingtian Ma",
+      "Hu Zhang"
+    ],
+    "year": 2020,
+    "venue": "IEEE International Conference on Data Mining (ICDM)",
+    "abbr": "ICDM",
+    "type": "conference",
+    "topic": "traffic",
+    "alias": "早期势能场交通预测",
+    "pdf": "Interpretable Spatiotemporal Deep Learning Model for Traffic Flow Prediction Based on Potential Energy Fields.pdf",
+    "file": "7fa53ad710ae8d07.pdf"
+  },
+  {
+    "title": "Traffic Speed Prediction and Congestion Source Exploration: A Deep Learning Method",
+    "url": "https://doi.org/10.1109/ICDM.2016.0061",
+    "authors": [
+      "Jingyuan Wang",
+      "Qian Gu",
+      "Junjie Wu",
+      "Guannan Liu",
+      "Zhang Xiong"
+    ],
+    "year": 2016,
+    "venue": "IEEE International Conference on Data Mining (ICDM)",
+    "abbr": "ICDM",
+    "type": "conference",
+    "topic": "traffic",
+    "alias": "车速预测与拥堵源识别",
+    "pdf": "Traffic Speed Prediction and Congestion Source Exploration： A Deep Learning Method.pdf",
+    "file": "d3ea4d8570f16cfe.pdf"
+  },
+  {
+    "title": "Seeking Commonality, Preserving Specificity: A Spectral-Aware Hierarchical Framework for Cross-City Road Representation Learning",
+    "url": "https://proceedings.mlr.press/v306/ma26aj.html",
+    "authors": [
+      "Jingtian Ma",
+      "Jingyuan Wang",
+      "Leong Hou U"
+    ],
+    "year": 2026,
+    "venue": "International Conference on Machine Learning (ICML)",
+    "abbr": "ICML",
+    "type": "conference",
+    "topic": "map",
+    "alias": "CoSpec：跨城市路网表示",
+    "pdf": "Seeking Commonality, Preserving Specificity： A Spectral-Aware Hierarchical Framework for Cross-City Road Representation Learning.pdf",
+    "ccfA": true,
+    "file": "c60a8cc8521b2175.pdf"
+  },
+  {
+    "title": "Hierarchical Frequency-Decomposition Graph Neural Networks for Road Network Representation Learning",
+    "url": "https://ojs.aaai.org/index.php/AAAI/article/view/38579",
+    "authors": [
+      "Jingtian Ma",
+      "Jingyuan Wang",
+      "Leong Hou U"
+    ],
+    "year": 2026,
+    "venue": "AAAI Conference on Artificial Intelligence (AAAI)",
+    "abbr": "AAAI",
+    "type": "conference",
+    "topic": "map",
+    "alias": "HiFiNet：分层频率分解",
+    "pdf": "Hierarchical Frequency-Decomposition Graph Neural Networks for Road Network Representation Learning.pdf",
+    "ccfA": true,
+    "file": "1aae22bb7b1323a1.pdf"
+  },
+  {
+    "title": "HygMap: Representing All Types of Map Entities via Heterogeneous Hypergraph",
+    "url": "https://www.ijcai.org/proceedings/2025/1049",
+    "authors": [
+      "Yifan Yang",
+      "Jingyuan Wang",
+      "Xie Yu",
+      "Yibang Tang"
+    ],
+    "year": 2025,
+    "venue": "International Joint Conference on Artificial Intelligence (IJCAI)",
+    "abbr": "IJCAI",
+    "type": "conference",
+    "topic": "map",
+    "alias": "HygMap：多类型地图实体",
+    "pdf": "HygMap： Representing All Types of Map Entities via Heterogeneous Hypergraph.pdf",
+    "file": "a21a4bd3cdd1461c.pdf"
+  },
+  {
+    "title": "POI-Enhancer: An LLM-based Semantic Enhancement Framework for POI Representation Learning",
+    "url": "https://ojs.aaai.org/index.php/AAAI/article/view/33252",
+    "authors": [
+      "Jiawei Cheng",
+      "Jingyuan Wang",
+      "Yichuan Zhang",
+      "Jiahao Ji",
+      "Yuanshao Zhu",
+      "Zhibo Zhang",
+      "Xiangyu Zhao"
+    ],
+    "year": 2025,
+    "venue": "AAAI Conference on Artificial Intelligence (AAAI)",
+    "abbr": "AAAI",
+    "type": "conference",
+    "topic": "map",
+    "alias": "POI-Enhancer：兴趣点语义增强",
+    "pdf": "POI-Enhancer： An LLM-based Semantic Enhancement Framework for POI Representation Learning.pdf",
+    "ccfA": true,
+    "file": "6cb3f96388283875.pdf"
+  },
+  {
+    "title": "Learning Effective Road Network Representation with Hierarchical Graph Neural Networks",
+    "url": "https://doi.org/10.1145/3394486.3403043",
+    "authors": [
+      "Ning Wu",
+      "Wayne Xin Zhao",
+      "Jingyuan Wang",
+      "Dayan Pan"
+    ],
+    "year": 2020,
+    "venue": "ACM SIGKDD Conference on Knowledge Discovery and Data Mining (KDD)",
+    "abbr": "KDD",
+    "type": "conference",
+    "topic": "map",
+    "alias": "HRNR：分层路网表示",
+    "pdf": "Learning Effective Road Network Representation with Hierarchical Graph Neural Networks.pdf",
+    "ccfA": true,
+    "file": "c1f82ce86f48e214.pdf"
+  },
+  {
+    "title": "Learning to Effectively Estimate the Travel Time for Fastest Route Recommendation",
+    "url": "https://doi.org/10.1145/3357384.3357907",
+    "authors": [
+      "Ning Wu",
+      "Jingyuan Wang",
+      "Wayne Xin Zhao",
+      "Yang Jin"
+    ],
+    "year": 2019,
+    "venue": "ACM International Conference on Information and Knowledge Management (CIKM)",
+    "abbr": "CIKM",
+    "type": "conference",
+    "topic": "route",
+    "alias": "最快路径中的时间估计",
+    "pdf": "Learning to Effectively Estimate the Travel Time for Fastest Route Recommendation.pdf",
+    "file": "5aa1f48131cf9967.pdf"
+  },
+  {
+    "title": "Empowering A* Search Algorithms with Neural Networks for Personalized Route Recommendation",
+    "url": "https://doi.org/10.1145/3292500.3330824",
+    "authors": [
+      "Jingyuan Wang",
+      "Ning Wu",
+      "Wayne Xin Zhao",
+      "Fanzhang Peng",
+      "Xin Lin"
+    ],
+    "year": 2019,
+    "venue": "ACM SIGKDD Conference on Knowledge Discovery and Data Mining (KDD)",
+    "abbr": "KDD",
+    "type": "conference",
+    "topic": "route",
+    "alias": "个性化路径搜索",
+    "pdf": "Empowering A＊ Search Algorithms with Neural Networks for Personalized Route Recommendation.pdf",
+    "ccfA": true,
+    "file": "a4dc30529e4d6764.pdf"
+  },
+  {
+    "title": "Personalized Route Recommendation with Neural Network Enhanced A* Search Algorithm",
+    "url": "https://doi.org/10.1109/TKDE.2021.3068479",
+    "authors": [
+      "Jingyuan Wang",
+      "Ning Wu",
+      "Wayne Xin Zhao"
+    ],
+    "year": 2022,
+    "venue": "IEEE Transactions on Knowledge and Data Engineering (TKDE), 34(12), 5910–5924",
+    "abbr": "TKDE",
+    "type": "journal",
+    "topic": "route",
+    "alias": "神经网络增强的 A* 搜索",
+    "pdf": "Personalized Route Recommendation with Neural Network Enhanced A＊ Search Algorithm.pdf",
+    "ccfA": true,
+    "file": "4265c7ff78f88817.pdf"
+  },
+  {
+    "title": "MEVAR: Mobility-Enhanced Vehicle Trajectory Reconstruction from Camera Sensing Networks",
+    "url": "https://ieeexplore.ieee.org/document/11465032/",
+    "authors": [
+      "Jingtian Ma",
+      "Jingyuan Wang"
+    ],
+    "year": 2026,
+    "venue": "IEEE International Conference on Acoustics, Speech and Signal Processing (ICASSP)",
+    "abbr": "ICASSP",
+    "type": "conference",
+    "topic": "trajectory",
+    "alias": "MEVAR：摄像头轨迹重建",
+    "pdf": "MEVAR： Mobility-Enhanced Vehicle Trajectory Reconstruction from Camera Sensing Networks.pdf",
+    "file": "97f777b0e273c3e2.pdf"
+  },
+  {
+    "title": "ProDiff: Prototype-Guided Diffusion for Minimal Information Trajectory Imputation",
+    "url": "https://proceedings.mlr.press/v267/bu25d.html",
+    "authors": [
+      "Tianci Bu",
+      "Le Zhou",
+      "Wenchuan Yang",
+      "Jianhong Mou",
+      "Kang Yang",
+      "Suoyi Tan",
+      "Feng Yao",
+      "Jingyuan Wang",
+      "Xin Lu"
+    ],
+    "year": 2025,
+    "venue": "International Conference on Machine Learning (ICML)",
+    "abbr": "ICML",
+    "type": "conference",
+    "topic": "trajectory",
+    "alias": "ProDiff：仅凭端点补全轨迹",
+    "pdf": "ProDiff： Prototype-Guided Diffusion for Minimal Information Trajectory Imputation.pdf",
+    "ccfA": true,
+    "file": "c65fb7f4350b341f.pdf"
+  },
+  {
+    "title": "Deep Trajectory Recovery with Fine-Grained Calibration Using Kalman Filter",
+    "url": "https://doi.org/10.1109/TKDE.2019.2940950",
+    "authors": [
+      "Jingyuan Wang",
+      "Ning Wu",
+      "Xinxi Lu",
+      "Wayne Xin Zhao",
+      "Kai Feng"
+    ],
+    "year": 2021,
+    "venue": "IEEE Transactions on Knowledge and Data Engineering (TKDE), 33(3), 921–934",
+    "abbr": "TKDE",
+    "type": "journal",
+    "topic": "trajectory",
+    "alias": "深度轨迹恢复与卡尔曼校正",
+    "pdf": "Deep Trajectory Recovery with Fine-Grained Calibration Using Kalman Filter.pdf",
+    "ccfA": true,
+    "file": "c78e289c4eed84e5.pdf"
+  },
+  {
+    "title": "GTG: Generalizable Trajectory Generation Model for Urban Mobility",
+    "url": "https://ojs.aaai.org/index.php/AAAI/article/view/32067",
+    "authors": [
+      "Jingyuan Wang",
+      "Yujing Lin",
+      "Yudong Li"
+    ],
+    "year": 2025,
+    "venue": "AAAI Conference on Artificial Intelligence (AAAI)",
+    "abbr": "AAAI",
+    "type": "conference",
+    "topic": "trajectory",
+    "alias": "GTG：跨城轨迹生成",
+    "pdf": "GTG： Generalizable Trajectory Generation Model for Urban Mobility.pdf",
+    "ccfA": true,
+    "file": "769c53d3263ff63a.pdf"
+  },
+  {
+    "title": "Continuous Trajectory Generation Based on Two-Stage GAN",
+    "url": "https://ojs.aaai.org/index.php/AAAI/article/view/25557",
+    "authors": [
+      "Wenjun Jiang",
+      "Wayne Xin Zhao",
+      "Jingyuan Wang",
+      "Jiawei Jiang"
+    ],
+    "year": 2023,
+    "venue": "AAAI Conference on Artificial Intelligence (AAAI)",
+    "abbr": "AAAI",
+    "type": "conference",
+    "topic": "trajectory",
+    "alias": "TS-TrajGen：连续轨迹生成",
+    "pdf": "Continuous Trajectory Generation Based on Two-Stage GAN.pdf",
+    "ccfA": true,
+    "file": "a12fc6c8c801afaa.pdf"
+  },
+  {
+    "title": "TransiChain-Gen: Adaptive and Constraint-Aware Differential Privacy for Public Transit Trajectories",
+    "url": "https://doi.org/10.1109/TITS.2026.3759537",
+    "authors": [
+      "Xiaoying Liu",
+      "Juanjuan Zhao",
+      "Xitong Gao",
+      "Kejiang Ye",
+      "Jingyuan Wang",
+      "Chengzhong Xu"
+    ],
+    "year": 2026,
+    "venue": "IEEE Transactions on Intelligent Transportation Systems (T-ITS)",
+    "abbr": "T-ITS",
+    "type": "journal",
+    "topic": "trajectory",
+    "alias": "TransiChain-Gen：公共交通轨迹隐私",
+    "pdf": "TransiChain-Gen： Adaptive and Constraint-Aware Differential Privacy for Public Transit Trajectories.pdf",
+    "file": "0c89a356b07e0ff6.pdf"
+  },
+  {
+    "title": "Traj-MergeGAN: A Trajectory Privacy Preservation Model Based on Generative Adversarial Network",
+    "url": "https://doi.org/10.1007/978-981-97-5498-4_28",
+    "authors": [
+      "Lida Guo",
+      "Zimeng Li",
+      "Jingyuan Wang"
+    ],
+    "year": 2024,
+    "venue": "International Conference on Knowledge Science, Engineering and Management (KSEM)",
+    "abbr": "KSEM",
+    "type": "conference",
+    "topic": "trajectory",
+    "alias": "Traj-MergeGAN：轨迹隐私保护",
+    "pdf": "Traj-MergeGAN A Trajectory Privacy Preservation Model Based on Generative Adversarial Network.pdf",
+    "file": "ca57d0cbc5e227c8.pdf"
+  },
+  {
+    "title": "Cross City Traffic Flow Generation via Retrieval Augmented Diffusion Model",
+    "url": "https://proceedings.neurips.cc/paper_files/paper/2025/hash/654f8bf54c8ad618dcca6cd43dd0830f-Abstract-Conference.html",
+    "authors": [
+      "Yudong Li",
+      "Jingyuan Wang",
+      "Xie Yu",
+      "Peiyu Wang",
+      "Qian Huang"
+    ],
+    "year": 2025,
+    "venue": "Conference on Neural Information Processing Systems (NeurIPS)",
+    "abbr": "NeurIPS",
+    "type": "conference",
+    "topic": "urban",
+    "alias": "检索增强的跨城流量生成",
+    "pdf": "Cross City Traffic Flow Generation via Retrieval Augmented Diffusion Model.pdf",
+    "ccfA": true,
+    "file": "707b10758355690c.pdf"
+  },
+  {
+    "title": "Understanding Urban Dynamics via Context-Aware Tensor Factorization with Neighboring Regularization",
+    "url": "https://doi.org/10.1109/TKDE.2019.2915231",
+    "authors": [
+      "Jingyuan Wang",
+      "Junjie Wu",
+      "Ze Wang",
+      "Fei Gao",
+      "Zhang Xiong"
+    ],
+    "year": 2020,
+    "venue": "IEEE Transactions on Knowledge and Data Engineering (TKDE), 32(11), 2269–2283",
+    "abbr": "TKDE",
+    "type": "journal",
+    "topic": "urban",
+    "alias": "城市节律与空间社区",
+    "pdf": "Understanding Urban Dynamics via Context-Aware Tensor Factorization with Neighboring Regularization.pdf",
+    "ccfA": true,
+    "file": "1dc33dd81325404a.pdf"
+  },
+  {
+    "title": "Discovering Urban Spatio-temporal Structure from Time-Evolving Traffic Networks",
+    "url": "https://doi.org/10.1007/978-3-319-11116-2_9",
+    "authors": [
+      "Jingyuan Wang",
+      "Fei Gao",
+      "Peng Cui",
+      "Chao Li",
+      "Zhang Xiong"
+    ],
+    "year": 2014,
+    "venue": "Asia-Pacific Web Conference (APWeb)",
+    "abbr": "APWeb",
+    "type": "conference",
+    "topic": "urban",
+    "alias": "从动态交通网络发现城市结构",
+    "pdf": "Discovering Urban Spatio-temporal Structure from Time-Evolving Traffic Networks.pdf",
+    "file": "56322745efb1ebee.pdf"
+  },
+  {
+    "title": "CityOmni: A Multimodal Spatiotemporal Model for Unified Urban Spatiotemporal Analysis",
+    "url": "https://bigscity.ai/publications/#paper-db-fbcbcfcae693",
+    "authors": [
+      "Xie Yu",
+      "Jingyuan Wang",
+      "Hongkang Su",
+      "Yifan Yang",
+      "Jiawei Cheng",
+      "Qian Huang"
+    ],
+    "year": 2027,
+    "venue": "ACM SIGKDD Conference on Knowledge Discovery and Data Mining (KDD)",
+    "abbr": "KDD",
+    "type": "conference",
+    "topic": "urban",
+    "alias": "CityOmni",
+    "ccfA": true
+  }
+]

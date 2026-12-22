@@ -34,7 +34,7 @@ const METRIC_LABELS = {
 
 const byId = id => document.getElementById(id);
 let formatNumber, formatDate, formatSnapshotDate;
-const PAGES = ["home", "results", "leaderboard", "models", "datasets", "pipeline"];
+const PAGES = ["home", "results", "leaderboard", "models", "datasets", "papers", "pipeline"];
 let originalCatalog, catalog, taskMap, datasetMap, currentPage;
 
 function icon(name) {
@@ -120,11 +120,12 @@ function show(focus = false) {
   if (currentPage === "leaderboard" || currentPage === "results") showBenchmark();
   if (currentPage === "models") showModels();
   if (currentPage === "datasets") renderDatasets();
+  if (currentPage === "papers") showPapers();
   if (currentPage === "pipeline") showPublishedHistory();
   else byId("published-history-dialog").close();
   if (focus) {
     byId(currentPage + "-title").focus({ preventScroll: true });
-    if (currentPage !== oldPage) window.scrollTo(0, 0);
+    if (currentPage !== oldPage || currentPage === "papers") window.scrollTo(0, 0);
   }
 }
 

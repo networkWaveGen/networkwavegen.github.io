@@ -2,6 +2,15 @@
 
 let benchmarkArchive;
 let benchmarkRequest;
+
+function loadBenchmarks() {
+  if (benchmarkArchive) return Promise.resolve(benchmarkArchive);
+  benchmarkRequest ||= json("./static/benchmarks.json")
+    .then(data => (benchmarkArchive = data))
+    .finally(() => { benchmarkRequest = undefined; });
+  return benchmarkRequest;
+}
+
 const BENCHMARK_VIEWS = { results: "benchmark", leaderboard: "ranking" };
 const RANKING_DIRECTIONS = {
   mae: 1, rmse: 1, mape: 1, masked_mae: 1, masked_rmse: 1, masked_mape: 1,
@@ -199,8 +208,7 @@ async function showBenchmark(retryEvent) {
   content.replaceChildren(loading);
   announce(t(message));
   try {
-    benchmarkRequest ||= json("./static/benchmarks.json").finally(() => { benchmarkRequest = undefined; });
-    benchmarkArchive = await benchmarkRequest;
+    await loadBenchmarks();
     if (route().page === state.page) {
       announce(renderBenchmark(route()) || "");
       if (restoreFocus && !byId(prefix + "-task").disabled) byId(prefix + "-task").focus();
