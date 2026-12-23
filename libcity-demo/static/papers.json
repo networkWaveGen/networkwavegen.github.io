@@ -16,6 +16,13 @@
     "topic": "platform",
     "alias": "LibCity 初版",
     "pdf": "LibCity： An Open Library for Traffic Prediction.pdf",
+    "reference": {
+      "bibtex": "@inproceedings{wang2021libcity,\n  author    = {Wang, Jingyuan and Jiang, Jiawei and Jiang, Wenjun and Li, Chao and Zhao, Wayne Xin},\n  title     = {{LibCity}: An Open Library for Traffic Prediction},\n  booktitle = {Proceedings of the 29th International Conference on Advances in Geographic Information Systems},\n  series    = {SIGSPATIAL '21},\n  year      = {2021},\n  pages     = {145--148},\n  publisher = {Association for Computing Machinery},\n  doi       = {10.1145/3474717.3483923},\n  url       = {https://doi.org/10.1145/3474717.3483923}\n}",
+      "zh": "LibCity 构建了统一、可扩展的交通预测算法库，通过标准化的数据格式、模型接口与评测流程，为城市时空预测模型的开发、复现与公平比较提供支持。",
+      "en": "LibCity provides a unified, extensible library for traffic prediction. Standardized data formats, model interfaces and evaluation procedures help researchers develop, reproduce and fairly compare urban spatiotemporal prediction models.",
+      "abbr": "SIGSPATIAL",
+      "code": "https://github.com/LibCity/Bigscity-LibCity"
+    },
     "file": "4481aab83bfefffa.pdf"
   },
   {
@@ -72,6 +79,13 @@
     "alias": "AgentCity：持续更新交通预测基准",
     "pdf": "AgentCity： An AI-Maintained Continuous Benchmark for Traffic Prediction.pdf",
     "ccfA": true,
+    "reference": {
+      "bibtex": "@inproceedings{pan2026agentcity,\n  author    = {Pan, Dayan and Su, Hongkang and Wang, Jingyuan and Yu, Xie},\n  title     = {{AgentCity}: An {AI}-Maintained Continuous Benchmark for Traffic Prediction},\n  booktitle = {Proceedings of the 32nd ACM SIGKDD Conference on Knowledge Discovery and Data Mining V.2},\n  year      = {2026},\n  pages     = {9625--9636},\n  publisher = {Association for Computing Machinery},\n  doi       = {10.1145/3770855.3817547},\n  url       = {https://doi.org/10.1145/3770855.3817547}\n}",
+      "zh": "AgentCity 提出了由大语言模型智能体驱动的持续评测框架，通过自动化论文检索、模型迁移、超参数优化与性能评测，实现交通预测基准的持续更新与维护。",
+      "en": "AgentCity uses large language model agents to keep traffic prediction benchmarks up to date by automating paper retrieval, model migration, hyperparameter optimization and performance evaluation.",
+      "abbr": "KDD",
+      "code": "https://github.com/BIGSCITY/AgentCity/tree/agentcity-modernization"
+    },
     "file": "7d6647eed41cf05a.pdf"
   },
   {
@@ -91,6 +105,13 @@
     "alias": "VecCity：地图实体表示学习库",
     "pdf": "VecCity： A Taxonomy-guided Library for Map Entity Representation Learning.pdf",
     "ccfA": true,
+    "reference": {
+      "bibtex": "@article{zhang2025veccity,\n  author  = {Zhang, Wentao and Wang, Jingyuan and Yang, Yifan and U, Leong Hou},\n  title   = {{VecCity}: A Taxonomy-guided Library for Map Entity Representation Learning},\n  journal = {Proceedings of the VLDB Endowment},\n  year    = {2025},\n  volume  = {18},\n  number  = {8},\n  pages   = {2575--2588},\n  doi     = {10.14778/3742728.3742749},\n  url     = {https://doi.org/10.14778/3742728.3742749}\n}",
+      "zh": "VecCity 构建了面向地图实体表示学习的统一算法库，围绕编码器、预训练任务与下游任务建立分类体系，支持兴趣点、道路和地块等多类地图实体的表示学习与评测。",
+      "en": "VecCity provides a unified library for learning and evaluating representations of map entities such as points of interest, roads and land parcels. It classifies methods by encoder, pretraining task and downstream task.",
+      "abbr": "VLDB",
+      "code": "https://github.com/BIGSCITY/VecCity"
+    },
     "file": "448ec72b70ee8135.pdf"
   },
   {

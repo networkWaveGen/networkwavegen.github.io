@@ -1,30 +1,48 @@
 "use strict";
 
 const showPapers = (() => {
-  const labels = {
-    year: ["按年份", "By year"], topic: ["按主题", "By topic"], type: ["按发表类别", "By publication"],
-    platform: ["平台与评测", "Platforms & benchmarks"], traffic: ["交通预测", "Traffic forecasting"],
-    map: ["地图实体表示", "Map representation"], route: ["出行时间与路径", "Travel time & routing"],
-    trajectory: ["轨迹建模", "Trajectory modeling"], urban: ["城市时空分析", "Urban analytics"],
-    conference: ["会议", "Conference"], journal: ["期刊", "Journal"], preprint: ["预印本", "Preprint"]
-  };
-  const modes = ["year", "topic", "type"];
-  const getMode = params => modes.includes(params.get("by")) ? params.get("by") : "year";
   const text = (zh, en) => document.documentElement.lang === "en" ? en : zh;
-  const label = key => Object.hasOwn(labels, key) ? text(...labels[key]) : key;
-  const search = document.getElementById("pub-search");
-  const list = document.getElementById("pub-list");
-  const controls = document.getElementById("pub-controls");
-  let papers, loading;
+  let references, loading;
+
+  function citation(paper) {
+    const box = el("details", "pub-citation ui-disclosure");
+    const summary = el("summary");
+    summary.append(icon("chevron"), "BibTeX");
+    const panel = el("div", "pub-panel");
+    const code = el("pre", "", paper.reference.bibtex);
+    code.translate = false;
+    const copy = el("button", "pub-copy ui-press", text("复制 BibTeX", "Copy BibTeX"));
+    copy.type = "button";
+    const feedback = el("span", "pub-feedback");
+    feedback.setAttribute("role", "status");
+    const toolbar = el("div", "pub-toolbar");
+    toolbar.append(copy, feedback);
+    copy.onclick = async () => {
+      try {
+        await navigator.clipboard.writeText(paper.reference.bibtex);
+        feedback.textContent = text("已复制", "Copied");
+      } catch {
+        const range = document.createRange();
+        range.selectNodeContents(code);
+        const selection = window.getSelection();
+        selection.removeAllRanges();
+        selection.addRange(range);
+        feedback.textContent = text("已选中引用，请手动复制。", "Citation selected. Copy it manually.");
+      }
+    };
+    box.ontoggle = () => { feedback.textContent = ""; };
+    panel.append(toolbar, code);
+    box.append(summary, panel);
+    return box;
+  }
 
   function paperRow(paper) {
     const row = el("article", "pub-row");
     const meta = el("div", "pub-meta");
-    const badge = el("span", "pub-venue", paper.abbr + " " + paper.year);
-    meta.append(badge);
+    meta.append(el("span", "pub-venue", paper.reference.abbr + " " + paper.year));
     if (paper.ccfA) meta.append(el("span", "pub-rank", "CCF-A"));
 
-    const copy = el("div", "pub-copy");
+    const body = el("div", "pub-body");
     const heading = el("h2");
     const title = el("a", "pub-link", paper.title);
     title.href = paper.url;
@@ -35,125 +53,44 @@ const showPapers = (() => {
     heading.append(title);
 
     const authors = el("p", "pub-authors", paper.authors.join(", "));
-    const details = el("div", "pub-details");
+    const basis = el("p", "pub-basis", text(paper.reference.zh, paper.reference.en));
+    const actions = el("div", "pub-actions");
     if (paper.pdf) {
       const pdf = el("a", "pub-pdf ui-press");
       pdf.href = "./static/papers/" + paper.file;
       pdf.download = paper.pdf;
-      pdf.title = text("下载 PDF", "Download PDF");
-      pdf.setAttribute("aria-label", pdf.title + ": " + paper.title);
+      pdf.setAttribute("aria-label", text("下载 PDF：", "Download PDF: ") + paper.title);
       pdf.append(icon("download"), "PDF");
-      details.append(pdf);
-    } else {
-      const missing = el("span", "pub-no-pdf");
-      missing.title = text("PDF 暂缺", "PDF unavailable");
-      missing.setAttribute("role", "img");
-      missing.setAttribute("aria-label", missing.title);
-      missing.append(icon("download"), "PDF");
-      details.append(missing);
+      actions.append(pdf);
     }
-    details.append(el("span", "pub-type", label(paper.type)), el("span", "pub-topic", label(paper.topic)));
-    copy.append(heading, authors, details);
-    row.append(meta, copy);
+    const repo = el("a", "pub-code ui-press");
+    repo.href = paper.reference.code;
+    repo.target = "_blank";
+    repo.rel = "noopener noreferrer";
+    repo.setAttribute("aria-label", text("代码仓库：", "Code repository: ") + paper.title);
+    repo.append(icon("code"), "Code");
+    actions.append(repo, citation(paper));
+    body.append(heading, authors, basis, actions);
+    row.append(meta, body);
     return row;
   }
 
-  function results() {
-    const params = new URLSearchParams(location.search);
-    const mode = getMode(params);
-    const filter = params.get("filter");
-    const author = params.get("author");
-    const terms = search.value.trim().toLowerCase().split(/\s+/);
-    const matches = papers.filter(paper => {
-      if (filter && String(paper[mode]) !== filter) return false;
-      if (author && !paper.authors.includes(author)) return false;
-      const haystack = [paper.title, paper.alias, paper.year, paper.abbr, paper.venue, paper.ccfA ? "CCF-A" : "", ...paper.authors,
-        ...labels[paper.topic], ...labels[paper.type]].join(" ").toLowerCase();
-      return terms.every(term => haystack.includes(term));
-    });
-    byId("pub-count").textContent = text(matches.length + " 篇", matches.length + (matches.length === 1 ? " paper" : " papers"));
-    if (matches.length) list.replaceChildren(...matches.map(paperRow));
-    else {
-      const box = el("div", "blank");
-      const reset = el("button", "button secondary ui-press", text("清除筛选", "Clear filters"));
-      reset.type = "button";
-      reset.onclick = () => {
-        history.replaceState(null, "", "?view=papers");
-        render();
-        search.focus();
-      };
-      box.append(el("p", "", text("没有匹配的论文。", "No matching papers.")), reset);
-      list.replaceChildren(box);
-    }
-  }
-
-  function update(changes) {
-    const params = new URLSearchParams(location.search);
-    for (const [key, value] of Object.entries(changes)) {
-      if (value) params.set(key, value);
-      else params.delete(key);
-    }
-    history.replaceState(null, "", "?" + params);
-  }
-
-  function choices(group, keys, selected, change) {
-    const container = byId(group);
-    const buttons = keys.map(key => {
-      const btn = el("button", "ui-press", key ? label(key) : text("全部", "All"));
-      btn.type = "button";
-      btn.setAttribute("aria-pressed", String(key === selected));
-      btn.onclick = () => {
-        if (key === selected) return;
-        change(key);
-        render();
-        container.children[keys.indexOf(key)].focus({preventScroll: true});
-      };
-      return btn;
-    });
-    container.replaceChildren(...buttons);
-  }
-
-  function render() {
-    const params = new URLSearchParams(location.search);
-    const mode = getMode(params);
-    const author = params.get("author");
-    const clear = byId("pub-author");
-    clear.hidden = !author;
-    clear.textContent = author ? author + " ×" : "";
-    clear.setAttribute("aria-label", text("取消作者筛选", "Remove author filter") + ": " + (author || ""));
-    clear.onclick = () => {
-      update({author: null});
-      render();
-      search.focus();
-    };
-    search.value = params.get("q") || "";
-    search.placeholder = text("搜索题名、作者或会议期刊", "Search titles, authors or venues");
-    search.setAttribute("aria-label", search.placeholder);
-    const values = [...new Set(papers.map(paper => String(paper[mode])))];
-    choices("pub-modes", modes, mode, by => update({by, filter: null}));
-    choices("pub-filters", ["", ...values], params.get("filter") || "", filter => update({filter}));
-    controls.hidden = false;
-    results();
-  }
-
-  search.addEventListener("input", () => {
-    update({q: search.value});
-    results();
-  });
-
   return async function showPapers() {
-    if (papers) return render();
-    list.replaceChildren(skeleton(text("正在加载论文…", "Loading papers…")));
-    if (loading) return;
-    loading = true;
-    try {
-      papers = (await json("./static/papers.json")).sort((a, b) => b.year - a.year);
-    } catch {
-      list.replaceChildren(failure(text("无法加载论文列表。", "Could not load papers."), showPapers));
-      return;
-    } finally {
-      loading = false;
+    const list = byId("pub-list");
+    if (!references) {
+      list.replaceChildren(skeleton(text("正在加载论文…", "Loading papers…")));
+      if (loading) return;
+      loading = true;
+      try {
+        const papers = await json("./static/papers.json?v=foundations3");
+        references = papers.filter(paper => paper.reference).sort((a, b) => a.year - b.year);
+      } catch {
+        list.replaceChildren(failure(text("无法加载论文列表。", "Could not load papers."), showPapers));
+        return;
+      } finally {
+        loading = false;
+      }
     }
-    if (currentPage === "papers") render();
+    list.replaceChildren(...references.map(paperRow));
   };
 })();

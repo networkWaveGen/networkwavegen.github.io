@@ -11,14 +11,14 @@
   <link rel="stylesheet" href="./static/interaction-kit.css?v=1222">
   <link rel="stylesheet" href="./static/styles.css?v=1222">
   <link rel="stylesheet" href="./static/datasets.css?v=1222">
-  <link rel="stylesheet" href="./static/papers.css?v=1222">
+  <link rel="stylesheet" href="./static/papers.css?v=foundations3">
   <script src="./static/interaction-kit.js?v=1222" defer></script>
-  <script src="./static/i18n.js?v=12221108" defer></script>
+  <script src="./static/i18n.js?v=foundations3" defer></script>
   <script src="./static/history.js?v=1222" defer></script>
   <script src="./static/leaderboard.js?v=1222" defer></script>
   <script src="./static/models.js?v=1222" defer></script>
   <script src="./static/datasets.js?v=1222" defer></script>
-  <script src="./static/papers.js?v=1222" defer></script>
+  <script src="./static/papers.js?v=foundations3" defer></script>
   <script src="./static/app.js?v=1222" defer></script>
 </head>
 <body>
@@ -219,21 +219,8 @@
 
     <section id="papers" class="view inner-page" aria-labelledby="papers-title" hidden>
       <div class="section-heading">
-        <div class="pub-heading">
-          <h1 id="papers-title" tabindex="-1" data-copy="论文" data-copy-en="Papers">论文</h1>
-          <span id="pub-count" role="status"></span>
-        </div>
-        <div id="pub-modes" role="group" aria-labelledby="papers-title"></div>
-      </div>
-      <div id="pub-controls" hidden>
-        <div class="pub-selection">
-          <button id="pub-author" class="ui-press" type="button" hidden></button>
-          <div id="pub-filters" role="group" aria-labelledby="papers-title"></div>
-        </div>
-        <div class="field pub-search">
-          <span data-icon="search"></span>
-          <input id="pub-search" type="search" class="ui-dim" autocomplete="off">
-        </div>
+        <h1 id="papers-title" tabindex="-1" data-copy="论文" data-copy-en="Papers">论文</h1>
+        <p class="pub-intro" data-copy="本项目在 LibCity、VecCity 与 AgentCity 系列研究工作的基础上，面向城市时空智能，致力于构建集算法集成、统一评测与智能化持续更新于一体的开源平台。" data-copy-en="Building on LibCity, VecCity and AgentCity, we aim to create an open-source platform for urban spatiotemporal intelligence that integrates algorithms, evaluates them consistently and uses agents to keep the platform up to date.">本项目在 LibCity、VecCity 与 AgentCity 系列研究工作的基础上，面向城市时空智能，致力于构建集算法集成、统一评测与智能化持续更新于一体的开源平台。</p>
       </div>
       <div id="pub-list"></div>
     </section>

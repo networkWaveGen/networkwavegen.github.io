@@ -234,7 +234,7 @@ const EN = {
   "选择数据集": "Dataset",
   "AgentCity 首页": "AgentCity home",
   "A Project by BIGSCITY · BIGSCITY 官网": "A Project by BIGSCITY · BIGSCITY official website",
-  "基于智能体的城市时空算法库": "A research platform for urban forecasting",
+  "基于智能体的城市时空算法库": "An Agent-Based Library of Urban Spatiotemporal Algorithms",
   "从发现论文到验证模型，在统一实验协议下比较结果。": "From finding papers to testing models, compare results under a common protocol.",
   "开始探索": "Explore LibCity",
   "探索论文与模型": "Explore papers and models",
