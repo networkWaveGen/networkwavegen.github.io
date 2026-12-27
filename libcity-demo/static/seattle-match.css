@@ -1,0 +1,63 @@
+.sm-panel { align-content:start; }
+.sm-map { position:relative; isolation:isolate; overflow:hidden; aspect-ratio:16/9; border-radius:var(--control-r); background:#eeeae0; }
+.sm-map canvas { position:absolute; inset:0; width:100%; height:100%; display:block; }
+.sm-panel .sm-map canvas { touch-action:none; cursor:grab; }
+.sm-panel .sm-map canvas:active { cursor:grabbing; }
+.sm-mini .sm-map canvas { pointer-events:none; }
+.sm-panel .metr-tools { overflow:hidden; }
+.sm-scale,.sm-tip { position:absolute; pointer-events:none; white-space:nowrap; font:600 .75rem/1.5 system-ui,sans-serif; text-align:center; }
+.sm-scale { bottom:10px; left:14px; background:#fffcf1cf; border:solid #394e52; border-width:0 1px 2px; color:#233b40; }
+.sm-tip { border-radius:7px; padding:5px 10px; background:#192f39f2; color:#fff; }
+.sm-toolbar,.sm-controls,.sm-road,.sm-key,.sm-key span,.sm-summary { display:flex; align-items:center; flex-wrap:wrap; gap:var(--s2); }
+.sm-toolbar { justify-content:space-between; gap:var(--s1); }
+.sm-road { cursor:pointer; color:var(--muted); font-size:var(--label); }
+.sm-road input { accent-color:var(--action); width:16px; height:16px; margin:0; }
+.sm-panel .metr-choices .metr-btn,.sm-toolbar .metr-btn { padding-inline:var(--s2); min-height:2.25rem; }
+.sm-toolbar .metro-modes { border-radius:var(--control-r); background:var(--quiet); padding:3px; gap:2px; }
+.sm-toolbar .metr-btn[aria-pressed=true] { background:var(--sheet); color:var(--action-deep); box-shadow:0 1px 4px #1b292720; }
+.sm-controls .metr-btn { border:1px solid var(--line); }
+.sm-controls .metr-btn[aria-pressed=true] { background:var(--selected); border-color:var(--action); }
+.sm-panel .metr-select { height:2.35rem; }
+.sm-panel .metr-foot { gap:var(--s1); color:var(--muted); font-size:var(--caption); }
+.sm-guide { padding-top:var(--s3); border-top:1px solid var(--line); }
+.sm-key { display:grid; grid-template-columns:auto 1fr; gap:var(--s2) var(--s4); margin-bottom:var(--s2); }
+.sm-key span::before { content:""; width:11px;height:11px;border-radius:50%; background:#1769a9; }
+.sm-key .sm-ref::before { background:#cf5427; width:22px;height:4px;border-radius:4px; }
+.sm-key .sm-start::before { background:#158568; }
+.sm-key .sm-end::before { background:#b23532; }
+.sm-chart .sm-summary { color:var(--muted); font-size:var(--label); font-variant-numeric:tabular-nums; gap:var(--s2) var(--s4); }
+.sm-readout { color:var(--action-deep); }
+.sm-plot-wrap { position:relative; margin-top:var(--s4); }
+.sm-plot { display:block;width:100%;height:clamp(155px,17vw,212px); touch-action:none;cursor:crosshair; }
+.sm-cursor { pointer-events:none; position:absolute; top:10px;bottom:27px;width:1.5px;background:var(--action); }
+.sm-cursor::after { content:""; position:absolute; top:var(--offset); left:50%; transform:translate(-50%,-50%); width:11px;height:11px;border:2px solid var(--sheet);border-radius:50%;background:var(--action); }
+.sm-modal { width:min(97vw,max(48rem,calc((100dvh - 18rem)*1.77)),100rem); }
+@media(max-width:680px){
+  .sm-panel .metr-choices { width:100%; }
+  .sm-panel .metr-choices button { flex:auto; }
+  .sm-panel .metr-presets,.sm-toolbar { gap:var(--s2); }
+  .sm-controls { margin-left:auto; }
+  .sm-panel .metr-timeline { gap:var(--s2); }
+  .sm-panel .metr-play { min-width:3.5rem; padding-inline:var(--s2); }
+  .sm-panel .metr-select { padding-inline:var(--s1); }
+  .sm-panel .metr-ruler span:not(:first-child,:last-child) { display:none; }
+  .sm-chart .metr-head { display:grid; gap:var(--s2); }
+  .sm-chart .sm-summary { display:flex; gap:var(--s1) var(--s3);font-size:.78rem; }
+  .sm-chart .sm-summary > * { white-space:nowrap; }
+  .sm-chart .sm-readout { width:100%; }
+  /* Keep zoom controls off the southeast leg at phone widths. */
+  .sm-panel .sm-map { aspect-ratio:auto; padding-top:56.25%; background:transparent; }
+  .sm-panel .sm-map canvas { height:auto; aspect-ratio:16/9; border-radius:var(--control-r); }
+  .sm-map .metr-tools { position:relative; inset:auto; width:max-content; margin:6px 2px 2px auto; display:flex; border:1px solid var(--line); box-shadow:none; }
+  .sm-map .metr-tools .metr-btn:not(:last-child) { border-bottom:0; border-right:1px solid var(--line); }
+  .sm-map .sm-scale { bottom:12px; }
+  .sm-map .metr-tools .metr-btn { width:2rem; }
+  .sm-map .sm-tip { font-size:10px; }
+  .sm-toolbar .metro-modes { width:100%; }
+  .sm-toolbar .metro-modes button { flex:auto; }
+  .sm-toolbar .metr-btn,.sm-panel .metr-choices .metr-btn { padding-inline:5px; font-size:.8rem; }
+  .sm-scale { font-size:.6rem; left:7px; }
+  .sm-panel .metr-time { font-size:1.45rem; }
+  .sm-panel .metr-head .muted { font-size:.78rem; }
+}
+

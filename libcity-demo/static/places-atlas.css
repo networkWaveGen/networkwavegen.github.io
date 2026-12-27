@@ -1,0 +1,99 @@
+/* Check-ins & locations · Tokyo */
+.poi-panel,.poi-charts,.poi-mini {min-width:0;font-variant-numeric:tabular-nums}
+.viz-split:has(.poi-panel) .metr-info .viz-art {aspect-ratio:2;max-height:none}
+.poi-panel .metr-head {padding-bottom:var(--s2);border-bottom:1px solid var(--line)}
+.poi-panel .metr-btn:not(.metr-play),.poi-trend .metr-btn {padding-inline:10px}
+.poi-bar,.poi-filters,.poi-legend,.poi-stats,.poi-stats>div {display:flex;align-items:center;gap:var(--s2);flex-wrap:wrap}
+.poi-bar,.poi-stats {justify-content:space-between}
+.poi-filters select:last-child {width:8rem;text-overflow:ellipsis}
+.poi-panel .metr-select,.poi-charts .metr-select {font-size:var(--caption);max-width:100%}
+.poi-stats {background:var(--quiet);padding:var(--s3);border-radius:var(--control-r)}
+.poi-stats>div {align-items:baseline;gap:var(--s1)}
+.poi-stats>div span,.poi-guide,.poi-legend,.poi-charts .muted {font-size:var(--caption);color:var(--muted)}
+.poi-stats>div strong {font-size:var(--subhead)}
+.poi-guide {line-height:1.65;border-top:1px solid var(--line);padding-top:var(--s4)}
+.poi-guide strong {color:var(--ink);font-size:var(--label)}
+.poi-guide p {margin-block:var(--s1)}
+.poi-stage,.poi-mini {position:relative;overflow:hidden;border-radius:var(--control-r);background:#eae7df}
+.poi-map {width:100%;height:auto;display:block;touch-action:none;cursor:grab}
+.poi-map:active {cursor:grabbing}
+.poi-mini {align-self:end;margin-top:var(--s2)}
+.poi-mini .poi-map {pointer-events:none}
+.poi-mini .risk-credit {position:absolute;bottom:0;right:0;background:#fffdf7ea;color:#344348;font-size:9px;padding:2px 4px}
+.poi-stamp {position:absolute;bottom:20px;left:8px;font-weight:650;font-size:.8rem;background:#172d34ec;padding:6px 10px;border-radius:7px;color:#fff}
+.poi-tip:not([hidden]) {position:absolute;display:grid;gap:2px;background:#172d34f2;color:#fff;padding:8px 12px;max-width:80%;font-size:var(--caption);border-radius:8px;pointer-events:none}
+.poi-legend {gap:6px}
+.poi-gradient {display:block;width:8.5rem;height:11px;border-radius:4px;background:linear-gradient(90deg,#fae4b0,#f9b449,#e56320,#b32b26,#74182e)}
+.poi-family {font-size:var(--caption);color:var(--muted);padding:4px 5px;background:none;border:none;border-radius:4px;display:flex;align-items:center;gap:4px}
+.poi-family:before {content:"";display:inline-block;width:10px;height:10px;background:var(--tone);border-radius:50%}
+.poi-family:is(:hover,[aria-pressed=true]),.poi-rank:is(:hover,[aria-pressed=true]) {background:var(--quiet);color:var(--action-deep)}
+.poi-panel>.risk-credit {margin-top:0}
+.poi-modal.metr-modal {width:min(97vw,76rem)}
+.poi-charts,.poi-pair {display:grid;min-width:0;gap:var(--s5)}
+.poi-pair {grid-template-columns:minmax(0,1.4fr) minmax(0,1fr)}
+.poi-charts .sheet {display:grid;align-content:start;gap:var(--s3);min-width:0;grid-template-columns:minmax(0,1fr)}
+.poi-value {color:var(--action-deep)}
+.poi-plot {touch-action:pan-y;cursor:crosshair}
+.poi-charts svg {width:100%;height:auto;display:block;overflow:visible}
+.poi-charts svg text {fill:var(--muted);font-size:12px}
+.poi-plot svg text {font-size:11px}
+.poi-charts .poi-axis {font-weight:650;fill:var(--ink)}
+.poi-bars {display:grid;gap:6px}
+.poi-rank {display:grid;align-items:center;grid-template-columns:minmax(0,1fr) minmax(0,1.2fr) 58px;gap:8px;background:none;color:var(--ink);border:none;padding:5px 2px;font-size:var(--label);text-align:left}
+.poi-rank strong {text-align:right}
+.poi-rank span {overflow:hidden;text-overflow:ellipsis;white-space:nowrap}
+.poi-rank div,.poi-rank i {display:block;border-radius:4px;height:9px;background:var(--quiet)}
+.poi-link {opacity:.46;cursor:pointer}
+.poi-ribbons svg:has(.poi-link:hover) .poi-link:not(:hover) {opacity:.14}
+.poi-link:hover {opacity:.87}
+@media(max-width:1180px){
+ .poi-panel .metr-btn:not(.metr-play),.poi-trend .metr-btn {padding-inline:6px}
+ .poi-stats>div {display:grid;gap:0}
+ .poi-filters {flex:1;justify-content:flex-end}
+}
+@media(max-width:900px){
+ .poi-pair {grid-template-columns:minmax(0,1fr)}
+ .poi-panel .metr-choices {flex-wrap:wrap}
+}
+@media(max-width:610px){
+ .poi-panel,.poi-charts .sheet {padding:var(--s3)}
+ .poi-filters,.poi-panel .metr-choices {width:100%;justify-content:space-between}
+ .poi-panel .metr-choices,.poi-panel .metr-btn,.poi-trend .metr-btn {font-size:.8rem}
+ .poi-stats {padding:8px;gap:4px}
+ .poi-stats>div span {font-size:11px}
+ .poi-stats>div strong {font-size:14px}
+ .poi-stats .metr-time {font-size:1.2rem}
+ .poi-panel .risk-credit,.poi-ribbons svg text {font-size:10px}
+ .poi-rank {font-size:.83rem}
+ .poi-charts {gap:var(--s3)}
+}
+.poi-tools { position:absolute;right:12px;top:12px;display:grid;background:var(--sheet);box-shadow:0 1px 6px #233f4036;border-radius:10px;overflow:hidden; }
+.poi-panel .poi-tools .metr-btn {width:46px;min-height:42px;padding:0;color:var(--ink);font-size:13px;white-space:nowrap;border-radius:0}
+.poi-panel .poi-tools .metr-btn:nth-child(-n+2) {font-size:21px}
+.poi-tools .metr-btn+.metr-btn {border-top:1px solid var(--line)}
+@media(max-width:700px){
+ .poi-tools {right:6px;top:6px;}
+ .poi-panel .poi-tools .metr-btn {width:34px;min-height:29px;font-size:11px}
+ .poi-panel .poi-tools .metr-btn:nth-child(-n+2) {font-size:16px}
+ .poi-tip {font-size:11px}
+}
+
+.serm-charts .poi-bars {gap:2px}
+.serm-charts .poi-rank {padding-block:3px}
+.serm-panel .poi-family {padding-inline:3px}
+.serm-panel .poi-legend {row-gap:2px}
+.serm-panel .poi-guide {line-height:1.5}
+
+.ig-charts .poi-bars {gap:2px}
+.ig-charts .poi-rank {grid-template-columns:minmax(0,1.4fr) minmax(0,1fr) 55px;padding-block:3px}
+.ig-charts .poi-rank span {font-size:var(--caption)}
+.ig-panel .poi-filters select:last-child {width:10rem;max-width:52%}
+.ig-panel .poi-tip {overflow-wrap:anywhere}
+.ig-charts .poi-sankey .muted {overflow-wrap:anywhere}
+.ig-charts .poi-ribbons svg text {font-size:12px}
+.ig-charts .poi-link {opacity:.57}
+@media(max-width:610px){
+ .ig-panel .metr-choices {gap:2px}
+ .ig-panel .metr-choices .metr-btn {padding-inline:4px}
+ .ig-charts .poi-ribbons svg text {font-size:10px}
+}

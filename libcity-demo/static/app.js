@@ -34,7 +34,7 @@ const METRIC_LABELS = {
 
 const byId = id => document.getElementById(id);
 let formatNumber, formatDate, formatSnapshotDate;
-const PAGES = ["home", "results", "leaderboard", "models", "datasets", "papers", "pipeline"];
+const PAGES = ["home", "results", "leaderboard", "models", "visualization", "papers", "pipeline"];
 let originalCatalog, catalog, taskMap, datasetMap, currentPage;
 
 function icon(name) {
@@ -108,6 +108,7 @@ function show(focus = false) {
   if (!catalog && state.page !== "home") return;
   const oldPage = currentPage;
   currentPage = state.page;
+  if (oldPage === "visualization" && currentPage !== oldPage) document.title = "LibCity2.0 · " + t("城市时空计算实验平台");
   const onHome = currentPage === "home";
   byId("home-wordmark").hidden = !onHome;
   byId("libcity-wordmark").hidden = onHome;
@@ -119,13 +120,13 @@ function show(focus = false) {
   }
   if (currentPage === "leaderboard" || currentPage === "results") showBenchmark();
   if (currentPage === "models") showModels();
-  if (currentPage === "datasets") renderDatasets();
+  if (currentPage === "visualization") renderVisualization();
   if (currentPage === "papers") showPapers();
   if (currentPage === "pipeline") showPublishedHistory();
   else byId("published-history-dialog").close();
   if (focus) {
     byId(currentPage + "-title").focus({ preventScroll: true });
-    if (currentPage !== oldPage || currentPage === "papers") window.scrollTo(0, 0);
+    if (currentPage !== oldPage || currentPage === "visualization" || currentPage === "papers") window.scrollTo(0, 0);
   }
 }
 

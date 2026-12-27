@@ -1,0 +1,55 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1000 560">
+  <title>北京水系与天安门地标示意</title>
+  <rect width="1000" height="560" fill="#f8f6ee"/>
+  <!-- Western foothills and the lakeside gardens. Schematic, not to scale. -->
+  <g fill="#e9eddf">
+    <path d="M0 0H148L115 42Q106 60 82 61T54 86Q51 120 0 118Z"/>
+    <path d="M0 165Q33 181 57 159T109 151L128 197Q91 206 71 191T0 216Z"/>
+    <path d="M127 135Q151 109 188 110L218 131L210 171Q185 190 163 183L130 165Z"/>
+    <path d="M306 248Q320 234 337 241L381 271L350 287H307Z"/>
+    <path d="M742 212L768 184L798 188L804 212L784 225H757Z"/>
+    <path d="M516 119L536 99L601 102L622 123L594 144H543Z"/>
+  </g>
+  <g fill="none" stroke="#dde5d5" stroke-width="1.4">
+    <path d="M0 85Q25 94 35 71T66 44T108 0M0 62Q13 73 24 49T56 27T83 0M0 40Q18 25 22 16T49 0"/>
+    <path d="M0 543L14 533L35 544L39 560M0 517L14 507L50 529L61 560"/>
+  </g>
+  <!-- Yongding and Wenyu / North Canal -->
+  <g fill="none" stroke-linecap="round" stroke-linejoin="round">
+    <path stroke="#d2e6e5" stroke-width="15" d="M-12 117C24 120 28 148 59 152S87 182 77 211S73 245 95 269S91 335 123 368S182 381 199 419C218 463 242 450 254 490S274 537 308 574"/>
+    <path stroke="#bcdada" stroke-width="3.6" d="M-12 117C24 120 28 148 59 152S87 182 77 211S73 245 95 269S91 335 123 368S182 381 199 419C218 463 242 450 254 490S274 537 308 574"/>
+    <path stroke="#c7e1e1" stroke-width="11" d="M525 -8C598 17 661 -11 754 54S865 88 877 135S932 163 920 217S925 269 942 300C962 336 943 372 968 410S963 472 1009 493"/>
+    <!-- Qinghe, Bahe, Tonghui, Liangshui -->
+    <path stroke="#d2e6e5" stroke-width="5" d="M164 -5C216 31 284 17 351 56S453 82 511 71S623 42 681 71S782 97 824 90M605 201Q634 168 695 179T780 161Q806 146 887 156"/>
+    <path stroke="#bfdcdc" stroke-width="6" d="M590 324L713 324Q740 324 751 318L779 306Q796 301 814 304L865 317Q890 324 905 316L946 306"/>
+    <path stroke="#d1e5e3" stroke-width="6" d="M224 337Q265 336 296 373T389 392Q431 387 453 417T537 449C633 456 595 508 749 492S907 527 1005 536"/>
+    <path stroke="#d1e5e3" stroke-width="4" d="M183 157Q218 152 249 177T326 185L402 185Q443 180 468 194M292 188Q282 234 329 258L356 263Q390 266 399 304T442 365L522 365Q552 363 577 336L590 324"/>
+  </g>
+  <g fill="#bfdede">
+    <!-- Kunming Lake, Yuyuantan, Shichahai and the imperial lakes -->
+    <path d="M137 137C148 127 167 125 178 130Q186 136 200 132C214 144 200 168 182 170Q169 183 154 169L145 158Q131 155 137 137Z"/>
+    <path d="M315 258Q324 244 341 256T367 271Q353 282 338 273L324 275Z"/>
+    <path d="M466 191Q471 183 482 190L492 204Q504 199 510 216Q503 225 493 216L485 207Z"/>
+    <path d="M494 213C480 218 475 235 481 240L474 255Q469 265 477 276L483 271L482 251L489 235Q487 224 496 219Z"/>
+    <path d="M754 206L765 198Q767 183 783 190L792 202L782 215Q763 219 754 206ZM552 120Q554 104 576 113T593 132Q579 142 571 131T552 120Z"/>
+  </g>
+  <path fill="#e7eddc" d="M143 144Q148 139 153 143L161 151L173 168L168 171Z"/>
+  <g fill="none" stroke="#f8fbf6" stroke-width="2.5" stroke-linecap="round">
+    <path d="M158 141q4 3 8 0t8 0t8 0t8 0M163 148q4 3 8 0t8 0t8 0M170 155q4 3 8 0t8 0"/>
+    <path d="M561 120q4 3 8 0t8 0t8 0M567 126q4 3 8 0t8 0M761 203q4 3 8 0t8 0t8 0M767 209q4 3 8 0t8 0"/>
+  </g>
+  <!-- Tiananmen: two swept eaves, the platform and its five archways. -->
+  <g transform="translate(505 268)" stroke-linejoin="round">
+    <path d="M-30 13H30M-17 9H17" stroke="#f8f6ee" stroke-width="10"/>
+    <path d="M-29 14L-27 3H27L29 14Z" fill="#be5b42"/>
+    <path d="M-25 3H25V5H-25Z" fill="#934836"/>
+    <path d="M-23 14v-4a2 2 0 0 1 4 0v4m6 0v-4a2 2 0 0 1 4 0v4m6 0V9a3 3 0 0 1 6 0v5m6 0v-4a2 2 0 0 1 4 0v4m6 0v-4a2 2 0 0 1 4 0v4" fill="#643f33"/>
+    <path d="M-31 14H31" stroke="#a07855" stroke-width="2"/>
+    <path d="M-20 3V-7H20V3Z" fill="#a84931"/>
+    <path d="M-17 3V-4M-11 3V-4M-5 3V-4M5 3V-4M11 3V-4M17 3V-4" stroke="#e4a550" stroke-width="1.5"/>
+    <path d="M-15 -7V-12H15V-7Z" fill="#794535"/>
+    <path d="M-28 -4Q-22 -2 -15 -8H15Q22 -2 28 -4L24 0H-24ZM-23 -11Q-15 -10 -11 -16H11Q15 -10 23 -11L18 -7H-18Z" fill="#d99b3e" stroke="#a96834" stroke-width="1"/>
+    <path d="M-12 -16H12M-23 -2H23M-18 -9H18" stroke="#f3c469" stroke-width="1.4"/>
+    <path d="M-27 4v-9l-5 1 5 3M27 4v-9l5 1-5 3" stroke="#b64936" fill="#c5583c"/>
+  </g>
+</svg>

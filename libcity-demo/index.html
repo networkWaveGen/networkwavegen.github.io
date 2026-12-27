@@ -6,20 +6,57 @@
   <meta name="theme-color" content="#f6f5f1">
   <meta name="description" content="LibCity2.0 城市时空计算实验平台。选择任务和模型，运行实验、查看评估结果与下载数据。">
   <title>LibCity2.0 | 城市时空计算实验平台</title>
-  <script src="./static/preferences.js?v=1222"></script>
+  <script src="./static/preferences.js"></script>
   <link rel="icon" href="./static/assets/mark.svg" type="image/svg+xml">
-  <link rel="stylesheet" href="./static/interaction-kit.css?v=1222">
-  <link rel="stylesheet" href="./static/styles.css?v=1222">
-  <link rel="stylesheet" href="./static/datasets.css?v=1222">
-  <link rel="stylesheet" href="./static/papers.css?v=foundations3">
-  <script src="./static/interaction-kit.js?v=1222" defer></script>
-  <script src="./static/i18n.js?v=foundations3" defer></script>
+  <link rel="stylesheet" href="./static/interaction-kit.css">
+  <link rel="stylesheet" href="./static/styles.css">
+  <link rel="stylesheet" href="./static/visualization.css?v=sources1">
+  <link rel="stylesheet" href="./static/metr-map.css?v=qt1">
+  <link rel="stylesheet" href="./static/metro-atlas.css?v=hz18lines1">
+  <link rel="stylesheet" href="./static/taxi-atlas.css?v=tod33b">
+  <link rel="stylesheet" href="./static/bike-atlas.css?v=bike35">
+  <link rel="stylesheet" href="./static/demand-atlas.css?v=stockton32c">
+  <link rel="stylesheet" href="./static/papers.css?v=foundations5">
+  <script src="./static/interaction-kit.js" defer></script>
+  <script src="./static/i18n.js" defer></script>
   <script src="./static/history.js?v=1222" defer></script>
-  <script src="./static/leaderboard.js?v=1222" defer></script>
-  <script src="./static/models.js?v=1222" defer></script>
-  <script src="./static/datasets.js?v=1222" defer></script>
+  <script src="./static/leaderboard.js" defer></script>
+  <script src="./static/models.js" defer></script>
   <script src="./static/papers.js?v=foundations3" defer></script>
-  <script src="./static/app.js?v=1222" defer></script>
+  <script src="./static/q-traffic.js?v=qt2" defer></script>
+  <script src="./static/metr-map.js?v=qt2" defer></script>
+  <script src="./static/metro-atlas.js?v=hz18lines1" defer></script>
+  <script src="./static/nyc-taxi.js?v=tod33b" defer></script>
+  <script src="./static/nyc-grid.js?v=ny26b" defer></script>
+  <script src="./static/stdn-taxi.js?v=bike39" defer></script>
+  <script src="./static/nyc-zones.js?v=tod33b" defer></script>
+  <script src="./static/nyc-flow.js?v=ny26d" defer></script>
+  <script src="./static/porto-atlas.js?v=aus31b" defer></script>
+  <script src="./static/bike-atlas.js?v=bike39b" defer></script>
+  <script src="./static/taxi-atlas.js?v=bike39b" defer></script>
+  <script src="./static/demand-atlas.js?v=stockton32c" defer></script>
+  <link rel="stylesheet" href="./static/risk-atlas.css?v=nycmap3">
+  <script src="./static/risk-atlas.js?v=chi41" defer></script>
+  <link rel="stylesheet" href="./static/places-atlas.css?v=igwords1">
+  <script src="./static/places-atlas.js?v=igwords1" defer></script>
+  <link rel="stylesheet" href="./static/gowalla-atlas.css?v=gow47b">
+  <script src="./static/gowalla-atlas.js?v=world49a" defer></script>
+  <link rel="stylesheet" href="./static/track-atlas.css?v=bj53b">
+  <script src="./static/track-atlas.js?v=bjt65" defer></script>
+  <link rel="stylesheet" href="./static/seattle-match.css?v=sea55c">
+  <script src="./static/seattle-match.js?v=nh61c" defer></script>
+  <link rel="stylesheet" href="./static/global-atlas.css?v=g54r2">
+  <script src="./static/global-atlas.js?v=g54r2" defer></script>
+  <link rel="stylesheet" href="./static/bj-roadmap.css?v=bj62b-range-focus">
+  <script src="./static/bj-roadmap.js?v=bj62-landmarks1-range" defer></script>
+  <link rel="stylesheet" href="./static/geolife.css?v=geo63a">
+  <script src="./static/geolife.js?v=geo63a" defer></script>
+  <link rel="stylesheet" href="./static/bj-taxi.css?v=bjt65b">
+  <script src="./static/bj-taxi.js?v=bjt65b" defer></script>
+  <link rel="stylesheet" href="./static/porto-tracks.css?v=pt64a">
+  <script src="./static/porto-tracks.js?v=pt64b" defer></script>
+  <script src="./static/visualization.js?v=1227atlas" defer></script>
+  <script src="./static/app.js?v=1227atlas" defer></script>
 </head>
 <body>
   <a class="skip ui-press" href="#main"><span data-copy="跳转到主要内容">跳转到主要内容</span></a>
@@ -41,7 +78,7 @@
         <a class="ui-press" href="?view=results" data-page="results"><span data-copy="评测结果">评测结果</span></a>
         <a class="ui-press" href="?view=leaderboard" data-page="leaderboard"><span data-copy="评测榜单">评测榜单</span></a>
         <a class="ui-press" href="?view=models" data-page="models"><span data-copy="模型" data-copy-en="Models">模型</span></a>
-        <a class="ui-press" href="?view=datasets" data-page="datasets"><span data-copy="数据集">数据集</span></a>
+        <a class="ui-press" href="?view=visualization" data-page="visualization"><span data-copy="数据集可视化" data-copy-en="Dataset Atlas">数据集可视化</span></a>
         <a class="ui-press" href="?view=papers" data-page="papers"><span data-copy="论文" data-copy-en="Papers">论文</span></a>
         <a class="ui-press" href="?view=pipeline" data-page="pipeline"><span data-copy="科研流程">科研流程</span></a>
       </nav>
@@ -209,12 +246,16 @@
       </div>
     </section>
 
-    <section id="datasets" class="view inner-page" aria-labelledby="datasets-title" hidden>
+
+    <section id="visualization" class="view inner-page" aria-labelledby="visualization-title" hidden>
+      <div id="visualization-path" hidden></div>
       <header class="section-heading inner-heading leaderboard-heading">
-        <h1 id="datasets-title" tabindex="-1" data-copy="数据集">数据集</h1>
-        <p id="dataset-count" class="muted" role="status"></p>
+        <div>
+          <h1 id="visualization-title" tabindex="-1" data-copy="数据集可视化" data-copy-en="Dataset Atlas">数据集可视化</h1>
+          <p id="visualization-count" class="muted" role="status"></p>
+        </div>
       </header>
-      <div id="dataset-catalog"></div>
+      <div id="visualization-catalog"></div>
     </section>
 
     <section id="papers" class="view inner-page" aria-labelledby="papers-title" hidden>

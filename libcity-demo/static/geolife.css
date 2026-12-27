@@ -1,0 +1,28 @@
+.geo-modes { display:flex; align-items:center; flex-wrap:wrap; gap:var(--s1); }
+.geo-modes .metr-btn { display:inline-flex; align-items:center; justify-content:center; gap:7px; padding-inline:var(--s3); }
+.geo-modes .metr-btn::before,.geo-key span::before { content:""; width:10px; height:10px; border-radius:50%; background:var(--geo); flex:none; }
+.geo-modes .metr-btn[aria-pressed="true"] { background:color-mix(in srgb,var(--geo) 9%,transparent); color:inherit; border-color:var(--geo); }
+.geo-key { margin-block:var(--s2); display:flex; align-items:center; gap:var(--s4); font-size:var(--caption); }
+.geo-key span { display:flex; align-items:center; gap:7px; }
+.geo-key span:first-child::before { background:#1c775e; }
+.geo-key span:last-child::before { background:#9e442d; }
+.geo-key span:nth-child(2)::before { box-shadow:0 0 0 3px color-mix(in srgb,var(--geo) 22%,transparent); }
+.geo-panel .cd-stats,.geo-chart .metr-head { font-variant-numeric:tabular-nums; }
+.geo-panel .metr-range { cursor:pointer; }
+.geo-panel .metr-credit { flex-wrap:wrap; }
+.geo-panel .metr-foot .metr-select { flex-basis:14rem; max-width:19rem; }
+.geo-chart .metr-head h2 { white-space:nowrap; }
+@media(max-width:650px) {
+  .geo-panel .geo-modes { display:grid; grid-template-columns:repeat(3,1fr); }
+  .geo-panel .metr-foot .metr-select { flex-basis:100%; max-width:none; }
+  .geo-panel .metr-head>div { flex-wrap:wrap; gap:2px 8px; }
+  .geo-panel .metr-head .muted { font-size:var(--caption); }
+  .geo-panel .metr-credit { font-size:.66rem; }
+  .geo-chart .metr-head { gap:var(--s1); }
+}
+
+.geo-panel .metr-ruler span:last-child { display:block; }
+.geo-loading { display:grid; place-items:center; aspect-ratio:16/9; background:linear-gradient(#f8f6ee45,#f8f6ee45), url("./geolife-mini.webp") center/cover; border-radius:var(--control-r); }
+.geo-loading p { padding:var(--s2) var(--s4); border-radius:var(--control-r); background:var(--sheet); font-size:var(--label); }
+.geo-panel .metr-range { accent-color:var(--geo); }
+.geo-panel .cd-stats>div:first-child strong { color:inherit; }

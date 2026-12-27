@@ -1,0 +1,47 @@
+.gow-panel .poi-filters select:last-child {width:auto;min-width:6rem}
+.gow-panel .metr-time {font-size:1.4rem;white-space:nowrap}
+.gow-panel .poi-stage {background:#bcd6df}
+.gow-panel .poi-tip {z-index:2}
+.gow-panel .poi-legend {font-size:var(--caption)}
+.gow-panel .metr-timeline {padding-top:2px}
+.gow-panel .poi-gradient {width:6rem}
+.gow-notice:not([hidden]) {position:absolute;top:50%;left:50%;transform:translate(-50%,-50%);padding:.55em .9em;border-radius:8px;background:var(--sheet);font-size:var(--caption);pointer-events:none}
+.gow-panel .poi-tools {z-index:1}
+.gow-arrow {font-size:1.4rem;color:var(--action-deep);font-style:normal}
+.gow-dots {width:75px;height:22px;background:radial-gradient(circle at 6px 50%,#3c8589 3px,transparent 4px),radial-gradient(circle at 20px 50%,#dda044 5px,transparent 6px),radial-gradient(circle at 38px 50%,#d97735 7px,transparent 8px),radial-gradient(circle at 61px 50%,#a93d29 9px,transparent 10px)}
+.gow-charts .poi-top .metr-btn {font-size:var(--caption);padding-inline:8px}
+.gow-charts .poi-rank {grid-template-columns:minmax(0,1.2fr) minmax(0,1fr) 4.5rem}
+.gow-charts .poi-bars {gap:3px}
+.gow-charts .poi-pair {grid-template-columns:minmax(0,1.26fr) minmax(0,1fr)}
+.gow-charts .gow-about:not([open]) {display:block}
+.gow-about summary {cursor:pointer;font-weight:650;font-size:var(--subhead)}
+.gow-about .poi-pair {padding-top:var(--s4)}
+.gow-about h3 {font-size:var(--label);margin-bottom:var(--s3)}
+.gow-social {display:grid;gap:.65rem}
+.gow-social>div {display:grid;grid-template-columns:4em 1fr 5em;align-items:center;font-size:var(--caption)}
+.gow-social strong {text-align:right}
+.gow-social i {display:block;background:#3b7b7d;border-radius:8px;height:10px}
+.gow-notes {font-size:var(--caption);color:var(--muted);line-height:1.7}
+.gow-notes p+p {margin-top:.6em}
+.gow-panel [hidden]{display:none!important}
+@media(max-width:1020px){
+ .gow-charts .poi-pair {grid-template-columns:minmax(0,1fr)}
+ .gow-charts .metr-choices {flex-wrap:wrap}
+}
+@media(max-width:610px){
+ .gow-panel .poi-stats {display:grid;grid-template-columns:repeat(3,1fr)}
+ .gow-panel .metr-time {grid-column:1/-1;font-size:1.1rem}
+ .gow-panel .poi-gradient {width:3.5rem}
+ .gow-panel .poi-legend {font-size:.72rem}
+ .gow-panel .poi-tip {font-size:10px}
+ .gow-panel .poi-filters {justify-content:flex-end}
+ .gow-panel .metr-ruler .metr-tick:nth-child(even) {display:none}
+ .gow-charts .metr-choices button {font-size:.79rem;padding-inline:5px}
+ .gow-panel .poi-tools .metr-btn {width:30px;min-height:26px}
+}
+
+.gow-panel>.risk-credit {display:flex;justify-content:flex-end;flex-wrap:wrap;gap:3px 10px}
+.gow-panel .poi-filters select:last-child {max-width:11rem}
+.gow-charts .poi-sankey .poi-filters select {width:auto}
+.gow-charts .poi-link {opacity:.55}
+@media(max-width:610px){.gow-panel .poi-filters select:last-child{max-width:44%}.gow-charts .poi-sankey .poi-filters{flex-wrap:wrap}}

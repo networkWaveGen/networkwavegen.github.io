@@ -1,0 +1,39 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1000 560">
+  <title>杭州地铁示意图底图 · 西湖和钱塘江（非等比例）</title>
+  <rect width="1000" height="560" fill="#f8f6ee"/>
+  <defs>
+    <linearGradient id="lake" x2=".8" y2="1">
+      <stop stop-color="#bfdbd6"/><stop offset="1" stop-color="#a2ced2"/>
+    </linearGradient>
+    <linearGradient id="river" x2=".8" y2=".3">
+      <stop stop-color="#c1dcda"/><stop offset="1" stop-color="#abd4d8"/>
+    </linearGradient>
+    <path id="course" d="M-40 510 C42 480 102 390 181 400 S295 418 362 390 C432 363 479 325 545 264 S647 188 710 206 C777 225 778 304 878 292 S959 155 1040 117"/>
+  </defs>
+  <!-- Soft relief west of the lake and along the southern hills. -->
+  <path fill="#e9eddf" d="M0 160 Q36 135 72 161 T152 189 Q219 190 222 239 L221 318 Q249 358 303 341 Q304 378 252 378 L71 457 L0 502Z"/>
+  <path fill="#e0e8d6" d="M0 213 Q36 186 67 200 T131 210 L170 284 Q151 312 194 349 Q194 371 211 382 L112 420 L0 497Z"/>
+  <path fill="#d6e2cc" opacity=".75" d="M0 318 Q20 309 47 316 T106 302 Q151 305 150 349 T170 393 L0 493Z"/>
+  <path fill="#e9eddf" d="M0 530 Q73 487 117 491 Q132 504 154 511 T173 560 H0Z M318 560 Q359 501 406 520 T488 532 L506 560Z"/>
+  <g stroke="#f9faf1" stroke-opacity=".75" fill="none" stroke-width="1.4">
+    <path d="M-4 247 Q48 214 71 244 T109 277 Q120 343 154 354 T187 391"/>
+    <path d="M-4 264 Q35 236 57 249 T80 281 Q108 353 144 363 T162 399"/>
+    <path d="M-4 286 Q34 266 50 276 T70 309 Q74 350 111 366 T144 400"/>
+    <path d="M-4 366 Q34 325 62 359 T101 415 M-4 384 Q21 359 51 378 T79 431"/>
+  </g>
+  <!-- The lake, causeways and islands are drawn in the schematic's coordinates. -->
+  <path fill="url(#lake)" stroke="#92bfc2" stroke-width="1.3" d="M137 236 Q151 222 171 227 L189 230 Q200 223 217 221 Q229 213 245 218 L267 228 Q277 229 279 244 Q275 261 281 270 L273 282 Q271 298 254 308 L236 317 Q217 314 207 323 L195 323 Q182 333 169 322 L152 313 Q146 298 154 290 L146 276 L132 267 L135 255 L127 250Z"/>
+  <g fill="#ebefdc" stroke="#b8cda5" stroke-width="1.1">
+    <path d="M172 238 Q186 228 201 238 L214 242 L220 249 L195 250 L186 246 L171 245Z"/>
+    <path d="M186 294 Q192 283 204 290 Q215 292 207 302 L196 306 Q182 303 186 294Z"/>
+    <path d="M194 270 l5 -4 4 3 -3 5 -6 0Z M162 280 l6 -4 4 4 -4 4Z"/>
+  </g>
+  <g fill="none" stroke="#faf5df" stroke-width="3.6">
+    <path d="M158 224 L171 325 M211 245 L249 220 M131 250 L151 244 L168 245"/>
+  </g>
+  <path d="M158 224 L171 325 M211 245 L249 220" stroke="#b2c499" stroke-width="1.2" fill="none"/>
+  <path fill="#b6d6d5" d="M373 533 Q389 534 405 517 T449 506 L460 512 Q463 521 437 522 L400 540 Q383 547 366 541Z"/>
+  <use href="#course" fill="none" stroke="#94c4c9" stroke-width="31"/>
+  <use href="#course" fill="none" stroke="url(#river)" stroke-width="29"/>
+  <path fill="none" stroke="#ebf6f2" stroke-width="1.7" opacity=".6" d="M17 468 Q82 415 122 408 M253 400 Q325 409 382 374 M491 318 L557 257 Q611 208 664 210 M781 242 Q815 288 852 285 M922 267 Q946 250 967 209"/>
+</svg>

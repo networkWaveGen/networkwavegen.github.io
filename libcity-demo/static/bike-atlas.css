@@ -1,0 +1,39 @@
+/* Bike sharing: borrow/return colors are consistent with the diverging scale. */
+.bike-panel,.bike-chart { --entry:#087c73; --exit:#b14a1e; }
+html[data-theme="dark"] :is(.bike-panel,.bike-chart) { --entry:#66d9c7; --exit:#ffac70; }
+.bike-info .viz-art { aspect-ratio:2.5; max-height:none; }
+.bike-ranking .od-pair { --bar:#178577; background-image:linear-gradient(to right,var(--bar) var(--share),var(--line) var(--share)); }
+.bike-ranking .od-pair.negative { --bar:#d5682d; }
+.bike-ranking .od-pair[aria-pressed=true] { font-weight:700; background-color:var(--selected); }
+.bike-ranking .od-pair[hidden],.bike-series[hidden] { display:none; }
+.bike-series { display:grid; gap:var(--s3); min-width:0; }
+.bike-chart .bike-tabs { width:fit-content; max-width:100%; flex-wrap:wrap; }
+.bike-chart .bike-tabs button { font-size:var(--caption); padding:var(--s1) var(--s3); min-height:2rem; }
+.bike-info .metr-note { line-height:1.55; }
+.bike-panel .taxi-key { row-gap:.65rem; }
+.bike-panel .metr-tools { left:auto; }
+@media(max-width:480px){
+  .bike-panel .taxi-scale > span { min-width:1.7rem; }
+  .bike-panel .taxi-scale { min-width:100%; }
+  .bike-panel .metro-toolbar .metr-btn { padding-inline:.35rem; font-size:.78rem; }
+  .bike-chart .bike-tabs button { padding-inline:.42rem; }
+}
+
+
+.bike-od-panel .metro-toolbar .metr-btn { padding-inline:.58rem; }
+.bike-od-panel .stdn-od:not([hidden]) { background:var(--sheet); padding:.36rem .65rem; }
+.bike-od-panel .stdn-od .metro-modes { width:auto; }
+.bike-od-panel .stdn-od span { color:var(--ink); font-variant-numeric:tabular-nums; }
+.bike-od-panel .stdn-od .metr-btn { padding-inline:.85rem; font-size:var(--caption); }
+.bike-od-panel .taxi-view { aspect-ratio:1.48; }
+.bike-od-panel .taxi-flag { font-size:.72rem; }
+.bike-ranking .muted[hidden] { display:none; }
+@media(max-width:660px) {
+  .bike-od-panel .taxi-view { aspect-ratio:1.06; }
+  .bike-od-panel .metro-toolbar .metro-modes:first-child { width:100%; }
+  .bike-od-panel .metro-toolbar .metro-modes .metr-btn { padding-inline:2px; flex:1 1 auto; min-width:0; font-size:.75rem; }
+  .bike-od-panel .stdn-od .metr-btn { padding-inline:.45rem; }
+  .bike-od-panel .stdn-od:not([hidden]) { padding:.34rem; }
+  .bike-od-panel .stdn-od span { font-size:.75rem; }
+}
+

@@ -1,0 +1,113 @@
+/* NYC · hourly crash risk */
+.risk-panel,.risk-charts,.risk-mini { min-width:0; font-variant-numeric:tabular-nums; }
+.risk-mini { display:grid; place-items:center; background:#f7f4ec; border-radius:var(--control-r); position:relative; aspect-ratio:16/9; overflow:hidden; margin-top:var(--s2); }
+.risk-grid { display:grid; grid-template-columns:repeat(20,1fr); grid-template-rows:repeat(20,1fr); width:100%; aspect-ratio:1; gap:2px; background:#fffdf7; padding:5px; border:1px solid #d9d7ca; border-radius:10px; }
+.risk-grid>* { padding:0; margin:0; min-width:0; min-height:0; border:0; border-radius:16%; }
+.risk-mini .risk-grid { width:55%; gap:1px; padding:1px; border:0; background:none; }
+.risk-mini>span { position:absolute; bottom:8px; left:8px; color:white; background:#1e3035ed; border-radius:7px; padding:5px 9px; font-size:.77rem; font-weight:650; }
+.risk-off { background:#dfe6e5; opacity:.82; }
+.risk-cell:is(.risk-pointed,:focus-visible,:hover,[aria-pressed=true]),.risk-slot:is(:focus-visible,:hover,.is-current) { outline:2px solid #233d42; outline-offset:0; z-index:1; box-shadow:inset 0 0 0 1px #fff; }
+.risk-cell[aria-pressed=true] { border-radius:50%; }
+.risk-bar,.risk-stats,.risk-scale,.risk-week-scale,.risk-readout { display:flex; align-items:center; gap:var(--s2); flex-wrap:wrap; }
+.risk-bar,.risk-stats { justify-content:space-between; }
+.risk-panel [hidden],.risk-trend [hidden] {display:none}
+.risk-panel .metr-btn:not(.metr-play) {padding-inline:10px;}
+.risk-panel .metr-choices {gap:2px;flex-wrap:wrap}
+.risk-panel .metr-head {padding-bottom:var(--s2);border-bottom:1px solid var(--line)}
+.risk-stats {padding:var(--s2) var(--s3); background:var(--quiet); border-radius:var(--control-r); }
+.risk-stats>div {display:flex;align-items:baseline;gap:var(--s2);flex-wrap:wrap;}
+.risk-stats span,.risk-scale,.risk-week-scale,.risk-reading,.risk-calendar .muted,.risk-week,.risk-guide {font-size:var(--caption); color:var(--muted);}
+.risk-stats strong:not(.metr-time) {font-size:var(--subhead)}
+.risk-stage { display:grid;grid-template-columns:minmax(0,1fr) minmax(10rem,32%); align-items:center;gap:var(--s5); }
+.risk-side { display:grid; min-width:0; gap:var(--s2); }
+.risk-side .metr-select {width:100%;min-width:0;font-size:var(--caption);}
+.risk-ranking { display:grid; min-height:11.5rem; align-content:start; gap:5px; }
+.risk-rank {position:relative;display:flex;justify-content:space-between;align-items:baseline;padding:6px 3px 10px;border:0;border-bottom:1px solid var(--line);background:none;color:var(--ink); font-size:var(--label)}
+.risk-rank i { position:absolute; bottom:0;left:0; height:3px; background:#ce663b; border-radius:4px;}
+.risk-rank:hover,.risk-rank[aria-pressed=true] {color:var(--action-deep);background:var(--selected);}
+.risk-reading {display:grid;align-content:center;line-height:1.45;min-height:5.8em;background:var(--quiet);border-radius:8px;padding:8px 12px}
+.risk-reading strong {color:var(--ink)}
+.risk-palette {display:flex;width:8rem;overflow:hidden;border-radius:4px; height:.8rem; }
+.risk-palette span {flex:1}
+.risk-guide {line-height:1.6;border-top:1px solid var(--line);padding-top:var(--s4)}
+.risk-guide strong {color:var(--ink);font-size:var(--label)}
+.risk-guide p {margin-block:var(--s2)}
+.risk-guide small {font-size:inherit}
+.risk-charts {display:grid;gap:var(--s5)}
+.risk-readout {min-height:2.4rem;gap:var(--s4); font-size:var(--label);}
+.risk-readout span {color:var(--action-deep);font-weight:600}
+.risk-readout span+span {color:#348385}
+.risk-plot {cursor:crosshair;touch-action:pan-y;min-width:0}
+.risk-plot svg {display:block;width:100%}
+.risk-plot text {fill:var(--muted);font-size:11px}
+.risk-week { display:grid;grid-template-columns:3em repeat(24,minmax(0,1fr)); grid-auto-rows:1.68rem; gap:4px;margin-block:var(--s3);text-align:center;align-items:center;}
+.risk-slot {border:none;border-radius:4px;height:100%;width:100%;min-width:0;min-height:0;padding:0}
+.risk-week-scale {justify-content:flex-end}
+.risk-modal.metr-modal {width:min(96vw, max(50rem,calc((100dvh - 17rem)*1.56)),95rem)}
+@media(max-width:1100px) {
+ .risk-stage {gap:var(--s3)}
+ .risk-rank {padding-block:4px 7px}
+ .risk-ranking {min-height:10rem}
+ .risk-panel .metr-btn:not(.metr-play) {padding-inline:6px}
+}
+@media(max-width:660px) {
+ .risk-stage {grid-template-columns:1fr}
+ .risk-ranking {display:flex;gap:5px;min-height:0}
+ .risk-rank {flex:1;flex-direction:column;align-items:center;font-size:.72rem;white-space:nowrap}
+ .risk-side {grid-template-columns:1fr 1fr;align-items:center}
+ .risk-side>strong,.risk-ranking {grid-column:1/-1}
+ .risk-reading {padding:5px;font-size:.72rem}
+ .risk-stats>div {flex-direction:column;gap:0}
+ .risk-stats strong:not(.metr-time) {font-size:1rem}
+ .risk-stats .metr-time {font-size:1.35rem}
+ .risk-panel .metr-btn,.risk-stats span,.risk-panel .metr-select {font-size:.79rem}
+ .risk-panel .metr-choices {justify-content:space-between;width:100%}
+ .risk-week {gap:2px;font-size:.64rem;grid-template-columns:2.5em repeat(24,minmax(0,1fr))}
+ .risk-week>span:nth-child(23) {visibility:hidden}
+ .risk-grid {gap:1px}
+ .risk-readout {font-size:.8rem;gap:8px}
+ .risk-trend,.risk-calendar,.risk-panel {padding:var(--s3)}
+}
+@media(prefers-reduced-motion:no-preference){.risk-cell{transition:background-color .24s}}
+
+
+.risk-week>span {white-space:nowrap;justify-self:center;}
+@media(max-width:460px){
+ .risk-week>span:nth-child(5),.risk-week>span:nth-child(11),.risk-week>span:nth-child(17) {visibility:hidden}
+ .risk-week {font-size:10px}
+}
+
+.viz-split:has(.risk-panel) .metr-info .viz-art { aspect-ratio:879/435; max-height:none; }
+
+/* New York basemap and risk overlay. */
+.risk-city {position:relative;isolation:isolate;width:100%;aspect-ratio:1;overflow:hidden;border-radius:10px;background:#edece3;container-type:inline-size;}
+.risk-geo,.risk-places {position:absolute;inset:0;pointer-events:none}
+.risk-geo img {position:absolute;max-width:none;max-height:none}
+.risk-city .risk-grid {position:absolute;left:var(--gx);top:var(--gy);width:var(--gw);height:var(--gh);padding:0;border:0;gap:1px;border-radius:0;background:none;aspect-ratio:auto;opacity:var(--intensity,.66)}
+.risk-city .risk-off {visibility:hidden}
+.risk-city .risk-cell {border-radius:2px}
+.risk-city .risk-cell.risk-zero {opacity:.33}
+.risk-city .risk-cell:is(:hover,:focus-visible,.risk-pointed,[aria-pressed=true]) {opacity:1;outline:2px solid #18242b;box-shadow:inset 0 0 0 2px white}
+.risk-places span {position:absolute;transform:translate(-50%,-50%);white-space:nowrap;font-size:clamp(10px,2.8cqw,18px);color:#384644;font-weight:650;text-shadow:-1px -1px 1px #fffdf4,1px -1px 1px #fffdf4,-1px 1px 1px #fffdf4,1px 1px 1px #fffdf4,0 0 4px white}
+.risk-places .risk-water {color:#487a91;font-size:clamp(9px,2.4cqw,16px)}
+.risk-credit {display:flex;gap:6px;justify-content:flex-end;flex-wrap:wrap;font-size:11px;color:var(--muted);margin-top:5px}
+.risk-credit a {text-decoration:underline}
+.risk-layers .metr-choices {margin-inline-start:auto}
+.risk-map-key {margin-top:6px}
+.risk-map-key .risk-credit {margin-top:0}
+.risk-map-key .risk-palette {width:5rem}
+.risk-layers label {display:flex;gap:8px;align-items:center;color:var(--muted);font-size:var(--caption)}
+.risk-layers input {width:6rem;accent-color:var(--action)}
+.risk-mini .risk-city {aspect-ratio:16/9;}
+.risk-mini .risk-city .risk-grid {opacity:.77}
+.risk-mini .risk-places span {font-size:10px}
+.risk-mini .risk-credit {position:absolute;right:0;bottom:0;color:#344348;background:#fffdf6dc;font-size:9px;padding:1px 4px;border-radius:4px}
+.risk-mini>span {bottom:19px}
+@media(max-width:660px){
+ .risk-layers .metr-choices {width:100%}
+ .risk-layers input {width:5rem}
+ .risk-credit {font-size:10px}
+}
+
+
+.risk-registration {position:absolute;left:9px;top:9px;color:#344548;font-size:11px;background:#fffdf5eb;padding:3px 7px;border-radius:5px;border:1px solid #20353921}

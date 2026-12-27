@@ -242,7 +242,7 @@ async function showModels(event) {
   content.setAttribute("aria-busy", "true");
   content.replaceChildren(skeleton(t("正在读取模型目录…")));
   try {
-    modelDirectory = indexModels(await json("./static/models.json?v=atlas1214"));
+    modelDirectory = indexModels(await json("./static/models.json"));
     bindModelFilters();
     if (currentPage === "models") {
       renderModels();

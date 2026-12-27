@@ -1,0 +1,33 @@
+.ptt-loading {display:grid;place-items:center;aspect-ratio:16/9;background:var(--quiet);border-radius:var(--control-r)}
+.ptt-pick {display:flex;gap:var(--s2);align-items:center;font-size:var(--label)}
+.ptt-pick button,.ptt-table thead th:nth-child(2){--ink:#006b66}
+.ptt-pick button+button,.ptt-table thead th:nth-child(3){--ink:#bc4831}
+[data-theme="dark"] .ptt-pick button,[data-theme="dark"] .ptt-table thead th:nth-child(2){--ink:#68d8c4}
+[data-theme="dark"] .ptt-pick button+button,[data-theme="dark"] .ptt-table thead th:nth-child(3){--ink:#ff986f}
+.ptt-pick .metr-btn {display:flex;align-items:center;gap:.45rem;color:var(--ink);border:1px solid var(--line)}
+.ptt-pick .metr-btn[aria-pressed=true]{background:color-mix(in srgb,var(--ink) 9%,transparent);border-color:var(--ink)}
+.ptt-pick button::before {content:"";width:1rem;border-top:3px solid}
+.ptt-panel .metr-foot:not(.metr-choices) {justify-content:space-between}
+.ptt-key span::before {border-top-width:4px;border-radius:2px}
+.ptt-chart .ptt-table {width:100%;table-layout:fixed;border-spacing:0;margin:var(--s3) 0 var(--s5);font-size:var(--label)}
+.ptt-table th,.ptt-table td {text-align:left;padding:.62rem 1rem;border-bottom:1px solid var(--line)}
+.ptt-table thead th {background:var(--quiet);color:var(--ink,inherit);font-weight:700}
+.ptt-table thead th:first-child {border-radius:var(--control-r) 0 0 0}
+.ptt-table thead th:last-child {border-radius:0 var(--control-r) 0 0}
+.ptt-table tbody th {font-weight:400;color:var(--muted)}
+.ptt-table td {font-weight:600}
+@media(max-width:620px){
+  .ptt-panel .bjt-controls .bjt-tabs button {padding-inline:4px;font-size:.81rem}
+  .ptt-panel .metr-foot {gap:4px}
+  .ptt-pick {gap:4px}
+  .ptt-panel .metr-foot .metr-btn {font-size:.75rem;padding-inline:5px;gap:4px}
+  .ptt-pick button::before {width:.52rem}
+  .ptt-chart .ptt-table {font-size:.76rem}
+  .ptt-table th,.ptt-table td {padding:.55rem .15rem}
+  .ptt-chart .metr-head strong {font-size:.79rem}
+}
+.ptt-resource {display:inline-block;vertical-align:top}
+.ptt-resource summary {cursor:pointer;color:var(--action-deep);font-weight:600}
+.ptt-resource summary::after {content:attr(aria-label)}
+.ptt-resource span {display:block;max-height:13rem;overflow:auto;font-size:.75rem;line-height:1.45}
+
