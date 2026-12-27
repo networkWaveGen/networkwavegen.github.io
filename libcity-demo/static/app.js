@@ -34,7 +34,7 @@ const METRIC_LABELS = {
 
 const byId = id => document.getElementById(id);
 let formatNumber, formatDate, formatSnapshotDate;
-const PAGES = ["home", "results", "leaderboard", "visualization", "papers", "pipeline"];
+const PAGES = ["home", "results", "leaderboard", "models", "visualization", "papers", "pipeline"];
 let originalCatalog, catalog, taskMap, datasetMap, currentPage;
 
 function icon(name) {
@@ -119,6 +119,7 @@ function show(focus = false) {
     else anchor.removeAttribute("aria-current");
   }
   if (currentPage === "leaderboard" || currentPage === "results") showBenchmark();
+  if (currentPage === "models") showModels();
   if (currentPage === "visualization") renderVisualization();
   if (currentPage === "papers") showPapers();
   if (currentPage === "pipeline") showPublishedHistory();
